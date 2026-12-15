@@ -21,10 +21,62 @@ jobs:
         uses: actions/checkout@v6
       - name: Configure Pages
         uses: actions/configure-pages@v5
-      - name: Upload prebuilt site
+      - name: Build redirects for the former book site
+        if: github.repository == 'warrenchang/decisionbook'
+        shell: python
+        run: |
+          from html import escape
+          import json
+          from pathlib import Path
+          import re
+
+          source = Path("docs")
+          site = Path("redirects")
+          destination = "https://huanrenzhang.github.io/decisionbook/"
+
+          def redirect(path, target):
+              url = escape(destination + target)
+              output = site / path
+              output.parent.mkdir(parents=True, exist_ok=True)
+              output.write_text(f"""<!doctype html>
+          <html lang="en">
+          <head>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <title>Decision in the Making has moved</title>
+            <link rel="canonical" href="{url}">
+            <script>
+              const target = document.querySelector('link[rel="canonical"]').href;
+              location.replace(target + location.search + location.hash);
+            </script>
+            <noscript><meta http-equiv="refresh" content="0;url={url}"></noscript>
+          </head>
+          <body>
+            <p>Decision in the Making has moved. <a href="{url}">Continue to the current edition</a>.</p>
+          </body>
+          </html>
+          """, encoding="utf-8")
+
+          for page in source.rglob("*.html"):
+              path = page.relative_to(source)
+              target = path
+              # Send former Quarto filenames straight to the current chapter.
+              alias = re.search(r'var redirects = (\{.*?\});', page.read_text(encoding="utf-8"))
+              if alias:
+                  targets = json.loads(alias[1])
+                  if set(targets) == {""}:
+                      target = path.with_name(targets[""])
+              if not (source / target).is_file():
+                  raise ValueError(f"Missing destination for {page}: {target}")
+              redirect(path, "" if target == Path("index.html") else target.as_posix())
+
+          # A directory index lets browsers follow the old download URL to the live EPUB.
+          for book in source.glob("*.epub"):
+              redirect(Path(book.name) / "index.html", book.name)
+      - name: Upload Pages site
         uses: actions/upload-pages-artifact@v4
         with:
-          path: docs
+          path: ${{ github.repository == 'warrenchang/decisionbook' && 'redirects' || 'docs' }}
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
