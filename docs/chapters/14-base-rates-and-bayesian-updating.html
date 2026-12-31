@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-2f0b64520798c070da39532f3aaa21d8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-ad44d8fde9b2e84d93b6910d70c73f5d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -331,8 +331,8 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/22-deciding-for-a-better-life.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Deciding for a Better Life</span></span></a>
+  <a href="../chapters/22-choice-and-well-being.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Choice and Well-Being</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -384,8 +384,8 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/28-social-influence.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Social Influence</span></span></a>
+  <a href="../chapters/28-compliance-authority-and-group-decisions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Compliance, Authority, and Group Decisions</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -431,8 +431,8 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/33-communication.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">33</span>&nbsp; <span class="chapter-title">Communication</span></span></a>
+  <a href="../chapters/33-communication-and-shared-meaning.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">33</span>&nbsp; <span class="chapter-title">Communication and Shared Meaning</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -651,15 +651,15 @@ window.Quarto = {
 </header>
 
 
-<p><em>Base Rates, Conditional Probability, and Bayesian Updating</em></p>
+<p><em>How much should a test result change your mind?</em></p>
 <div id="chapter-14-start" class="chapter-epigraph">
 <blockquote class="blockquote">
 <p>“The great tragedy of Science—the slaying of a beautiful hypothesis by an ugly fact.”</p>
 <p>— Thomas Henry Huxley, <a href="https://aleph0.clarku.edu/huxley/CE8/B-Ab.html">“Biogenesis and Abiogenesis”</a>, presidential address to the British Association, 1870</p>
 </blockquote>
 </div>
-<p>A candidate passes a screening test that is described as “80 percent accurate.” The committee wants to use the result to reduce hiring mistakes. How confident should it now be that the candidate will meet the performance standard? The number sounds decisive, but it does not yet answer the question. Eighty percent of <em>what</em>? How common are strong performers in the applicant pool? How often does the screen pass a weaker candidate? Was the test validated on a comparable population and outcome?</p>
-<p>The committee needs to know how many applicants who pass will perform well. The report may instead say how many strong performers pass. One starts with everyone who passed; the other starts with everyone who meets the performance standard. Confusing the two groups could turn an informative screen into unjustified confidence about whom to hire. We will begin by counting them separately, then use that distinction to interpret the evidence. The optional mathematical analyses express the same reasoning in notation.</p>
+<p>A candidate passes a hiring test described as “80 percent accurate.” A committee member is ready to make an offer. She thinks there is an 80 percent chance the candidate will meet the performance standard.</p>
+<p>You look up the figure. Of the applicants who would perform well, 80 percent pass. The committee wants to know how many of those who pass would perform well. How far apart could those two percentages be?</p>
 <div class="core-idea callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -670,7 +670,7 @@ window.Quarto = {
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>A positive screen can come from someone who meets the standard or someone who does not. To interpret the result, count both routes in the relevant population. Bayes’ rule organizes this comparison, while its usefulness depends on the evidence and assumptions supplied to it.</p>
+<p>Some applicants pass because the test correctly identifies a strong performer. Others pass despite falling short of the standard. To judge what a pass tells you, count both groups in the pool you are hiring from. Bayes’ rule shows how to put those counts together.</p>
 </div>
 </div>
 <section id="learning-goals" class="level2">
@@ -683,8 +683,8 @@ window.Quarto = {
 </section>
 <section id="worked-update-the-same-screen-in-two-applicant-pools" class="level2">
 <h2 data-anchor-id="worked-update-the-same-screen-in-two-applicant-pools">A test result depends on the starting population</h2>
-<p>A validated screen may look like a portable measure of candidate quality. Yet the same positive result can mean different things in different applicant pools. To see why, return to the hiring screen.</p>
-<p>Suppose the screen passes 80% of applicants who would meet the standard and 30% of applicants who would fall short. Compare two pools of 10,000. One includes 20% who would meet the standard. A preselected pool includes 50%. Assume the screen works at the same rates in both.</p>
+<p>Imagine using the same test for an open recruitment drive and for a group that has already gone through an initial selection.</p>
+<p>Each pool has 10,000 applicants. In the broad pool, 20% would meet the performance standard. In the preselected pool, 50% would. In both pools, the screen passes 80% of those who would meet the standard and 30% of those who would fall short.</p>
 <p><strong>Predict first.</strong> Of the applicants who pass the screen, what share would meet the standard in each pool? Use the totals at the ends of the bars in <a href="#fig-probability-judgment-map" class="quarto-xref">Figure&nbsp;<span>14.1</span></a>. Write down the numerator and denominator for each answer before dividing.</p>
 <div id="fig-probability-judgment-map" class="phone-fit reading-chart quarto-float quarto-figure quarto-figure-center" alt="In the broad pool, 4,000 applicants pass. Of these, 1,600 would meet the standard and 2,400 would fall short. In the preselected pool, 5,500 pass. Of these, 4,000 would meet the standard and 1,500 would fall short.">
 <figure class="quarto-float quarto-float-fig figure">
@@ -696,18 +696,24 @@ Figure&nbsp;14.1: Applicants who pass the screen in two hypothetical pools of 10
 </figcaption>
 </figure>
 </div>
-<p>In the broad pool, 1,600 of 4,000 applicants with positive screens would meet the standard, or <strong>40%</strong>. In the preselected pool, 4,000 of 5,500 would meet it, or about <strong>72.7%</strong>. Interpreting a positive result requires the starting population and evidence that the sensitivity and false-positive rate carry across pools.</p>
+<p>In the broad pool, 2,000 applicants would meet the standard. Of these, 1,600 pass. Another 2,400 pass despite falling short. So 1,600 of the 4,000 who pass would meet the standard, or <strong>40%</strong>.</p>
+<p>In the preselected pool, the same test picks up 4,000 of the 5,000 strong performers. Add 1,500 others who pass and you have 4,000 strong performers out of 5,500, or about <strong>72.7%</strong>. In both pools the test passed 80% of the strong applicants and 30% of the weaker ones. What changed was the mix of people who walked through the door.</p>
+<p>What if a colleague wants to know how often the screen got it right overall? Count a pass for a strong applicant and a fail for a weaker applicant as correct. In the broad pool that gives 1,600 + 5,600 correct classifications out of 10,000, or <strong>72%</strong>. In the preselected pool it gives 4,000 + 3,500, or <strong>75%</strong>. Which of these figures would you use if all you knew about an applicant was the pool and a passing score?</p>
 </section>
 <section id="conditional-direction-matters" class="level2">
 <h2 data-anchor-id="conditional-direction-matters">Conditional direction matters</h2>
-<p>A <strong>conditional probability</strong> concerns a specified group of cases. In the hiring example, asking what share of strong performers pass starts with the strong performers. The committee instead needs the share of those who pass who are strong performers. Changing the starting group changes the question.</p>
-<p>The same reversal appears in court. A one-in-a-million probability of a DNA profile among unrelated people is not a one-in-a-million probability that a matched defendant is innocent. The latter depends on how the suspect was selected, how many people were compared, laboratory error, relatedness, the prior probability of different sources, and the rest of the case (Thompson &amp; Schumann, 1987).</p>
+<p>A <strong>conditional probability</strong> tells you how often something happens within a specified group. You can see the direction of the question in the denominator. Start with the 2,000 strong performers and 1,600 of them pass. Start with the 4,000 who pass and 1,600 are strong performers. The numerator stays the same while the denominator doubles.</p>
+<p>The same reversal matters in court. Suppose one in a million unrelated people would match a DNA profile. To estimate the chance that a defendant who matches is innocent, we need to know how investigators selected the suspect, how many people they compared, the possibility of laboratory error, relatedness, how likely different sources were beforehand, and the rest of the evidence (Thompson &amp; Schumann, 1987).</p>
 </section>
 <section id="bayes-rule-restores-the-alternatives" class="level2">
 <h2 data-anchor-id="bayes-rule-restores-the-alternatives">Bayes’ rule restores the alternatives</h2>
-<p>A positive result supports an explanation when it is more expected under that explanation than under its alternatives. Counting only the cases where the explanation is true leaves out the competing route to the same evidence. Bayes’ rule brings both routes into the comparison.</p>
-<p>The <strong>prior</strong> gives the starting probability, which is the prevalence of strong performance in this screening example. The <strong>likelihood</strong> asks how probable the evidence would be if the explanation held. The competing likelihood asks how often the same evidence appears without that explanation. The <strong>posterior</strong> is the probability after incorporating the evidence (Bayes, 1763).</p>
-<p>To update, count the cases where the explanation produces the evidence, then compare them with <em>all</em> cases that could produce it. For the hiring screen, both strong and weaker performers can pass.</p>
+<p>In the broad pool, a pass doubles the estimated chance of strong performance from 20% to 40%. It helps because strong performers are more likely to pass than weaker ones. The committee still faces a pool of successful test takers in which most would fall short on the job.</p>
+<p>You have already used <strong>Bayes’ rule</strong> (Bayes, 1763). Here are the three parts of the calculation.</p>
+<ul>
+<li>The <strong>prior</strong> is your starting probability. Before you learn the test result, the base rate of strong performance in the broad pool is 20%.</li>
+<li>The <strong>likelihood</strong> tells you how probable the evidence is under each explanation. A strong performer passes with probability 80%, the test’s <em>sensitivity</em>. A weaker performer passes with probability 30%, the <em>false-positive rate</em>.</li>
+<li>The <strong>posterior</strong> is the probability after you take the evidence into account. Of everyone who passed, 40% would perform well.</li>
+</ul>
 <div id="math-bayes-rule">
 <div class="research-lens mathematical-analysis callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
@@ -721,11 +727,11 @@ Figure&nbsp;14.1: Applicants who pass the screen in two hypothetical pools of 10
 </div>
 <div id="callout-2" class="callout-2-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>If <span class="math inline">\(A\)</span> and <span class="math inline">\(A^c\)</span> partition the cases, total probability rebuilds the denominator:</p>
+<p>If <span class="math inline">\(A\)</span> and <span class="math inline">\(A^c\)</span> partition the cases, we can count both routes to <span class="math inline">\(B\)</span> using the law of total probability.</p>
 <p><span class="math display">\[
 P(B)=P(B\mid A)P(A)+P(B\mid A^c)P(A^c).
 \]</span></p>
-<p>Bayes’ rule then reverses the conditioning without reversing the evidence:</p>
+<p>Dividing the probability of both <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span> by the probability of <span class="math inline">\(B\)</span> gives Bayes’ rule.</p>
 <p><span class="math display">\[
 P(A\mid B)=
 \frac{P(B\mid A)P(A)}
@@ -736,36 +742,34 @@ P(A\mid B)=
 </div>
 </div>
 </div>
-<p>For the committee, the update is useful only if these inputs describe the applicants and performance standard it actually faces. Selection into the pool, changes in working conditions, and uncertainty about the test’s error rates all affect that judgment.</p>
+<p>In an actual hiring decision, check whether the screen’s sensitivity and false-positive rate carry over to the applicant pool. Prior selection and working conditions can differ from those in the validation study, and estimates of both error rates carry uncertainty.</p>
 </section>
 <section id="natural-frequencies-make-bayes-visible" class="level2">
 <h2 data-anchor-id="natural-frequencies-make-bayes-visible">Natural frequencies make Bayes visible</h2>
-<p>Hoffrage and Gigerenzer (1998) gave 48 physicians information about diagnostic tests and asked them to estimate the probability of disease after a positive result. Each physician received some problems as probabilities and others as natural frequencies. Across the problems, the proportion of solutions classified as Bayesian rose from 10% with probabilities to 46% with frequencies. No extra medical finding had been supplied; the representation made the relevant groups easier to compare. Frequencies did not eliminate error, but they helped many more respondents reconstruct the right denominator.</p>
-<p>The following hypothetical example shows how that representation works. Suppose 1 percent of a population has a disease. A test is positive for 90 percent of people who have it and for 9 percent of people who do not. A person tests positive. The tempting answer is 90 percent, but that describes how often people with the disease test positive. We need to know how often people with a positive test have the disease.</p>
-<p>Imagine 10,000 people:</p>
+<p>Would it help to give people the counts directly? Hoffrage and Gigerenzer (1998) asked 48 physicians to estimate the chance of disease after a positive test. Each physician received some problems as probabilities and others as natural frequencies. Across the problems, the share of solutions classified as Bayesian rose from 10% with probabilities to 46% with frequencies. The physicians had the same medical information in a form that made the groups easier to compare.</p>
+<p>Try a hypothetical example. A disease affects 1 percent of a population. A test is positive for 90 percent of people with the disease and 9 percent of those without it. You see a positive result. How likely is it that the person has the disease?</p>
+<p>Imagine testing 10,000 people.</p>
 <ul>
-<li>100 have the disease; 90 test positive.</li>
-<li>9,900 do not; 891 test positive.</li>
-<li>Of 981 positive tests, 90 are true positives.</li>
+<li>Of the 100 with the disease, 90 test positive.</li>
+<li>Of the 9,900 without it, 891 test positive.</li>
 </ul>
-<p>That gives a probability of about 9.17% for a person who tests positive.</p>
-<p>As in the hiring comparison, the denominator includes everyone with a positive result. Natural frequencies make both routes visible (Gigerenzer &amp; Hoffrage, 1995).</p>
+<p>That gives 981 positive tests. Only 90 of those people have the disease, about <strong>9.17%</strong>. The test catches 90 percent of cases, yet most positive results come from the much larger group without the disease. Natural frequencies make that imbalance visible (Gigerenzer &amp; Hoffrage, 1995).</p>
 </section>
 <section id="probability-begins-with-a-model" class="level2">
 <h2 data-anchor-id="probability-begins-with-a-model">Probability begins with a model</h2>
 <p>Counting routes to a positive test was manageable because the two groups covered everyone and never overlapped. A project can be delayed by a supplier, by software, or by both. How do we count routes when the same case can occur in more than one group?</p>
-<p>A <strong>sample space</strong> lists the elementary outcomes allowed by a model. An <strong>event</strong> collects the outcomes of interest, such as finishing a project by Friday. Probabilities range from zero to one, and the probability of some outcome in the complete sample space is one. Probabilities add when events are mutually exclusive. Calling a coin fair, successive observations independent, or an applicant pool comparable to the validation sample are substantive assumptions.</p>
+<p>Start with a model of what could happen. Its <strong>sample space</strong> lists all the possible individual outcomes. An <strong>event</strong> groups outcomes of interest, such as all the ways a project could finish by Friday. Each probability lies between zero and one. The probability that <em>some</em> outcome in the sample space occurs is one. When two events cannot happen together, they are <strong>mutually exclusive</strong> and we can add their probabilities.</p>
+<p>The model also includes assumptions. How do we know the coin is fair, the observations are independent, or the applicant pool resembles the one used to validate the test?</p>
 <p><span id="complement-preserve-the-event-boundary"></span></p>
-<p>An event and its <strong>complement</strong> cover all possibilities without overlapping. If a project has a 70% probability of finishing by Friday, the remaining 30% is the probability of not finishing by Friday under the same model. “Not finished by Friday” is not the same event as “the project fails.” A complement works only when the time horizon and outcome definition remain fixed.</p>
+<p>If the project has a 70% chance of finishing by Friday, it has a 30% chance of missing that deadline. These events cover every possibility and never overlap. Each is the other’s <strong>complement</strong>. A project that finishes on Monday may still succeed, so the 30% tells you the chance of a missed deadline and leaves the chance of outright failure open.</p>
 <p><span id="and-use-the-conditional-branch"></span></p>
-<p>To find the probability that two events both occur, start with the chance of the first and multiply by the chance of the second <em>among cases where the first occurs</em>. If the events are independent, learning that the first occurred does not change the chance of the second.</p>
-<p>Independence is not the same as mutual exclusivity. Rain and traffic delay can occur together and may be dependent. Two cards drawn without replacement are dependent because the first draw changes the deck.</p>
+<p>The <strong>intersection</strong> of two events consists of the cases where both occur. Multiply the chance of the first by the chance of the second <em>among cases where the first occurs</em>. If the events are <strong>independent</strong>, learning that the first occurred leaves the probability of the second unchanged.</p>
+<p>Mutually exclusive events cannot occur together. Rain and traffic delays can occur together, and knowing it is raining might change your estimate of a delay. Two draws from a deck without replacement are dependent because the first draw changes the deck.</p>
 <p><span id="or-restore-the-overlap"></span></p>
-<p>To find the probability that at least one of two events occurs, add their probabilities and subtract the overlap. That last step prevents double counting.</p>
-<p>A project can be delayed by a supplier problem, a software problem, or both. Adding the separate probabilities as though the routes were disjoint exaggerates total risk; considering only the most vivid route understates it.</p>
+<p>The <strong>union</strong> of two events includes every case in which at least one occurs. Add the probabilities of a supplier delay and a software delay. A project delayed by both now appears twice, so subtract the overlap once. Counting only the more memorable cause would miss projects delayed solely by the other one.</p>
 <p><span id="compound-events-in-a-project"></span></p>
-<p>For a numerical check, suppose a launch requires five stages, each with a 90% chance of finishing on time, and assume the stage outcomes are independent. The chance that <strong>all five</strong> finish on time is <span class="math inline">\(0.9^5 = 0.59049\)</span>, about 59%. The chance that <strong>at least one</strong> misses its deadline is the complement, about 41%. Each component can look reliable while the complete chain is much less so. If a shared supplier or team links the stages, the independence assumption fails and the multiplication must use conditional probabilities. Listing dependencies is part of the forecast, not a detail to add after calculating it.</p>
-<p>Conditional probability also makes independence explicit. Events are independent when learning one does not change the probability of the other. Zero correlation is not generally equivalent to independence: it rules out one linear relationship, not every probabilistic dependence.</p>
+<p>Suppose a launch requires five stages, each with a 90% chance of finishing on time. If the outcomes are independent, the chance that <strong>all five</strong> finish on time is <span class="math inline">\(0.9^5 = 0.59049\)</span>, about 59%. The chance that <strong>at least one</strong> misses its deadline is the complement, about 41%.</p>
+<p>Before using that forecast, check who does the work. Trouble at a shared supplier could delay several stages together. Even if every pair of stages were independent, that alone would not establish independence of all five. For the project forecast, ask how likely each stage is to finish on time given that the earlier ones did.</p>
 <div id="math-probability-rules">
 <div class="research-lens mathematical-analysis callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
@@ -863,14 +867,14 @@ Table&nbsp;14.1: Cases with a goat reveal out of two per car location
 </div>
 </div>
 </div>
-<p>This comparison is why the sampling rule belongs in a probability model (Gill, 2011). When someone shows you a favorable case, ask how they selected it from the cases they could have shown.</p>
+<p>You saw a goat in both games. One host had to show you one. The other could have ended the game by revealing the car. That difference changes what you learn from seeing a goat (Gill, 2011).</p>
 </section>
 </section>
 <section id="reference-classes-are-judgment-calls" class="level2">
 <h2 data-anchor-id="reference-classes-are-judgment-calls">Reference classes are judgment calls</h2>
-<p>The calculation asks for a base rate, but the decision rarely supplies an uncontested comparison group. Should a start-up be compared with all new firms, firms in the same sector, firms at the same funding stage, or firms with similarly experienced founders? A narrow class may be more relevant but noisier. A broad class is more stable but less tailored. Choosing the class is therefore part of the substantive judgment, and it can change the recommendation even when the arithmetic is correct.</p>
-<p>Base-rate neglect is more likely when individuating detail feels causal and the statistic feels incidental (Bar-Hillel, 1980). The outside view therefore begins with comparable cases before explaining why the focal case differs (Kahneman &amp; Lovallo, 1993). A defensible analysis reports several nested classes, shows whether the conclusion changes, and identifies which differences are genuinely diagnostic. <a href="../chapters/15-randomness-and-overconfidence.html#small-samples-swing-widely">Chapter 15</a> examines the sampling uncertainty that remains even after the class is well chosen.</p>
-<p>Return to hiring. The base rate should concern future performance under the organization’s role, support, and criterion—not an undefined pool of “talent.” The screen’s sensitivity and false-positive rate must come from a comparable applicant population. If the criterion rewards manager similarity rather than job output, the posterior can be mathematically correct and substantively wrong.</p>
+<p>A start-up founder shows you three firms like hers that succeeded. How did she pick them? To estimate a base rate you need the firms that could have made the list, including the ones that failed. Would you count all new firms, those in her sector, or only those at the same funding stage? With each restriction you may get a closer match and fewer cases to learn from.</p>
+<p>When a detail about the firm suggests a compelling cause of success, it is easy to give the broader record too little weight. This is <strong>base-rate neglect</strong> (Bar-Hillel, 1980). The <strong>outside view</strong> starts with comparable cases before asking how this firm differs (Kahneman &amp; Lovallo, 1993). Compare several successively narrower groups. Where does your conclusion change? Which differences predict success? <a href="../chapters/15-randomness-and-overconfidence.html#small-samples-swing-widely">Chapter 15</a> examines how much the estimate can vary by chance.</p>
+<p>For the hiring committee, the reference class should reflect the job, the support employees receive, and the standard they have to meet. Check what the test actually predicted in a comparable population. If managers rewarded people who resembled them, a precise forecast of their ratings could still tell you little about the quality of the work.</p>
 <p><span id="research-lens-conjunction-disjunction-and-dilution"></span></p>
 <div class="research-lens callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -882,9 +886,9 @@ Table&nbsp;14.1: Cases with a goat reveal out of two per car location
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><a href="../chapters/09-availability-affect-and-representativeness.html#when-category-fit-substitutes-for-probability-resemblance">Chapter 9</a> showed why a coherent story can feel probable. The set relation is straightforward: requiring two conditions cannot make an event more probable than requiring just one, while allowing either of two routes cannot make it less probable than either route alone.</p>
-<p>Adding a condition makes the event a subset. “A bank teller active in a social movement” cannot be more probable than “a bank teller,” however well the detail matches the description (Tversky &amp; Kahneman, 1983). By contrast, adding alternative routes expands a union. The probability that a project is delayed by <em>at least one</em> of several causes cannot be smaller than the probability of any single route, though overlaps must be handled rather than simply added.</p>
-<p>More detail is not always more information. Weakly diagnostic detail can dilute attention to stronger evidence. Sivanathan and Kakkar (2017) found that adding minor side effects to serious drug side effects could reduce perceived overall severity. Group evidence by severity, probability, and decision relevance so completeness does not destroy structure.</p>
+<p>Return to Linda in <a href="../chapters/09-availability-affect-and-representativeness.html#when-category-fit-substitutes-for-probability-resemblance">Chapter 9</a>. Adding “active in a social movement” to “bank teller” makes the story fit better, but it can only narrow the set of people who qualify or leave it unchanged. The conjunction cannot be more probable than either condition alone (Tversky &amp; Kahneman, 1983).</p>
+<p>A disjunction works the other way. Allowing a supplier <em>or</em> a software delay covers at least as many projects as either cause alone. The only question is how much overlap to subtract.</p>
+<p>Adding detail to a description can also dilute the weight people give important evidence. Sivanathan and Kakkar (2017) found that listing minor side effects alongside serious ones could reduce judgments of a drug’s overall severity. Group the effects by severity, probability, and relevance to the decision so readers can see which deserve the most weight.</p>
 </div>
 </div>
 <div class="callout callout-style-default callout-tip no-icon callout-titled">
@@ -897,11 +901,11 @@ Table&nbsp;14.1: Cases with a goat reveal out of two per car location
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>For each prompt, write the target conditional before answering.</p>
+<p>For each prompt, identify the group you need to count and what you still need to learn about it.</p>
 <ol type="1">
 <li>Seventy percent of successful trainees used a practice platform. What additional quantities are needed to estimate the probability of success among platform users?</li>
 <li>Ten percent of projects suffer supplier delay and 12% suffer software delay. What must be known before adding the percentages?</li>
-<li>A screen validated in experienced applicants is applied to entry-level applicants. Which part of the Bayesian model may no longer transport?</li>
+<li>A screen validated in experienced applicants is applied to entry-level applicants. Which parts of the Bayesian calculation might change?</li>
 </ol>
 </div>
 </div>
@@ -911,14 +915,31 @@ Table&nbsp;14.1: Cases with a goat reveal out of two per car location
 <details class="exercise-disclosure"><summary>Open exercise</summary>
 <div>
 <p>Take one positive test, screening result, warning signal, or performance indicator. For a one-page <strong>Bayesian audit</strong>, state the conditional probability you need and defend two plausible reference classes. Draw a tree for 10,000 cases in each class. Show how many true and false positives each produces and identify one omitted alternative or measurement problem.</p>
-<p>Would you act on a positive result? Try a simple rule first. Suppose a false alarm costs two units, missing a real problem costs one, and correct decisions cost nothing. Imagine three cases, each with a two-thirds chance of a problem. Acting on all three gives you one false alarm on average, at an expected cost of two units. Doing nothing gives you two missed cases on average, also at an expected cost of two units. Acting has the lower expected cost once the probability of a problem exceeds <strong>two thirds</strong>.</p>
+<p>Return to the <a href="#worked-update-the-same-screen-in-two-applicant-pools">two applicant pools</a>. Suppose a mistaken yes costs two units, a mistaken no costs one, and a correct decision costs nothing. An applicant passes. Would you say yes in both pools?</p>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Compare the costs
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Imagine three applicants, each with a two-thirds chance of meeting the standard. Hire all three and you expect one hire who falls short, costing two units. Turn all three down and you expect to miss two strong performers, also costing two units. Saying yes costs less on average once the probability exceeds <strong>two thirds</strong>.</p>
+<p>For a passing applicant in the broad pool, the probability is 40%. In the preselected pool it is 72.7%. With these costs and this evidence, you would say no in the first pool and yes in the second. How would your decisions change if the two kinds of mistakes traded costs?</p>
+</div>
+</div>
+</div>
 <p>Which consequences matter in your own case, and who bears them? Give a cutoff you can defend or say what you still need to learn. <a href="../chapters/42-deciding-with-data-and-ai.html#one-rain-forecast-two-sensible-choices">Chapter 42</a> revisits how the cost of each mistake changes the action.</p>
 </div>
 </details>
 </section>
 <section id="take-it-forward" class="level2">
 <h2 data-anchor-id="take-it-forward">Take it forward</h2>
-<p>The committee can now replace “the screen is 80 percent accurate” with a meaningful account: who was screened, how often each kind of applicant passed, and what a positive result implies in this pool. Before using a striking percentage, identify its denominator and the alternative route by which the same evidence could appear.</p>
+<p>When someone tells you a screen is 80 percent accurate, ask, <strong>“Eighty out of which hundred?”</strong> A hundred strong applicants, a hundred people who passed, or a hundred people who took the test?</p>
 </section>
 <section id="practice-c14" class="level2">
 <h2 data-anchor-id="practice-c14">Chapter practice</h2>

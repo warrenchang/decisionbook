@@ -105,12 +105,12 @@ A commuter deliberately searches for platform numbers, then looks toward a sudde
 - Two instances of post-choice rationalization | Neither involves explaining a completed choice.
 
 ## C03.04 | attention-design | medium | apply | 3
-Reviewers routinely overlook maintenance costs buried in procurement files. Which redesign most directly makes that evidence enter the comparison?
-+ Require a maintenance-cost field beside each purchase price. | The neglected attribute becomes visible at the comparison point.
-- Add a longer general introduction to each file. | More text need not direct attention to maintenance.
-- Move the purchase price into a larger typeface. | This further privileges the already salient attribute.
-- Ask reviewers to remember all previous procurements. | An unspecific memory demand does not expose the missing evidence.
-- Display the supplier's logo beside the final score. | The logo is unrelated to the neglected cost.
+Two editors miss a deadline. Maya opens a message while filing her review and goes on to another task. She remembers the unfinished review when she sees it later. Leo keeps his review open and spends an hour wondering how to tell the author that a central claim is wrong. Which change best addresses each obstacle?
++ Return Maya to the draft after interruptions. Help Leo formulate the objection. | Maya lost track of an intention. Leo already has it in mind and needs a way to begin the difficult feedback.
+- Give Maya a template for objections. Send Leo a reminder after each interruption. | The template addresses Leo's difficulty, while the return cue fits Maya's.
+- Ask both editors to set a second alarm shortly before the deadline. | An alarm might bring Maya back. Leo spent the hour looking at the task.
+- Have both editors reserve the last hour for uninterrupted writing. | Reducing interruptions could help Maya. Leo already spent an hour facing the problem of what to say.
+- Ask Maya to silence alerts tomorrow. Have Leo keep the review visible today. | Preventing interruptions may help Maya. The review was already visible to Leo.
 
 ## C03.05 | measurement-limits | hard | analyze | 3
 A dashboard ranks teams only by volume. Team A handles 120 cases with 90% accuracy; B handles 100 with 98% accuracy. Policy requires at least 95% accuracy, then maximizes volume among qualifying teams. Which ranking follows?
@@ -248,29 +248,29 @@ After a covert swap, a participant explains why she preferred the picture she ac
 - The experiment measures the participant's risk aversion. | No risky choice is involved.
 - Giving an explanation proves the swap was detected. | Explanation can occur without detecting the substitution.
 
-## C07.02 | dissonance | easy | apply | 7
-After freely choosing one of two similar courses, a student emphasizes the chosen course's strengths and dismisses the rejected course. Which process fits this post-choice change?
-+ Reducing cognitive dissonance | Re-evaluation makes the completed choice easier to justify.
-- Reversing a conditional probability | No conditional probability is being calculated.
-- Applying a fixed monetary exchange rate | The judgment concerns attitudes, not currency.
-- Detecting a change in the course descriptions | The stem specifies a change in evaluation, not course information.
-- Updating from a new course grade | No grade or new performance evidence is supplied.
+## C07.02 | dissonance | medium | analyze | 7
+Students rate two courses equally. A week later, they rate them again and then choose one. The course they choose received a higher second rating than the alternative, on average. What does the order of events tell us?
++ The second ratings already favor the eventual choice, so recording the choice cannot explain that gap. | The recorded choice came last. The earlier ratings could have obscured a preference that the next ratings and the choice both revealed.
+- The act of recording a choice helped students resolve their doubts by changing their second ratings. | Both ratings were already recorded by the time the choice was made.
+- The initial tie shows that the students had equally strong preferences for the two courses. | Two equal scores can hide a small preference.
+- The higher second rating caused the students to choose that course over the other one. | A preference could have influenced both the rating and the later choice.
+- The gap measures how much students would have changed their ratings after making their choice. | To estimate an effect of choosing, compare with students assigned to choose between the two ratings.
 
-## C07.03 | decision-record | medium | apply | 7
-A committee rewrites its reasons after learning a project's result. Which practice most directly supports later learning about the original reasoning?
-+ Date the forecast, assumptions, and reasons before acting. | A contemporaneous record separates prior beliefs from later explanations.
-- Ask only the most confident member to recall the meeting. | Confidence does not preserve an unbiased record.
-- Write the minutes after the final outcome is known. | This permits the same retrospective reconstruction.
-- Remove forecasts from the evaluation discussion. | Without forecasts, prediction quality cannot be assessed.
-- Judge the process solely by whether the project succeeded. | Outcome alone mixes decision quality with luck.
+## C07.03 | decision-record | easy | apply | 7
+A committee wants to know whether a project succeeded for the reason its members expected. Which record would be most useful to make before the vote?
++ The predicted result, the proposed explanation and what would cast doubt on it. | A dated prediction and a possible challenge give the committee something to compare with later evidence.
+- The alternatives on the agenda and the members who first suggested each one. | These details identify proposals and their sponsors but omit the expected consequences.
+- The criteria for approval and the members responsible for applying each one. | Evaluation criteria alone omit the committee’s explanation for how the project would work.
+- The degree of agreement and each member’s confidence in the preferred option. | Confidence alone cannot recover the reason members expected success.
+- The expected result and the date on which the committee will review performance. | This record supports a forecast check but leaves out why members expected that result.
 
 ## C07.04 | organizational-rationalization | medium | apply | 7
-A firm calls every success evidence of its strategy and every failure an exceptional external shock. Which change most directly makes the strategy testable?
-+ Specify in advance which outcomes would count against it. | A test needs possible evidence that could challenge the claim.
-- Publish a longer narrative after each successful project. | Additional supportive narrative does not make failure informative.
-- Exclude external shocks only after seeing the outcome. | Post hoc exclusions can protect the claim from challenge.
-- Ask executives to state their confidence more forcefully. | Confidence is not a disconfirmation rule.
-- Replace recorded results with employees' recollections. | This weakens rather than strengthens the evidence.
+After her firm's rapid growth, a founder tells investors that she expanded because she had anticipated demand in a new market. Which evidence would best distinguish that account from a convincing story assembled after the event?
++ Her predecision forecasts for proposed expansions, including those she rejected. | Earlier forecasts establish timing. Rejected projects let us check whether her forecasts distinguished the projects she pursued from the ones she turned down.
+- Interviews with successful founders about how they identified emerging markets. | These interviews select successes and cannot establish what this founder believed at the time.
+- Her current account to employees compared with the version prepared for investors. | Comparing audiences can expose differences in emphasis. Both accounts were composed after the outcome.
+- The growth of the new market compared with the growth of the firm's old market. | The market may have grown even if the founder had other reasons for expanding.
+- Customer interviews about the advantages they found in the firm's new offering. | Customers can explain demand without knowing what motivated the earlier investment.
 
 ## C07.05 | causes-and-justifications | hard | analyze | 7
 A panel says experience drove its hiring choice. Records contain applicants' experience, initial ratings of speaking polish, and rankings made before discussion. Which analysis best tests that explanation against a polish-based rival?

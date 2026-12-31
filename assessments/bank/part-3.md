@@ -249,12 +249,12 @@ A person records pleasant moments throughout a trip but later judges the whole t
 - Risk versus ambiguity | The key contrast is not known versus unknown probabilities.
 
 ## C22.02 | anticipatory-utility | easy | apply | 22
-A traveler feels happier during ordinary workdays after booking a holiday. Which concept can account for this benefit before departure?
-+ Anticipatory utility | Looking forward to a future experience can provide present enjoyment.
-- Remembered utility | Remembered utility concerns an evaluation of a past experience.
-- Hedonic adaptation | Adaptation concerns adjustment to a changed condition over time.
-- Duration neglect | Duration neglect concerns how an episode's length enters its evaluation.
-- Projection bias | Projection bias concerns mispredicting future preferences from a current state.
+A traveler looks forward to a holiday for weeks. The hotel is pleasant but falls short of what she imagined. Compared with expecting exactly the room she got, how could her higher expectations affect her feelings while waiting and on arrival?
++ More enjoyment while waiting and more disappointment on arrival. | Anticipation can be rewarding. The expected experience also sets a standard for judging the actual one.
+- More enjoyment while waiting and less disappointment because she had expected more. | A higher standard can make the same pleasant room feel more disappointing.
+- Less enjoyment while waiting because the room will fall short, then relief on arrival. | This gives her information during the wait that she acquires only on arrival.
+- Unchanged feelings while waiting and disappointment once she sees the room. | Looking forward to the holiday can itself be a source of enjoyment.
+- Pleasure while waiting and satisfaction on arrival determined by the room alone. | The same room can feel different depending on the room she pictured.
 
 ## C22.03 | focusing-illusion | medium | apply | 22
 While considering a move, someone imagines sunshine and neglects commuting, friendships, and work. Which revision best addresses the focusing illusion?

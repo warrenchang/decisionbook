@@ -12,15 +12,17 @@ aliases:
 
 *A practical workflow for designing, implementing, analyzing, and reporting behavioral experiments*
 
-A clinic introduces a shorter appointment reminder, and attendance rises. The staff would like to keep it and expand its use. Yet attendance might also have risen because the season changed or a different group of patients received appointments. Acting on the wrong explanation could direct time and money toward a reminder that made no difference. What comparison would let the clinic decide whether the change deserves credit?
+The [clinic in Chapter 40](../chapters/40-choice-architecture.qmd#worked-example-missed-appointments) decides to shorten its appointment reminder. Attendance goes up. The staff want to use the new message at every branch.
 
-Before planning that comparison, the clinic needs to establish what earlier reminder research has already answered. [Appendix C](appendix-literature-review.qmd#review-to-study) explains how a literature review can identify the remaining uncertainty and show why a new study would matter.
+Would attendance have risen anyway? The season changed. So did the mix of patients with appointments. How could the clinic find out how much credit the new reminder deserves?
 
-If the clinic can assign different reminders before appointments take place, it can compare attendance over the same period. What must it decide before sending the messages, and which records will it need afterward? The [worked study](#worked-study-from-question-to-report) lets you follow that comparison from the protocol through the calculation, using generated patient outcomes.
+First, find out what earlier reminder studies have already settled. [Appendix C](appendix-literature-review.qmd#review-to-study) shows how a literature review can reveal which comparison is still worth making.
+
+Suppose the clinic can assign some patients the standard reminder and others the shorter one during the same period. What must it decide before sending the messages? Which records will it need afterward? The [worked study](#worked-study-from-question-to-report) follows that comparison from the protocol through the calculation, using simulated patient outcomes.
 
 ## The experimental workflow
 
-The five phases in @tbl-experimental-workflow turn the clinic's question into a study whose decisions and results can be examined. Each leaves a record needed to interpret the next: the question determines the comparison, the design determines what must be recorded, and those records determine which conclusion the analysis can support.
+Imagine another clinic wants to repeat your study. Could its staff tell which patients to include, which messages to send, and how to count a missed appointment? The last column of @tbl-experimental-workflow shows what to keep at each stage.
 
 | Phase | Key action | Record to carry forward |
 | --- | --- | --- |
@@ -31,18 +33,18 @@ The five phases in @tbl-experimental-workflow turn the clinic's question into a 
 | [**5. Report and preserve**](#report-reproduce-and-extend) | Report estimates and uncertainty within the design’s limits. | Report, reproducibility package, access rules and correction procedure |
 : From an experimental question to a reusable record {#tbl-experimental-workflow}
 
-The [design card](#the-one-page-evidence-design-card) collects the decisions to make before data collection. In the sections below, return to the clinic whenever a technical distinction becomes difficult to follow: what would it change about the reminder comparison?
+Use the [design card](#the-one-page-evidence-design-card) to record your choices before collecting data.
 
 ## Start with the claim you want to earn
 
-The reminder example allows four different questions:
+What does the clinic want to know?
 
 - **Description:** By how much did attendance rise?
 - **Prediction:** Which patients are likely to miss a future appointment?
 - **Causation:** What would attendance have been without the new reminder?
 - **Mechanism:** Did the reminder work by improving comprehension, attracting attention, or changing something else?
 
-A before–after count could answer the descriptive question while leaving the others unresolved. To estimate the reminder's effect, we need a credible comparison; to explain its mechanism, we need evidence that separates the possible pathways.
+The before-and-after count answers the first question. To answer the third, we need to estimate what would have happened without the change. To answer the fourth, we need a way to tell whether the message helped patients notice the appointment, understand it, or both.
 
 []{#fig-claim-to-design-pipeline}
 
@@ -120,7 +122,7 @@ Mechanism is harder still. Showing that treatment changes a proposed mediator an
 
 An individual's causal effect is the difference between what would happen to that person under treatment and what would happen under control in the same setting.
 
-Only one potential outcome is observed. The missing one is the **counterfactual problem**. A comparison group is useful when its average outcome represents what would have happened to the treated group without treatment. It cannot reveal each treated person's individual effect.
+For the same appointment, we can observe attendance under only one reminder. That’s the **counterfactual problem**. A good comparison group tells us how the treated group would have done *on average* without the treatment. We still don’t know which individual patients came because of the message.
 
 :::: {#math-potential-outcomes}
 ::: {.callout-note .research-lens .mathematical-analysis icon=false collapse=true}
@@ -168,7 +170,7 @@ No design dominates on every dimension. Control can improve internal validity an
 
 []{#randomization-in-practice}
 
-The clinic may have capacity to offer additional appointment support to only some eligible patients. A lottery within that eligible group can allocate scarce places and create a comparison. Fix eligibility before the draw; if only borderline cases enter the lottery, the causal conclusion concerns that group.
+Suppose the clinic can offer extra appointment support to only some eligible patients. A lottery can both allocate the available places and create a comparison. Decide who qualifies before the draw. If only borderline cases enter the lottery, that’s the group the comparison tells us about.
 
 A randomized **phase-in** can compare patients or clinics receiving a program earlier with those scheduled to receive it later. Compare outcomes while their exposure differs, account for calendar time, and consider whether the announcement changes behavior before delivery. Once everyone has received the program, there is no contemporaneous untreated group for that same contrast.
 
@@ -228,17 +230,17 @@ Consider two patients in A who both get the standard reminder. One volunteered a
 
 #### Balance groups at the right level {#unit-of-randomization}
 
-The **unit of randomization** is the entity whose treatment assignment is drawn. The clinic could assign individual patients, households, or whole clinics. The choice should reflect how the intervention is delivered and how people may affect one another. If family members share messages, household assignment may contain some spillovers; if a clinic changes its entire reminder system, assigning individual patients may be impractical.
+Whose name goes into the draw? The **unit of randomization** might be a patient, a household, or a whole clinic. Assigning households together can limit spillovers if family members share messages. If the clinic is replacing its entire reminder system, assigning patients individually may be impractical.
 
-The unit of randomization can differ from the unit of measurement. A study may assign clinics but record each patient's attendance. Those patient records provide information, yet patients in the same clinic share an assignment and may share other influences. The analysis must account for that dependence, for example through inference at the level of the randomized clusters. A thousand patients across two randomized clinics do not provide a thousand independently randomized comparisons.
+Suppose two clinics enroll a thousand patients and you randomly assign one clinic to each reminder. How many units did you randomize? Just two. You measured a thousand outcomes, but patients at the same clinic share an assignment and may share other influences. Plan the analysis around that dependence and the number of independently randomized clusters.
 
 Choose the level that supports credible delivery and the intended effect, then plan the number of randomized units and the analysis together. Assigning larger groups can reduce contamination while leaving fewer independent groups and less precision; it does not guarantee that effects stop at the group boundary (Duflo et al., 2007).
 
 []{#random-assignment-balances-in-expectation}
 
-Random assignment does not guarantee that realized groups are identical. With a common assignment probability, it makes assignment independent of baseline potential outcomes and covariates. Stratified designs provide the corresponding independence within strata; unequal assignment probabilities require the appropriate weighting or adjustment. Across repeated allocations under a balanced design, baseline differences average to zero; in one realized sample, chance imbalance can occur (Imbens & Rubin, 2015).
+After the draw, one group may have more patients with a history of missed appointments. Chance imbalances occur even in a well-run lottery. With a common assignment probability, randomization makes assignment independent of potential outcomes and baseline covariates. Under a balanced design, baseline differences average to zero over repeated draws. In a stratified design, independence holds within strata. Unequal assignment probabilities call for appropriate weighting or adjustment (Imbens & Rubin, 2015).
 
-This changes how balance should be used.
+What should you do when you see an imbalance?
 
 1. Verify the assignment code, unit, probabilities, strata, clusters, and allocation concealment.
 2. Report important baseline covariates by group and inspect standardized differences or design-relevant summaries.
@@ -285,7 +287,7 @@ Institutional review, data-protection law, registration, and local procedures ch
 
 ### 8. Protect the assignment during implementation
 
-Random assignment gives the clinic a basis for comparing reminder offers. Failed delivery can make the effect of assignment differ from the effect of receiving a message; missing attendance records can also compromise the comparison between assigned groups. Track each participant or unit from eligibility through assignment, delivery, outcome observation, and analysis to establish which effect the records can support.
+One patient never receives the message. Another patient’s attendance record goes missing. The first problem changes who received the reminder. The second changes whose outcome you can observe. Keep a record of each patient from eligibility through assignment, delivery, follow-up, and analysis so you can tell the two problems apart.
 
 []{#fig-participant-flow-threats}
 
@@ -323,7 +325,7 @@ The effect among those who actually received treatment is not obtained by simply
 
 Under these assumptions, divide the effect of assignment on the outcome by its effect on treatment receipt. This is the **Wald ratio**.
 
-LATE concerns the compliers whose receipt changes with this instrument, rather than everyone offered treatment (Angrist et al., 1996). With a positive first stage no greater than one, the ratio has the same sign as ITT and at least its absolute magnitude.
+LATE describes the effect for compliers, the people whose receipt of treatment changes in response to this instrument (Angrist et al., 1996).
 
 **Hypothetical calculation.** Suppose a study randomizes invitations to a job-placement service. Participation is 45% among those invited and 20% among those not invited; employment is 43% and 40%, respectively, at the same follow-up. The effect of the invitation is 3 percentage points. Under the assumptions above, the effect of participation for compliers is 12 percentage points: divide the 3-point employment increase by the 25-point increase in participation, expressing both as proportions. These are two answers to different questions. If the invitation itself motivates job search without participation, the exclusion restriction fails and the division no longer has that treatment-effect interpretation.
 
@@ -385,9 +387,9 @@ The markets receiving no offers were deliberately included and measured as **pur
 
 #### Evaluation can change behavior {#research-reactivity}
 
-Imagine that clinic staff tell the comparison group it has received the “ordinary” reminder. Some patients may try harder to prove they need no special help; others may disengage because they feel neglected. The resulting difference would include a response to the study's social meaning, beyond the intended message contrast.
+Suppose staff tell patients in the comparison group they received the “ordinary” reminder. Some might make an extra effort to show they need no special help. Others might feel neglected and disengage. Now the comparison also captures a response to what patients were told about their place in the study.
 
-**Research reactivity** is the broader problem of participation or measurement changing what is being measured. The following distinctions help identify possible pathways, rather than label every unexpected result after the fact (Shadish et al., 2002).
+When taking part in a study or being measured changes the behavior under study, researchers call it **research reactivity**. Consider how it might arise before you collect data (Shadish et al., 2002).
 
 | Pathway | Possible change | Design check |
 | --- | --- | --- |
@@ -411,9 +413,9 @@ Reduce avoidable salience, blind participants or staff where ethical and feasibl
 
 ### 9. Make multiplicity and flexibility visible
 
-With many outcomes, subgroups, exclusions, transformations, models, and stopping rules, some apparently strong results will arise by chance. The problem is not only a researcher consciously “fishing.” Undocumented flexibility makes the effective analysis set unknowable.
+You could count attendance over several periods, examine subgroups, exclude different cases, try several models, or stop collecting data at different points. The more opportunities you have to find a striking result, the easier it is to find one by chance. If readers see only the analysis you chose, how can they tell how many others you considered?
 
-Before outcomes are observed:
+Decide on the following steps before you see outcomes.
 
 - designate primary and secondary outcomes;
 - specify the estimator, treatment contrast, exclusions, covariates, missing-data rule, transformations, subgroup tests, and stopping rule;
@@ -440,7 +442,7 @@ The method estimates group-average effects; it does not reveal the unobserved ca
 
 ### 10. Replication is estimation under a declared protocol
 
-A replication estimates an effect under a specified protocol, sample, setting, measure, and analysis, then examines how the new estimate changes cumulative uncertainty.
+Suppose another clinic repeats your study. What did it hold fixed? What did it change? Compare the new estimate and its uncertainty with the original, taking account of the sample, setting, measure, and analysis.
 
 - **Direct replication** holds key procedures close to the original to test repeatability under a defined protocol.
 - **Conceptual replication** tests a theory with a different operation; a difference can reflect the theory, the new measure, or an unrecognized moderator.
@@ -473,9 +475,9 @@ Preregistration, open materials, open code, and registered reports change differ
 
 ### 12. Transport the result only as far as the evidence travels
 
-Suppose the clinic establishes that its new reminder improves attendance. A neighboring clinic wants to adopt it, but serves patients with different needs and uses a different booking system. The original comparison cannot by itself tell that clinic what to expect. Even the random sample in [clinic design B](#two-reminder-designs) represents a particular patient list. Extending a credible effect estimate to a different setting requires examining what else has changed.
+Your clinic’s new reminder improved attendance. A neighboring clinic serves patients with different needs and uses a different booking system. How much improvement should its staff expect? Even the random sample in [clinic design B](#two-reminder-designs) represents one patient list. Which differences between clinics might change the effect?
 
-“The laboratory is artificial” is not a complete criticism. Every design abstracts. A lab can identify a mechanism that is hidden in the field. A field experiment can be realistic and highly local. A representative sample can improve population description but not guarantee that an intervention effect transports across institutions.
+A laboratory can isolate a mechanism that’s hard to see in the field. A field experiment can tell us what happened in one clinic under everyday conditions. To judge whether either result applies elsewhere, identify what the new setting shares with the original and where it differs.
 
 Build a transport argument:
 
@@ -543,7 +545,7 @@ Complete @tbl-evidence-design-card before collecting data. Reading across the fi
 
 ### Worked study: from question to report {#worked-study-from-question-to-report}
 
-The imagined clinic began with an attendance increase that could have had several causes. We can now replace that before–after comparison with a planned assignment comparison and examine what its estimate would mean. This **simulated teaching study** connects the design record to generated outcomes and an estimate.
+Return to the clinic that saw attendance rise after it changed the reminder. This time the staff can compare patients assigned to different messages over the same period. The following **simulated teaching study** uses generated outcomes to show how the design shapes the estimate.
 
 **Question.** Among patients already eligible for a routine appointment, what is the intention-to-treat effect of assignment to a shorter, plain-language reminder, relative to the standard reminder, on attending within thirty days?
 
@@ -593,12 +595,12 @@ The generated data contain 380 attendances among 600 control assignments and 417
 
 **What the result would let the clinic say.** In this simulation, patients assigned to the plain-language reminder attended more often. To determine whether clearer wording helped patients understand when to come, the clinic would need a measure of comprehension and a comparison that separates wording from the other changes in the message.
 
-**What a reader could check.** The assignment and attendance records let another researcher check the calculation. Delivery logs, missing records, and deviations help explain what the clinic actually compared. If a second clinic obtains a smaller estimate, the question becomes whether the results conflict and how far either travels. [Appendix E](appendix-f-when-evidence-breaks.qmd#how-to-interpret-a-replication) shows how to compare the two.
+**What a reader could check.** Recalculate the difference from the assignment and attendance records. Use delivery logs, missing records, and deviations to reconstruct what the clinic actually compared. If a second clinic obtains a smaller estimate, how much do the results disagree? [Appendix E](appendix-f-when-evidence-breaks.qmd#how-to-interpret-a-replication) shows how to compare them.
 
 ## Key ideas
 
 - A useful experimental question names the comparison, outcome, population, and period.
-- Sampling determines who enters the evaluation; random assignment forms the treatment and control groups within it.
+- Sampling determines who enters the evaluation. Random assignment forms the treatment and control groups within it.
 - Random assignment supports a comparison only when implementation and analysis preserve its meaning.
 - The final claim should be traceable to the design, records, and reported uncertainty.
 
@@ -612,9 +614,9 @@ The generated data contain 380 attendances among 600 control assignments and 417
 ::: {.callout-tip .activity icon=false}
 ## Activity: break and repair the evidence chain
 
-Choose one claim from the book or current media. Use @tbl-experimental-workflow to specify the question, construct, measure, comparison, estimand, and final sentence. Identify the weakest step, then propose a redesign or narrow the claim to what the comparison can establish.
+Choose a claim from the book or the news. Fill in @tbl-experimental-workflow through the estimand. Which assumption about the measure or the comparison would you most want to test?
 
-Submit the completed pipeline, one explicit assumption, the revised design, and a final sentence whose strength matches the evidence the redesign could earn.
+Submit your completed table with that assumption, one change to the design, and the strongest sentence the revised comparison could support. If you can’t change the design, narrow the claim and explain why.
 :::
 
 ## References cited in this appendix

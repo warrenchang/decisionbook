@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-2f0b64520798c070da39532f3aaa21d8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-ad44d8fde9b2e84d93b6910d70c73f5d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -331,8 +331,8 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/22-deciding-for-a-better-life.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Deciding for a Better Life</span></span></a>
+  <a href="../chapters/22-choice-and-well-being.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Choice and Well-Being</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -384,8 +384,8 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/28-social-influence.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Social Influence</span></span></a>
+  <a href="../chapters/28-compliance-authority-and-group-decisions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Compliance, Authority, and Group Decisions</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -431,8 +431,8 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/33-communication.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">33</span>&nbsp; <span class="chapter-title">Communication</span></span></a>
+  <a href="../chapters/33-communication-and-shared-meaning.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">33</span>&nbsp; <span class="chapter-title">Communication and Shared Meaning</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -677,12 +677,13 @@ window.Quarto = {
 
 <p><span id="running-an-experimental-study-from-question-to-credible-evidence"></span></p>
 <p><em>A practical workflow for designing, implementing, analyzing, and reporting behavioral experiments</em></p>
-<p>A clinic introduces a shorter appointment reminder, and attendance rises. The staff would like to keep it and expand its use. Yet attendance might also have risen because the season changed or a different group of patients received appointments. Acting on the wrong explanation could direct time and money toward a reminder that made no difference. What comparison would let the clinic decide whether the change deserves credit?</p>
-<p>Before planning that comparison, the clinic needs to establish what earlier reminder research has already answered. <a href="../appendices/appendix-literature-review.html#review-to-study">Appendix C</a> explains how a literature review can identify the remaining uncertainty and show why a new study would matter.</p>
-<p>If the clinic can assign different reminders before appointments take place, it can compare attendance over the same period. What must it decide before sending the messages, and which records will it need afterward? The <a href="#worked-study-from-question-to-report">worked study</a> lets you follow that comparison from the protocol through the calculation, using generated patient outcomes.</p>
+<p>The <a href="../chapters/40-choice-architecture.html#worked-example-missed-appointments">clinic in Chapter 40</a> decides to shorten its appointment reminder. Attendance goes up. The staff want to use the new message at every branch.</p>
+<p>Would attendance have risen anyway? The season changed. So did the mix of patients with appointments. How could the clinic find out how much credit the new reminder deserves?</p>
+<p>First, find out what earlier reminder studies have already settled. <a href="../appendices/appendix-literature-review.html#review-to-study">Appendix C</a> shows how a literature review can reveal which comparison is still worth making.</p>
+<p>Suppose the clinic can assign some patients the standard reminder and others the shorter one during the same period. What must it decide before sending the messages? Which records will it need afterward? The <a href="#worked-study-from-question-to-report">worked study</a> follows that comparison from the protocol through the calculation, using simulated patient outcomes.</p>
 <section id="the-experimental-workflow" class="level2">
 <h2 data-anchor-id="the-experimental-workflow">The experimental workflow</h2>
-<p>The five phases in <a href="#tbl-experimental-workflow" class="quarto-xref">Table&nbsp;<span>D.1</span></a> turn the clinic’s question into a study whose decisions and results can be examined. Each leaves a record needed to interpret the next: the question determines the comparison, the design determines what must be recorded, and those records determine which conclusion the analysis can support.</p>
+<p>Imagine another clinic wants to repeat your study. Could its staff tell which patients to include, which messages to send, and how to count a missed appointment? The last column of <a href="#tbl-experimental-workflow" class="quarto-xref">Table&nbsp;<span>D.1</span></a> shows what to keep at each stage.</p>
 <div id="tbl-experimental-workflow" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-experimental-workflow-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -728,18 +729,18 @@ Table&nbsp;D.1: From an experimental question to a reusable record
 </div>
 </figure>
 </div>
-<p>The <a href="#the-one-page-evidence-design-card">design card</a> collects the decisions to make before data collection. In the sections below, return to the clinic whenever a technical distinction becomes difficult to follow: what would it change about the reminder comparison?</p>
+<p>Use the <a href="#the-one-page-evidence-design-card">design card</a> to record your choices before collecting data.</p>
 </section>
 <section id="start-with-the-claim-you-want-to-earn" class="level2">
 <h2 data-anchor-id="start-with-the-claim-you-want-to-earn">Start with the claim you want to earn</h2>
-<p>The reminder example allows four different questions:</p>
+<p>What does the clinic want to know?</p>
 <ul>
 <li><strong>Description:</strong> By how much did attendance rise?</li>
 <li><strong>Prediction:</strong> Which patients are likely to miss a future appointment?</li>
 <li><strong>Causation:</strong> What would attendance have been without the new reminder?</li>
 <li><strong>Mechanism:</strong> Did the reminder work by improving comprehension, attracting attention, or changing something else?</li>
 </ul>
-<p>A before–after count could answer the descriptive question while leaving the others unresolved. To estimate the reminder’s effect, we need a credible comparison; to explain its mechanism, we need evidence that separates the possible pathways.</p>
+<p>The before-and-after count answers the first question. To answer the third, we need to estimate what would have happened without the change. To answer the fourth, we need a way to tell whether the message helped patients notice the appointment, understand it, or both.</p>
 <p><span id="fig-claim-to-design-pipeline"></span></p>
 <p>Use <a href="#tbl-experimental-workflow" class="quarto-xref">Table&nbsp;<span>D.1</span></a> to start filling out the clinic’s record. Specify an administrative attendance measure, compare two assigned reminder groups and record missing outcomes by group. A gap in the attendance record limits what the comparison can answer even when assignment worked.</p>
 </section>
@@ -848,7 +849,7 @@ Table&nbsp;D.2: Five questions a clinic might ask of its attendance data
 <section id="make-the-counterfactual-and-confounding-visible" class="level3">
 <h3 data-anchor-id="make-the-counterfactual-and-confounding-visible">4. Make the counterfactual and confounding visible</h3>
 <p>An individual’s causal effect is the difference between what would happen to that person under treatment and what would happen under control in the same setting.</p>
-<p>Only one potential outcome is observed. The missing one is the <strong>counterfactual problem</strong>. A comparison group is useful when its average outcome represents what would have happened to the treated group without treatment. It cannot reveal each treated person’s individual effect.</p>
+<p>For the same appointment, we can observe attendance under only one reminder. That’s the <strong>counterfactual problem</strong>. A good comparison group tells us how the treated group would have done <em>on average</em> without the treatment. We still don’t know which individual patients came because of the message.</p>
 <div id="math-potential-outcomes">
 <div class="research-lens mathematical-analysis callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
@@ -940,7 +941,7 @@ Table&nbsp;D.3: Approaches to evidence differ in how the comparison is generated
 <p>A regression discontinuity design needs continuity near the threshold and limited manipulation. Difference-in-differences needs a credible counterfactual trend and attention to timing and heterogeneous treatment effects. An instrumental-variable design requires relevance, independence and exclusion. The usual interpretation as a local average treatment effect (LATE) also requires monotonicity. A natural event is useful only if the process generating exposure supports the comparison.</p>
 <p>No design dominates on every dimension. Control can improve internal validity and narrow realism. Field context can increase realism and add uncontrolled pathways. Build a body of evidence whose weaknesses do not all point in the same direction.</p>
 <p><span id="randomization-in-practice"></span></p>
-<p>The clinic may have capacity to offer additional appointment support to only some eligible patients. A lottery within that eligible group can allocate scarce places and create a comparison. Fix eligibility before the draw; if only borderline cases enter the lottery, the causal conclusion concerns that group.</p>
+<p>Suppose the clinic can offer extra appointment support to only some eligible patients. A lottery can both allocate the available places and create a comparison. Decide who qualifies before the draw. If only borderline cases enter the lottery, that’s the group the comparison tells us about.</p>
 <p>A randomized <strong>phase-in</strong> can compare patients or clinics receiving a program earlier with those scheduled to receive it later. Compare outcomes while their exposure differs, account for calendar time, and consider whether the announcement changes behavior before delivery. Once everyone has received the program, there is no contemporaneous untreated group for that same contrast.</p>
 <p>When participation cannot be assigned, an <strong>encouragement design</strong> randomizes an invitation or incentive to participate. It directly identifies the effect of that encouragement. Inferring the effect of participation itself requires the additional assumptions in the noncompliance section below. Each approach uses an operational feature to create an informative comparison (Duflo et al., 2007).</p>
 <p><span id="between-and-within-subject-designs"></span></p>
@@ -975,12 +976,12 @@ Table&nbsp;D.3: Approaches to evidence differ in how the comparison is generated
 <p>Consider two patients in A who both get the standard reminder. One volunteered and was assigned to the <strong>control group</strong>. The clinic must follow that patient’s attendance. The other declined to enter the trial and received routine care. That patient stays outside the evaluation. The message alone cannot tell you who belongs in the comparison.</p>
 <section id="unit-of-randomization" class="level4">
 <h4 data-anchor-id="unit-of-randomization">Balance groups at the right level</h4>
-<p>The <strong>unit of randomization</strong> is the entity whose treatment assignment is drawn. The clinic could assign individual patients, households, or whole clinics. The choice should reflect how the intervention is delivered and how people may affect one another. If family members share messages, household assignment may contain some spillovers; if a clinic changes its entire reminder system, assigning individual patients may be impractical.</p>
-<p>The unit of randomization can differ from the unit of measurement. A study may assign clinics but record each patient’s attendance. Those patient records provide information, yet patients in the same clinic share an assignment and may share other influences. The analysis must account for that dependence, for example through inference at the level of the randomized clusters. A thousand patients across two randomized clinics do not provide a thousand independently randomized comparisons.</p>
+<p>Whose name goes into the draw? The <strong>unit of randomization</strong> might be a patient, a household, or a whole clinic. Assigning households together can limit spillovers if family members share messages. If the clinic is replacing its entire reminder system, assigning patients individually may be impractical.</p>
+<p>Suppose two clinics enroll a thousand patients and you randomly assign one clinic to each reminder. How many units did you randomize? Just two. You measured a thousand outcomes, but patients at the same clinic share an assignment and may share other influences. Plan the analysis around that dependence and the number of independently randomized clusters.</p>
 <p>Choose the level that supports credible delivery and the intended effect, then plan the number of randomized units and the analysis together. Assigning larger groups can reduce contamination while leaving fewer independent groups and less precision; it does not guarantee that effects stop at the group boundary (Duflo et al., 2007).</p>
 <p><span id="random-assignment-balances-in-expectation"></span></p>
-<p>Random assignment does not guarantee that realized groups are identical. With a common assignment probability, it makes assignment independent of baseline potential outcomes and covariates. Stratified designs provide the corresponding independence within strata; unequal assignment probabilities require the appropriate weighting or adjustment. Across repeated allocations under a balanced design, baseline differences average to zero; in one realized sample, chance imbalance can occur (Imbens &amp; Rubin, 2015).</p>
-<p>This changes how balance should be used.</p>
+<p>After the draw, one group may have more patients with a history of missed appointments. Chance imbalances occur even in a well-run lottery. With a common assignment probability, randomization makes assignment independent of potential outcomes and baseline covariates. Under a balanced design, baseline differences average to zero over repeated draws. In a stratified design, independence holds within strata. Unequal assignment probabilities call for appropriate weighting or adjustment (Imbens &amp; Rubin, 2015).</p>
+<p>What should you do when you see an imbalance?</p>
 <ol type="1">
 <li>Verify the assignment code, unit, probabilities, strata, clusters, and allocation concealment.</li>
 <li>Report important baseline covariates by group and inspect standardized differences or design-relevant summaries.</li>
@@ -1021,7 +1022,7 @@ Table&nbsp;D.3: Approaches to evidence differ in how the comparison is generated
 <h2 data-anchor-id="run-the-study">Run the study</h2>
 <section id="protect-the-assignment-during-implementation" class="level3">
 <h3 data-anchor-id="protect-the-assignment-during-implementation">8. Protect the assignment during implementation</h3>
-<p>Random assignment gives the clinic a basis for comparing reminder offers. Failed delivery can make the effect of assignment differ from the effect of receiving a message; missing attendance records can also compromise the comparison between assigned groups. Track each participant or unit from eligibility through assignment, delivery, outcome observation, and analysis to establish which effect the records can support.</p>
+<p>One patient never receives the message. Another patient’s attendance record goes missing. The first problem changes who received the reminder. The second changes whose outcome you can observe. Keep a record of each patient from eligibility through assignment, delivery, follow-up, and analysis so you can tell the two problems apart.</p>
 <p><span id="fig-participant-flow-threats"></span></p>
 <div id="tbl-clinic-assignment-flow" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl figure">
@@ -1083,7 +1084,7 @@ Table&nbsp;D.4: Hypothetical delivery and observation counts for the clinic
 <li><strong>monotonicity:</strong> assignment never makes a unit less likely to receive treatment.</li>
 </ul>
 <p>Under these assumptions, divide the effect of assignment on the outcome by its effect on treatment receipt. This is the <strong>Wald ratio</strong>.</p>
-<p>LATE concerns the compliers whose receipt changes with this instrument, rather than everyone offered treatment (Angrist et al., 1996). With a positive first stage no greater than one, the ratio has the same sign as ITT and at least its absolute magnitude.</p>
+<p>LATE describes the effect for compliers, the people whose receipt of treatment changes in response to this instrument (Angrist et al., 1996).</p>
 <p><strong>Hypothetical calculation.</strong> Suppose a study randomizes invitations to a job-placement service. Participation is 45% among those invited and 20% among those not invited; employment is 43% and 40%, respectively, at the same follow-up. The effect of the invitation is 3 percentage points. Under the assumptions above, the effect of participation for compliers is 12 percentage points: divide the 3-point employment increase by the 25-point increase in participation, expressing both as proportions. These are two answers to different questions. If the invitation itself motivates job search without participation, the exclusion restriction fails and the division no longer has that treatment-effect interpretation.</p>
 <div id="math-itt-late">
 <div class="research-lens mathematical-analysis callout callout-style-default callout-note no-icon callout-titled">
@@ -1188,8 +1189,8 @@ Table&nbsp;D.5: Hypothetical school-meal data: retain the assigned groups when c
 </section>
 <section id="research-reactivity" class="level4">
 <h4 data-anchor-id="research-reactivity">Evaluation can change behavior</h4>
-<p>Imagine that clinic staff tell the comparison group it has received the “ordinary” reminder. Some patients may try harder to prove they need no special help; others may disengage because they feel neglected. The resulting difference would include a response to the study’s social meaning, beyond the intended message contrast.</p>
-<p><strong>Research reactivity</strong> is the broader problem of participation or measurement changing what is being measured. The following distinctions help identify possible pathways, rather than label every unexpected result after the fact (Shadish et al., 2002).</p>
+<p>Suppose staff tell patients in the comparison group they received the “ordinary” reminder. Some might make an extra effort to show they need no special help. Others might feel neglected and disengage. Now the comparison also captures a response to what patients were told about their place in the study.</p>
+<p>When taking part in a study or being measured changes the behavior under study, researchers call it <strong>research reactivity</strong>. Consider how it might arise before you collect data (Shadish et al., 2002).</p>
 <div id="tbl-research-reactivity" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-research-reactivity-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1256,8 +1257,8 @@ Table&nbsp;D.6: How participation can alter a comparison
 <h2 data-anchor-id="analyze-the-planned-comparison">Analyze the planned comparison</h2>
 <section id="make-multiplicity-and-flexibility-visible" class="level3">
 <h3 data-anchor-id="make-multiplicity-and-flexibility-visible">9. Make multiplicity and flexibility visible</h3>
-<p>With many outcomes, subgroups, exclusions, transformations, models, and stopping rules, some apparently strong results will arise by chance. The problem is not only a researcher consciously “fishing.” Undocumented flexibility makes the effective analysis set unknowable.</p>
-<p>Before outcomes are observed:</p>
+<p>You could count attendance over several periods, examine subgroups, exclude different cases, try several models, or stop collecting data at different points. The more opportunities you have to find a striking result, the easier it is to find one by chance. If readers see only the analysis you chose, how can they tell how many others you considered?</p>
+<p>Decide on the following steps before you see outcomes.</p>
 <ul>
 <li>designate primary and secondary outcomes;</li>
 <li>specify the estimator, treatment contrast, exclusions, covariates, missing-data rule, transformations, subgroup tests, and stopping rule;</li>
@@ -1291,7 +1292,7 @@ Table&nbsp;D.6: How participation can alter a comparison
 <h2 data-anchor-id="report-reproduce-and-extend">Report, reproduce, and extend</h2>
 <section id="replication-is-estimation-under-a-declared-protocol" class="level3">
 <h3 data-anchor-id="replication-is-estimation-under-a-declared-protocol">10. Replication is estimation under a declared protocol</h3>
-<p>A replication estimates an effect under a specified protocol, sample, setting, measure, and analysis, then examines how the new estimate changes cumulative uncertainty.</p>
+<p>Suppose another clinic repeats your study. What did it hold fixed? What did it change? Compare the new estimate and its uncertainty with the original, taking account of the sample, setting, measure, and analysis.</p>
 <ul>
 <li><strong>Direct replication</strong> holds key procedures close to the original to test repeatability under a defined protocol.</li>
 <li><strong>Conceptual replication</strong> tests a theory with a different operation; a difference can reflect the theory, the new measure, or an unrecognized moderator.</li>
@@ -1321,8 +1322,8 @@ Table&nbsp;D.6: How participation can alter a comparison
 </section>
 <section id="transport-the-result-only-as-far-as-the-evidence-travels" class="level3">
 <h3 data-anchor-id="transport-the-result-only-as-far-as-the-evidence-travels">12. Transport the result only as far as the evidence travels</h3>
-<p>Suppose the clinic establishes that its new reminder improves attendance. A neighboring clinic wants to adopt it, but serves patients with different needs and uses a different booking system. The original comparison cannot by itself tell that clinic what to expect. Even the random sample in <a href="#two-reminder-designs">clinic design B</a> represents a particular patient list. Extending a credible effect estimate to a different setting requires examining what else has changed.</p>
-<p>“The laboratory is artificial” is not a complete criticism. Every design abstracts. A lab can identify a mechanism that is hidden in the field. A field experiment can be realistic and highly local. A representative sample can improve population description but not guarantee that an intervention effect transports across institutions.</p>
+<p>Your clinic’s new reminder improved attendance. A neighboring clinic serves patients with different needs and uses a different booking system. How much improvement should its staff expect? Even the random sample in <a href="#two-reminder-designs">clinic design B</a> represents one patient list. Which differences between clinics might change the effect?</p>
+<p>A laboratory can isolate a mechanism that’s hard to see in the field. A field experiment can tell us what happened in one clinic under everyday conditions. To judge whether either result applies elsewhere, identify what the new setting shares with the original and where it differs.</p>
 <p>Build a transport argument:</p>
 <ol type="1">
 <li>Name the target population and setting.</li>
@@ -1453,7 +1454,7 @@ Table&nbsp;D.7: A compact evidence design card
 </div>
 <section id="worked-study-from-question-to-report" class="level3">
 <h3 data-anchor-id="worked-study-from-question-to-report">Worked study: from question to report</h3>
-<p>The imagined clinic began with an attendance increase that could have had several causes. We can now replace that before–after comparison with a planned assignment comparison and examine what its estimate would mean. This <strong>simulated teaching study</strong> connects the design record to generated outcomes and an estimate.</p>
+<p>Return to the clinic that saw attendance rise after it changed the reminder. This time the staff can compare patients assigned to different messages over the same period. The following <strong>simulated teaching study</strong> uses generated outcomes to show how the design shapes the estimate.</p>
 <p><strong>Question.</strong> Among patients already eligible for a routine appointment, what is the intention-to-treat effect of assignment to a shorter, plain-language reminder, relative to the standard reminder, on attending within thirty days?</p>
 <p>Use the selected fields from the design card in <a href="#tbl-worked-reminder-design" class="quarto-xref">Table&nbsp;<span>D.8</span></a> to check who enters the comparison and how the analysis will handle departures from the plan.</p>
 <div id="tbl-worked-reminder-design" class="quarto-float quarto-figure quarto-figure-center">
@@ -1551,14 +1552,14 @@ ci = (effect - 1.96 * se, effect + 1.96 * se)</code></pre>
 </div>
 <p>The generated data contain 380 attendances among 600 control assignments and 417 among 600 treatment assignments. Attendance was therefore 63.3% under the standard reminder and 69.5% under the plain-language reminder. The estimated ITT difference is <strong>6.2 percentage points</strong>, with an approximate 95% confidence interval from <strong>0.8 to 11.5 percentage points</strong>.</p>
 <p><strong>What the result would let the clinic say.</strong> In this simulation, patients assigned to the plain-language reminder attended more often. To determine whether clearer wording helped patients understand when to come, the clinic would need a measure of comprehension and a comparison that separates wording from the other changes in the message.</p>
-<p><strong>What a reader could check.</strong> The assignment and attendance records let another researcher check the calculation. Delivery logs, missing records, and deviations help explain what the clinic actually compared. If a second clinic obtains a smaller estimate, the question becomes whether the results conflict and how far either travels. <a href="../appendices/appendix-f-when-evidence-breaks.html#how-to-interpret-a-replication">Appendix E</a> shows how to compare the two.</p>
+<p><strong>What a reader could check.</strong> Recalculate the difference from the assignment and attendance records. Use delivery logs, missing records, and deviations to reconstruct what the clinic actually compared. If a second clinic obtains a smaller estimate, how much do the results disagree? <a href="../appendices/appendix-f-when-evidence-breaks.html#how-to-interpret-a-replication">Appendix E</a> shows how to compare them.</p>
 </section>
 </section>
 <section id="key-ideas" class="level2">
 <h2 data-anchor-id="key-ideas">Key ideas</h2>
 <ul>
 <li>A useful experimental question names the comparison, outcome, population, and period.</li>
-<li>Sampling determines who enters the evaluation; random assignment forms the treatment and control groups within it.</li>
+<li>Sampling determines who enters the evaluation. Random assignment forms the treatment and control groups within it.</li>
 <li>Random assignment supports a comparison only when implementation and analysis preserve its meaning.</li>
 <li>The final claim should be traceable to the design, records, and reported uncertainty.</li>
 </ul>
@@ -1583,8 +1584,8 @@ ci = (effect - 1.96 * se, effect + 1.96 * se)</code></pre>
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Choose one claim from the book or current media. Use <a href="#tbl-experimental-workflow" class="quarto-xref">Table&nbsp;<span>D.1</span></a> to specify the question, construct, measure, comparison, estimand, and final sentence. Identify the weakest step, then propose a redesign or narrow the claim to what the comparison can establish.</p>
-<p>Submit the completed pipeline, one explicit assumption, the revised design, and a final sentence whose strength matches the evidence the redesign could earn.</p>
+<p>Choose a claim from the book or the news. Fill in <a href="#tbl-experimental-workflow" class="quarto-xref">Table&nbsp;<span>D.1</span></a> through the estimand. Which assumption about the measure or the comparison would you most want to test?</p>
+<p>Submit your completed table with that assumption, one change to the design, and the strongest sentence the revised comparison could support. If you can’t change the design, narrow the claim and explain why.</p>
 </div>
 </div>
 </div>

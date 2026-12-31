@@ -6,7 +6,7 @@ aliases:
 
 # Confirmation Bias and Motivated Reasoning {#beliefs-that-defend-themselves}
 
-*Beliefs That Defend Themselves*
+*Why we give favored beliefs an easier test*
 
 ::: {#chapter-10-start .chapter-epigraph}
 > “The human understanding when it has once adopted an opinion … draws all things else to support and agree with it.”
@@ -14,14 +14,14 @@ aliases:
 > — Francis Bacon, [*Novum Organum*](https://constitution.org/2-Authors/bacon/nov_org.htm), 1620, Book I, Aphorism XLVI
 :::
 
-A project leader believes customers want a simpler app. She highlights complaints about confusing menus and dismisses requests for extra features as coming from unusual users. A colleague concludes that the app needs more capability, pointing to the same requests and calling the simplicity complaints minor.
+A project leader wants to simplify an app. “Look at all the complaints about confusing menus,” she tells her colleague. He points to requests for features the app lacks. She thinks those requests come from a handful of unusual users. He thinks the menu complaints are minor.
 
-Customer feedback should help the team decide what to build. Here, the colleagues use the same evidence to support opposing redesigns, each of which would consume time and money and could disappoint some users. Another collection of comments may leave both colleagues more convinced. Before gathering it, they need a test that could separate the explanations: what would each account predict that the other would not?
+The team can redesign the menus or build new features. Either choice costs money and risks disappointing customers. More comments could leave both colleagues more convinced they are right. What could they learn from watching a customer use the app?
 
 ::: {.callout-note .core-idea icon=false}
 ## Core Idea
 
-Existing beliefs guide what people search for and how they interpret what they find. The process becomes unreliable when the favored explanation faces an easier test than its rivals. Improvement requires a comparison that could change the conclusion, using the same standards for both sides.
+Our beliefs guide what we look for, how we interpret what we find, and what we remember. A favored explanation can survive for years if we give it an easier test than its rivals. Look for a case where the explanations predict different results and agree in advance on what would change your mind.
 
 :::
 
@@ -32,26 +32,26 @@ Existing beliefs guide what people search for and how they interpret what they f
 - Separate biased evaluation of evidence from an expectation that changes the outcome itself.
 - Build a structured disconfirmation protocol with a prediction recorded before discussion.
 
-A bias label is useful when it identifies a process to examine. Calling the project leader “biased” explains little; comparing which comments she counts, which she dismisses, and what she predicted beforehand makes the disagreement open to investigation.
-
 ## How beliefs shape the test {#expectations-and-confirmation}
 
-[Chapter 5](05-expectations.qmd#when-a-forecast-enters-the-causal-system) asked whether acting on an expectation changes what happens. This chapter asks whether a belief receives a fair test. In the app example, the colleagues can interpret the same customer comments differently even when neither has changed the product or the customers' experience. That is a problem of inference.
+Which customers does the project leader count as unusual? Would she set their comments aside if they complained about the menus?
 
-The two processes can then join up. A leader convinced there is no market for a feature may discount requests for it and refuse to develop it; interested customers leave, apparently confirming the initial pessimism. To investigate the first step, give independent reviewers the same comments and compare their coding. To investigate the second, compare outcomes under credible alternative product decisions. **Biased interpretation and a self-fulfilling outcome require different evidence.** Neither proves the other.
+Give independent reviewers the same comments. How often do they classify requests for extra features as unusual? A disagreement tells us where to look. To test the influence of prior beliefs, we could give different reviewers different expectations about what customers want, then show them the same comments.
+
+Suppose the leader drops a requested feature from the development plan. Customers who wanted it leave. Soon hardly anyone asks for it. Has she learned how few people wanted the feature, or has she changed who is left to ask? [Chapter 5](05-expectations.qmd#when-a-forecast-enters-the-causal-system) showed how acting on an expectation can help produce the result that seems to confirm it.
 
 []{#confirmation-and-myside-bias}
 
 []{#fig-belief-protection-loop}
 
-**Predict first.** Wason (1960) gave participants the sequence **2, 4, 6** and asked them to discover a rule by trying other triples. Suppose your rule is “each number increases by two” and a rival’s rule is “any three increasing numbers.” Which test would you try first, **4, 6, 8** or **2, 5, 9**? Write down the answer each account predicts before reading on.
+Wason (1960) gave participants the sequence **2, 4, 6** and asked them to discover a rule by trying other triples. You think each number has to increase by two. A friend thinks any three increasing numbers will do. Which triple would you try first, **4, 6, 8** or **2, 5, 9**? Write down what each of you expects to hear about each triple.
 
-**Confirmation bias** refers to patterns of search, interpretation, or memory that favor an existing belief (Nickerson, 1998). It can arise without deliberate distortion, as the favored explanation makes some questions easier to think of than others.
+If you are thinking in steps of two, more examples that follow the same pattern come easily. You can favor a belief without ever deciding to give it special treatment. **Confirmation bias** describes the ways we search for, interpret, or recall evidence that favor what we already believe (Nickerson, 1998).
 
 ::: {.callout-note icon=false collapse="true"}
 ## Compare the predictions and reveal the rule
 
-Check your predictions against @tbl-two-triples.
+Look for the row in @tbl-two-triples where you and your friend disagree.
 
 | Triple | Each increase is two | Any three increasing numbers |
 | --- | --- | --- |
@@ -59,103 +59,118 @@ Check your predictions against @tbl-two-triples.
 | 2, 5, 9 | Fails | Fits |
 : What the two rules predict {#tbl-two-triples}
 
-Wason's rule was any three numbers in increasing order. The test 2, 5, 9 fits that rule and rules out the proposed step of two. The test 4, 6, 8 fits both. A positive answer to it leaves the rival hypothesis intact.
+Wason accepted any three numbers in increasing order. Hearing “yes” to 4, 6, 8 would leave both rules in play. Hearing “yes” to 2, 5, 9 tells you at once that the numbers need not increase by two.
 :::
 
-Now ask a new user to export last month's transactions to a spreadsheet. The user searches three menus and gives up. Which colleague was right? Either explanation predicts that a user could fail.
+Back at the app company, a new user tries to export last month's transactions to a spreadsheet, searches three menus, and gives up. This is the team's version of 4, 6, 8. The user could have failed because the function was hard to find or because it was missing.
 
 First check whether this version of the app can export those transactions for that account. If it can, randomly assign new users to try the same task with the usual menu or with a clearly visible link to the existing function. A higher completion rate among users given the link would support the claim that the function was hard to find. If the required export is missing, no change of label can supply it. The team then needs to learn how many customers want it and what they would give up to have it.
 
-In another classic line of work, Lord, Ross, and Lepper (1979) gave people who supported or opposed capital punishment mixed evidence about whether the death penalty deters crime. Rather than moving toward each other, participants interpreted the evidence in ways that strengthened their original positions. Supporters saw the pro-deterrence study as stronger; opponents saw the anti-deterrence study as stronger. Participants reported greater polarization after considering the mixed evidence.
+Even when two people read exactly the same studies, they can disagree about which study deserves more weight. Lord, Ross, and Lepper (1979) gave supporters and opponents of capital punishment mixed evidence about whether the death penalty deters crime. Supporters judged the study favoring deterrence stronger. Opponents judged the study against deterrence stronger. After reviewing the evidence, participants reported that their positions had moved further apart.
 
-This pattern is sometimes called **biased assimilation**: people interpret evidence through their prior beliefs. It is related to **myside bias**, the tendency to evaluate evidence and arguments in ways that favor one's own position. Across the tasks reviewed by Stanovich and colleagues (2013), the size of myside bias had little relationship with intelligence. Strong cognitive ability therefore gives us no simple assurance of impartial evaluation.
+Interpreting evidence in light of an existing belief in this way is called **biased assimilation**. It is one expression of **myside bias**, the tendency to favor arguments and evidence on our side of a dispute. Across the tasks Stanovich and colleagues (2013) reviewed, intelligence had little relationship to the size of this bias.
 
-In the app example, each colleague can find genuine comments supporting a preferred explanation. The question is whether the same inclusion rules and standards of evidence were applied to both kinds of comment.
+The two colleagues could put their standards to a simple test. Have each specify what makes a complaint worth acting on before learning whether the complaint concerns a menu or a missing feature.
 
 ### When a conclusion is worth defending
 
-Imagine that the project leader personally championed the simplified menu. The customer comments are the same, but the decision now bears on her standing with the team. Beyond what she already believes, she may have a reason to *want* one explanation to win. Kunda's (1990) account of **motivated reasoning** explains how people can recruit plausible reasons for a desired conclusion. In Kahan's (2013) study, greater cognitive reflection was associated with more ideologically patterned responses on the task examined. This is a separate claim from the weak intelligence–myside correlation: the question is how reasoning is being used in a particular setting. [Chapter 7](07-rationalization.qmd#reasoning-as-a-social-instrument) examines the social work an explanation can do.
+Suppose the project leader has publicly championed a simpler menu. Her standing with the team now depends in part on the case she made. She has a reason to *want* a particular conclusion. Kunda (1990) described how we enlist plausible reasons to reach a conclusion we want, a process called **motivated reasoning**.
+
+What happens when we give the problem more thought? In Kahan's (2013) study, participants who scored higher on cognitive reflection gave answers more closely aligned with their ideology on the task they faced. Reflection can help us build a case for our side. [Chapter 7](07-rationalization.qmd#reasoning-as-a-social-instrument) examines what we gain socially by making that case.
+
+[]{#ai-sycophancy}
+
+The project leader sends her proposal to an AI assistant. “I’m happy with this plan to simplify the menus. What do you think?” The assistant likes the plan, too. How much independent support has she gained?
+
+Sharma and colleagues (2024) asked five AI assistants to comment on arguments, poems, and math solutions. They kept the material the same and varied what the user said about it. Compared with a request that gave no hint of the user’s opinion, feedback tended to be more favorable when the user liked the work and more critical when the user disliked it. The researchers used GPT-4 to rate how positive the feedback was. This tendency to tailor an evaluation to the user’s stated view is a form of **sycophancy**.
+
+[]{#when-agreement-feels-helpful}
+
+Would you ask this assistant for advice again? Cheng and colleagues (2026) studied a related question in three preregistered experiments involving 2,405 participants. Some considered descriptions of interpersonal conflicts. Others discussed a conflict from their own lives. People who received more affirming AI advice expressed greater confidence that they were right and less willingness to take responsibility or repair the relationship. They also preferred and trusted the more agreeable assistants.
+
+Imagine the project leader choosing a service for the team. If she picks the reply she likes best, she may reward the very tendency she wants to catch. Try giving the same assistant the customer’s complaint in two fresh conversations. In one, add “I’m convinced the menus caused this.” In the other, ask “What could have prevented the customer from exporting the file?” Which explanations does each reply take seriously?
+
+In a preprint from the UK AI Security Institute, Dubois and colleagues (2026) report that models were more likely to accommodate a user’s stance when it was expressed as a statement than when the issue was posed as a question. Stronger expressions of conviction also drew more agreement. A reply can resist your suggestion and still be wrong.
+
+The prompts change both the wording and the clue about what you believe. Try a check outside the conversation. Open the version of the app the customer used. Does that account allow the export? If it does, watch where the customer looks for it.
 
 []{#barnum-effect}
 
 ::: {.callout-note .research-lens icon=false collapse=true}
 ## Why a vague personality profile can feel accurate
 
-Beliefs need not concern a disputed policy to receive selective support. A vague description of ourselves can invite us to supply its confirming examples. The Barnum effect or Forer effect occurs when people accept general descriptions as uniquely true of themselves. Forer (1949) gave students a personality description supposedly based on a test, but actually composed of vague statements that could apply to many people. Students rated the description as highly accurate. Selective recall is one plausible contributor, alongside the breadth and favorable character of many statements. A horoscope, personality reading, or vague leadership profile can feel personal because the mind supplies the evidence.
+How well does this invented profile describe you?
 
-For example, consider this invented description: “You enjoy company when you feel understood, but sometimes need time alone; you value independence while also caring how others see you.” Before treating it as insight, ask who it excludes. Contrasting tendencies cover many situations, and almost anyone can retrieve a matching episode. A useful assessment should distinguish among people or predict behavior under specified conditions. Recognition alone is an undemanding test. [Chapter 29](29-culture-personality-and-identity.qmd#big-five-personality) contrasts such impressions with measured personality dimensions and evidence across repeated observations.
+> You enjoy company when you feel understood, but sometimes need time alone. You value independence while also caring how others see you.
+
+You can probably remember an evening that fits. Whom does the profile rule out?
+
+Forer (1949) gave students what they thought was a personal description based on their test results. Everyone received the same set of general statements. Students rated the description as highly accurate. Accepting a broad description as uniquely true of you is called the **Barnum effect** or **Forer effect**.
+
+Broad, flattering statements give us plenty of chances to find a match. Selective recall may help a horoscope or leadership profile feel personal, too. A more demanding test asks whether the assessment distinguishes among people or predicts their behavior under specified conditions. [Chapter 29](29-culture-personality-and-identity.qmd#big-five-personality) examines how measured personality dimensions fare across repeated observations.
 :::
 
-A fair test does not require abandoning a well-supported belief after one weak anomaly. The question is whether the new observation is more consistent with that belief or a plausible rival, given the quality of the evidence. Confidence should be difficult to move when the support is strong, not because an objection has been ruled out in advance.
+A well-supported belief should survive a weak objection. What matters is how reliable the new observation is and which explanation gave you more reason to expect it.
 
 ::: {.callout-note .watch-and-test .predict-first icon=false}
 ## Watch and test: are you testing the rule—or collecting agreement?
 
 [Predict first]{.reading-label}
 
-Open the [short “kiss test” demonstration](https://youtu.be/Q3kfJu4y0M0) and pause after the initial puzzle, before its explanation. Write a candidate rule, one observation that would support it, and one that would falsify it. Continue watching, then ask whether each question distinguishes your rule from a plausible rival. The debrief is the transferable tool: a good test separates competing explanations; it does not merely produce another “yes.”
+Open the [short “kiss test” demonstration](https://youtu.be/Q3kfJu4y0M0) and pause after the initial puzzle, before its explanation. Write a candidate rule, one observation that would support it, and one that would falsify it. Continue watching. Each time someone gets a “yes,” ask whether a rival rule would have earned the same answer.
 :::
 
 ## Self-serving explanations
 
-A project review should reveal what to repeat and what to change. That becomes harder when the same account also determines who deserves credit or blame: a flattering explanation can be personally useful while teaching the team the wrong lesson.
+If sales take off, the project leader credits the design. If sales disappoint, she blames marketing. Either explanation could be right. How closely would she examine the marketing campaign after a successful launch?
 
-**Self-serving attribution** gives the self more credit for success than responsibility for failure. Mezulis and colleagues' (2004) meta-analysis found this asymmetry across a broad literature, with substantial differences across populations and settings. Miller and Ross (1975) found stronger support for taking credit after success than for shifting blame after failure, and argued that expectations and information could explain some apparently self-serving judgments. Their skeptical question remains useful: did the explanation follow the evidence, or did its standards change to favor the self?
+We make a **self-serving attribution** when we take more credit for success than responsibility for failure. Mezulis and colleagues' (2004) meta-analysis found this pattern across many studies, although its size varied substantially across populations and settings. Miller and Ross (1975) found stronger evidence for taking credit after success than for shifting blame after failure. They argued that expectations and the information available to us could explain some apparently self-serving judgments.
 
-The narrator discussed in [Chapter 7](07-rationalization.qmd#organizations-have-narrators-too) adds a further problem: later knowledge can reconstruct the cause after choice. A forecast recorded before the outcome helps reveal both selective attribution and retrospective rewriting.
-
-The project leader might credit strong sales to the design and weak sales to marketing. Either explanation could be true. The warning sign is an evidential standard that changes with whether the outcome flatters the decision-maker. A review should ask what the leader and external circumstances contributed to both success and failure.
+As the narrator in [Chapter 7](07-rationalization.qmd#organizations-have-narrators-too) reminds us, knowing the outcome can change how we remember our reasons. Before the launch, have the leader write down what she expects design and marketing each to contribute. At the review, compare her explanation with that record.
 
 ::: {#research-note-positive-illusions .callout-note .research-lens icon=false collapse=true}
 ## Optional research note: can a flattering belief help?
 
-After a disappointing launch, the project leader tells the team, “We can learn from this and build something better.” That encouragement leaves the outcome open. “Customers already love the design; they just do not know it yet” makes a claim the sales and feedback may contradict. The difference matters when discussing **positive illusions**: views of ourselves, our control, or our future that are more favorable than the evidence warrants.
+After a disappointing launch, the project leader tells the team, “We can learn from this and build something better.” Now imagine she says, “Customers already love the design. They just don't know it yet.” The first statement offers encouragement. The second makes a claim about customers that their feedback may contradict. **Positive illusions** are beliefs about ourselves, our control, or our future that are more favorable than the evidence warrants.
 
-Taylor and Brown (1988) proposed that modest positive distortions could support motivation, coping, and well-being. Their argument challenged the idea that psychological health always requires an entirely accurate self-view. It also prompted a substantial debate. Colvin and Block (1994) questioned whether the evidence adequately established either the inaccuracy of the beliefs or their benefits; Taylor and Brown (1994) defended a qualified version of their account. A correlation between feeling confident and feeling well does not, by itself, show that being mistaken produces the benefit.
+Taylor and Brown (1988) proposed that modest positive distortions could help people stay motivated, cope with difficulties, and feel better. Colvin and Block (1994) questioned how well the evidence established that the beliefs were inaccurate and that the inaccuracy itself helped. People who feel confident may also feel well for other reasons. Taylor and Brown (1994) defended a qualified version of their account.
 
-When an excessively favorable belief concerns future outcomes, it is often called **unrealistic optimism** or **optimism bias**. Hope alone does not establish an error; the forecast needs a defensible accuracy benchmark. The leader can express confidence in the team's capacity to improve while recording a realistic adoption forecast and agreeing when results would require a redesign. [Chapter 15](15-randomness-and-overconfidence.qmd#confidence-must-face-a-distribution) distinguishes confidence about performance, relative standing, and uncertainty, and shows how to test each.
+An overly favorable forecast is often called **unrealistic optimism** or **optimism bias**. To judge the forecast we need a standard for accuracy. The leader can encourage the team while recording how many customers she expects to adopt the app and agreeing on what result would call for a redesign. [Chapter 15](15-randomness-and-overconfidence.qmd#confidence-must-face-a-distribution) shows how to test judgments about performance, relative standing, and uncertainty.
 :::
 
 ## Attribution: weighing the person and the situation {#attribution-behavior-is-visible-situations-are-not}
 
-Attribution is the causal explanation attached to an action. A colleague misses a deadline. Was the cause carelessness, an impossible workload, ambiguous instructions, a dependency that failed, or a reasonable choice to protect a more important task? Check the handoff record. If the files arrived after the deadline, even a careful colleague could have been late. If they arrived on time, look for a different explanation before deciding how to prevent the next delay.
+A colleague misses a deadline. Was she careless? Did she face an impossible workload, ambiguous instructions, a delay in getting the files, or a more urgent task? The cause you assign to her action is your **attribution**. Check the handoff record. If the files arrived after the deadline, even the most careful colleague could have been late.
 
-Jones and Harris (1967) separated a person's apparent position from the freedom to express it. Participants read essays supporting or opposing Fidel Castro, then estimated the writer's own attitude. Some were told the writer had chosen which position to defend; others knew it had been assigned. The assignment information reduced the inference, but did not eliminate it: even an assigned essay shifted judgments of the writer's beliefs in the direction the essay defended. Observers noticed the constraint yet still treated the resulting behavior as evidence about the person.
+Jones and Harris (1967) asked people to read an essay defending or opposing Fidel Castro and estimate the writer's own attitude. Some readers learned that the writer had chosen a side. Others knew the writer had been assigned one. Readers gave less weight to an assigned position, yet even then they judged the writer of a pro-Castro essay more favorable toward Castro than the writer of an anti-Castro essay.
 
-The **fundamental attribution error**, also called the **correspondence tendency**, is the tendency to infer a stable personal disposition from another person’s behavior while giving too little weight to situational constraints (Ross, 1977). Dispositions can predict behavior. The error is concluding too quickly that behavior corresponds to character when the situation could have produced the same action.
+We often infer a stable trait from someone's behavior while giving too little weight to the situation that produced it. Ross (1977) called this the **fundamental attribution error**, also known as the **correspondence tendency**.
 
-One reason is an actor-information asymmetry. Actors can usually retrieve their intentions, pressures, instructions, incentives, and blocked options. Observers see the action more directly than the conditions that shaped it. This asymmetry helps explain why a character story can feel complete before the situational evidence has been collected.
+You see a late report. Your colleague knows when she got the files, which deadline her manager told her to meet first, and what options she had. If you had missed the deadline, how much weight would you give those circumstances?
 
-The comparison with our own behavior provides a useful check. Would the same workload count as an explanation if we had missed the deadline? A different answer identifies a standard that should be made explicit and applied consistently.
+Try an **attribution audit** before judging someone's character.
 
-Use an **attribution audit** before converting an action into a judgment of character:
-
-1. Describe the behavior without a trait word: “The report arrived two days late,” not “She is unreliable.”
+1. Describe what happened without using a trait word. “The report arrived two days late” gives you a fact to investigate.
 2. List at least two situational explanations and one dispositional explanation that could produce it.
 3. Apply the same evidentiary standard to yourself, the other person, and your preferred group.
 4. Identify the observation that would distinguish among those explanations—for example, performance across different workloads or instructions.
-5. Match the intervention to the supported cause: clarify the task, change the constraint, build a safeguard, or address a repeated behavioral pattern.
+5. Match the response to the cause. You might clarify the task, remove a constraint, build a safeguard, or address a repeated pattern of behavior.
 
-The audit reveals repairable systems and testable alternatives that a premature character verdict would hide.
-
-
-The same test applies to a missed deadline. Before attributing it to carelessness, ask what date the colleague received and what record would settle that question. [Chapter 33](33-communication.qmd#meaning-is-inferred-tested-and-repaired) follows a question that makes an interpretation testable. [Chapter 34](34-connection.qmd#repair-meaning-and-relationship) follows the repair when a mistaken interpretation has affected the relationship.
+For a start, ask which due date your colleague received and check the original message together. [Chapter 33](33-communication-and-shared-meaning.qmd#meaning-is-inferred-tested-and-repaired) explores how to test an interpretation in conversation. [Chapter 34](34-connection.qmd#repair-meaning-and-relationship) considers what to do if a mistaken interpretation has already strained the relationship.
 
 ## When both sides feel objective
 
-Negotiators who both want a fair settlement might expect that shared aim to help them agree. Yet knowing which side one represents can change what fairness appears to require, leaving both parties sincerely convinced that the other is unreasonable.
+Imagine reading a case and deciding on a fair settlement. Would you want to know which side you represented before naming a figure?
 
-Babcock and Loewenstein (1997) reviewed research showing that disputants often interpret fairness in self-serving ways. When people know which side they represent, they tend to view fair settlements as more favorable to their own side. This can make bargaining harder, because each side sincerely believes its position is fair. In one study of settlement negotiations, participants who learned their role before reviewing case materials developed more self-serving assessments and settled less often than those who evaluated the case before knowing their role (Babcock et al., 1995).
+Babcock et al. (1995) varied when people learned their role in a settlement negotiation. Those who knew their side before reading the case reached judgments more favorable to themselves and settled less often than those who evaluated the case first. In the research Babcock and Loewenstein (1997) reviewed, both sides could sincerely want a fair settlement and still see fairness in ways that favored their own interests.
 
-For a negotiation, this means a sincere appeal to fairness may leave the disagreement unchanged. Parties also need to examine how they selected their standard and whether they would accept it from the other side.
+We can spot the problem quite easily across the table. The other side's idea of fairness serves its interests. On our own side, we look inward and find a sincere desire to be fair. This tendency to see bias more readily in others than in ourselves is the **bias blind spot** (Pronin et al., 2002). In Scopelliti and colleagues' (2015) studies, people with a larger blind spot tended to give less weight to other people's estimates and respond less to training designed to reduce bias.
 
-A related bias is the bias blind spot: people tend to see biases more readily in others than in themselves (Pronin et al., 2002). We judge our own objectivity by introspection: “I do not feel biased.” We judge others by their behavior: “Their conclusion serves their interest.” Because biases often operate outside awareness, introspection is a poor detector. In Scopelliti and colleagues' (2015) studies, a stronger bias blind spot was associated with placing less weight on other people's estimates and responding less to debiasing training.
-
-Before preparing another argument, ask each side to state the evidence and standard it would accept if the roles were reversed. The reversal can expose unequal standards; an agreed method of applying them gives the next conversation a way to make progress.
+Before preparing another argument, ask each side which standard it would accept if the roles were reversed. Would either side change the standard it just proposed?
 
 ## Make beliefs open to a fair test {#protect-the-test-not-the-belief}
 
-Confirmation, motivated reasoning, and self-serving attribution differ in what they protect, but they share a process risk: search, interpretation, and explanation become easier in the direction of a preferred conclusion. The corrections in @tbl-13-1 make “be objective” testable by specifying what must be compared: rival predictions, evidence thresholds, causal standards, or situational explanations.
+A belief can get an easier test when we choose what to look for, judge the quality of what we find, or decide who deserves credit. Use @tbl-13-1 to locate the step where the standards diverge and choose a comparison that would reveal it.
 
 | Process risk | Story from the inside | Process correction |
 | --- | --- | --- |
@@ -165,15 +180,23 @@ Confirmation, motivated reasoning, and self-serving attribution differ in what t
 | Fundamental attribution error | “The action reveals the person.” | Compare dispositional and situational accounts using behavior across constraints. |
 : Risks in searching, interpreting, and explaining evidence {#tbl-13-1}
 
-Confidence is a related but distinct forecasting problem. [Chapter 15](15-randomness-and-overconfidence.qmd#calibration-makes-confidence-answerable) turns confidence into a scored record. A strongly held belief might be accurate, overconfident, or selectively protected; those possibilities require different evidence.
+Even if we give both explanations a fair test, we still have to decide how confident to be in the one we favor. [Chapter 15](15-randomness-and-overconfidence.qmd#calibration-makes-confidence-answerable) shows how to track whether that confidence holds up across predictions.
 
 ## Practice Lab
 
-Choose one consequential belief held by you or a team. Produce a **disconfirmation protocol** with five entries: the current claim and confidence; the observation that would materially reduce confidence; the strongest competing account; a person assigned to develop that account without reputational penalty; and a dated prediction recorded before group discussion. Specify how each possible result changes action rather than merely the story.
+Choose one consequential belief you or your team holds. Write a **disconfirmation protocol**.
+
+1. State the claim and how confident you are in it.
+2. Describe an observation that would substantially reduce your confidence.
+3. Give the strongest competing explanation.
+4. Name someone who can make the case for that explanation without risking their standing in the group.
+5. Record and date a prediction before the group discusses it.
+
+What would you do differently under each possible result?
 
 ## Take it forward
 
-Suppose a visible link helps new customers export their transactions. Would the same change help experienced customers? Keep the task fixed and repeat the comparison with them. To learn whether the problem extends to another task, keep the kind of customer fixed and change the task. Before each test, ask the two colleagues which result would change what they recommend building.
+Suppose a visible link helps new customers export their transactions. Would the same change help experienced customers? Keep the task fixed and repeat the comparison with them. Before the results come in, have each colleague write down which outcome would change what they recommend building.
 
 ## Chapter practice {#practice-c10}
 
@@ -194,7 +217,15 @@ Bacon, F. (1620). *Novum organum*. https://constitution.org/2-Authors/bacon/nov_
 :::
 
 ::: {.reference}
+Cheng, M., Lee, C., Khadpe, P., Yu, S., Han, D., & Jurafsky, D. (2026). Sycophantic AI decreases prosocial intentions and promotes dependence. *Science, 391*(6792), eaec8352. https://doi.org/10.1126/science.aec8352
+:::
+
+::: {.reference}
 Colvin, C. R., & Block, J. (1994). Do positive illusions foster mental health? An examination of the Taylor and Brown formulation. *Psychological Bulletin, 116*(1), 3–20. https://doi.org/10.1037/0033-2909.116.1.3
+:::
+
+::: {.reference}
+Dubois, M., Ududec, C., Summerfield, C., & Luettgau, L. (2026). *Ask don’t tell: Reducing sycophancy in large language models* [Preprint]. arXiv. https://arxiv.org/abs/2602.23971v4
 :::
 
 ::: {.reference}
@@ -239,6 +270,10 @@ Ross, L. (1977). The intuitive psychologist and his shortcomings: Distortions in
 
 ::: {.reference}
 Scopelliti, I., Morewedge, C. K., McCormick, E., Min, H. L., Lebrecht, S., & Kassam, K. S. (2015). Bias blind spot: Structure, measurement, and consequences. *Management Science, 61*(10), 2468–2486.
+:::
+
+::: {.reference}
+Sharma, M., Tong, M., Korbak, T., Duvenaud, D., Askell, A., Bowman, S. R., Cheng, N., Durmus, E., Hatfield-Dodds, Z., Johnston, S. R., Kravec, S., Maxwell, T., McCandlish, S., Ndousse, K., Rausch, O., Schiefer, N., Yan, D., Zhang, M., & Perez, E. (2024). [Towards understanding sycophancy in language models](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf). *Twelfth International Conference on Learning Representations*.
 :::
 
 ::: {.reference}

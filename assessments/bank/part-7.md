@@ -1,12 +1,12 @@
 # Part VII question bank
 
 ## C39.01 | observable-behavior | easy | apply | 39
-After a work trip, which goal defines an observable action clearly enough to test a behavior-design intervention?
-+ Submit the claim within two days of returning. | The action, timing, and completion criterion are observable.
-- Be more responsible about administration. | The aspiration does not specify an observable action.
-- Develop a better attitude toward paperwork. | Attitude is not the target action itself.
-- Become the kind of person who is organized. | An identity aspiration needs an operational behavior.
-- Value the finance department more highly. | A value statement does not specify follow-through.
+After a work trip, a researcher wants to become “someone who writes every weekday.” Which record would most directly show how often she acted on that intention over the next month?
++ The weekdays on which she wrote or revised a passage, out of all weekdays. | A dated record counts instances of the intended behavior against the opportunities to do it.
+- Her weekly rating of how strongly she identifies as a writer. | A stronger identity may support action. This rating measures how she sees herself.
+- The number of weekday writing appointments she entered in her calendar. | A plan can exist for a session she missed.
+- The total number of words she added to the manuscript by month's end. | One long session could produce the same number of words as many short ones.
+- The number of times her weekday writing reminder appeared on screen. | Receiving the cue and acting on it are separate events.
 
 ## C39.02 | implementation-intention | easy | apply | 39
 Which statement is an implementation intention?

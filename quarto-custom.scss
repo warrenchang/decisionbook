@@ -545,13 +545,14 @@ figure.quarto-float-fig img.street-reveal {
   }
 
   /* Give long comparisons the full line on smaller screens. */
+  #tbl-recurring-case-map { --col2: "Start"; --col3: "Follow up"; }
   #tbl-finance-anomalies { --col2: "Historical comparison"; --col3: "Possible behavioral explanation"; --col4: "Rival explanation or test"; }
   #tbl-evidence-designs { --col2: "What creates the comparison?"; --col3: "Strong use"; --col4: "Central assumption or limit"; }
   #tbl-33-information-matrix { --col2: "Claiming value"; --col3: "Creating value"; --col4: "A first move"; }
   #tbl-21-digital-loop { --col2: "Helpful use"; --col3: "Capture risk"; --col4: "Agency safeguard"; }
   #tbl-culture-employment-blueprints { --col2: "Hiring criterion"; --col3: "Source of attachment"; --col4: "Work control"; }
   @supports (content: var(--col2)) {
-    :is(#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) thead {
+    :is(#tbl-recurring-case-map,#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) thead {
       position: absolute;
       clip-path: inset(50%);
       width: 1px;
@@ -559,22 +560,22 @@ figure.quarto-float-fig img.street-reveal {
       overflow: hidden;
       white-space: nowrap;
     }
-    :is(#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) :is(tbody,tr,td) {
+    :is(#tbl-recurring-case-map,#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) :is(tbody,tr,td) {
       display: block;
       width: auto;
       margin: 0;
       text-align: left;
       border: 0;
     }
-    :is(#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) td:first-child {
+    :is(#tbl-recurring-case-map,#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) td:first-child {
       border-top: 1px solid #91a5b0;
       background: #e8f0f5;
       color: #17324d;
       font-weight: bold;
     }
-    :is(#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) td::before { font-weight: bold; }
-    :is(#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) td:nth-child(2)::before { content: var(--col2) " · "; }
-    :is(#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) td:nth-child(3)::before { content: var(--col3) " · "; }
-    :is(#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) td:nth-child(4)::before { content: var(--col4) " · "; }
+    :is(#tbl-recurring-case-map,#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) td::before { font-weight: bold; }
+    :is(#tbl-recurring-case-map,#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) td:nth-child(2)::before { content: var(--col2) " · "; }
+    :is(#tbl-recurring-case-map,#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) td:nth-child(3)::before { content: var(--col3) " · "; }
+    :is(#tbl-recurring-case-map,#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) td:nth-child(4)::before { content: var(--col4) " · "; }
   }
 }

@@ -70,9 +70,9 @@ Artifact: `docs/Decision-in-the-Making.epub`
 | Required content: Prospect Theory | **PASS** |
 | Required content: Decisions From Experience | **PASS** |
 | Required content: Intertemporal Decision Making | **PASS** |
-| Required content: Why Later Loses to Now | **PASS** |
+| Required content: What Makes a Future Reward Worth Waiting For? | **PASS** |
 | Required content: Mental Accounting | **PASS** |
-| Required content: Deciding for a Better Life | **PASS** |
+| Required content: Choice and Well-Being | **PASS** |
 | Required content: Behavioral Finance | **PASS** |
 | Required content: Prices as Social Signals | **PASS** |
 | Required content: Asset Bubbles | **PASS** |
@@ -81,6 +81,8 @@ Artifact: `docs/Decision-in-the-Making.epub`
 | Required content: Descriptive norm | **PASS** |
 | Required content: Injunctive norm | **PASS** |
 | Required content: Groupthink | **PASS** |
+| Required content: Compliance, Authority, and Group Decisions | **PASS** |
+| Required content: Communication and Shared Meaning | **PASS** |
 | Required content: Strategic Interdependence | **PASS** |
 | Required content: Coordination and Focal Points | **PASS** |
 | Required content: Cooperation and Social Preferences | **PASS** |

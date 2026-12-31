@@ -117,9 +117,12 @@ def main():
                 check(all(o.attrs.get('type')=='radio' and 'checked' not in o.attrs for o in options),q['id']+': radio initialization')
                 check([o.attrs.get('value') for o in options]==list(map(str,range(5))),q['id']+': radio values')
                 check(answer.attrs['data-answer']==str(q['answer']),q['id']+': changed HTML key')
-                for c,dt,dd in zip(q['choices'],answer.all('dt'),answer.all('dd')):
+                terms, explanations = answer.all('dt'), answer.all('dd')
+                check(len(terms)==len(explanations)==len(q['choices']),q['id']+': HTML explanation count')
+                for c,dt,dd in zip(q['choices'],terms,explanations):
                     check(c['text'] in dt.content(),q['id']+': HTML option/key association')
-                    check(norm(c['rationale'])==dd.content(),q['id']+': HTML rationale mismatch')
+                    # The HTML generator preserves punctuation. Match Node.content's whitespace handling.
+                    check(' '.join(c['rationale'].split())==dd.content(),q['id']+': HTML rationale mismatch')
             key=form.all('details','practice-key')[0];check('open' not in key.attrs,b['set']+': answer key starts open')
         check((ROOT/'docs/assets/practice.js').read_bytes()==(ROOT/'assets/practice.js').read_bytes(),'Published JavaScript is stale')
         ns='{http://www.w3.org/1999/xhtml}'

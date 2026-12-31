@@ -6,7 +6,7 @@ aliases:
 
 # Availability, Affect, and Representativeness {#what-feels-likely}
 
-*What Feels Likely*
+*How heuristics shape what feels likely*
 
 ::: {#chapter-09-start .chapter-epigraph}
 > “We suffer more often in imagination than in reality.”
@@ -16,109 +16,160 @@ aliases:
 
 A product failure appears in your news feed, then in a colleague's message, and finally in the evening news. By the time someone asks whether the product is safe, an image of the failure comes immediately to mind. It feels alarming, and it resembles other disasters you remember.
 
-How many failures have you seen evidence of? Suppose the colleague shared the same clip and the evening news replayed it. You have heard three reports of one incident. That single failure could give you a good reason to reconsider using the product. What would you need to learn about it?
+Did the product fail three times? Your colleague shared the same clip you saw this morning, and the evening news replayed it. You have heard three reports of one incident. What could you learn from that one failure that would make you stop using the product?
 
 ::: {.callout-note .core-idea icon=false}
 ## Core Idea
 
-Feelings, memorable examples, and resemblance can guide useful judgments. They become misleading when they substitute for the probability or comparison the decision requires. Trace each impression to its source, then ask what broader evidence would establish its weight.
+A failure feels more likely when we can picture it easily, dread its consequences, or recognize a familiar pattern. All three impressions can come from the same incident. Trace each to its source and ask how well it predicts another failure.
 
 :::
 
 ## Learning goals
 
+- Identify the cue a heuristic uses and explain when it helps answer the question at hand.
 - Distinguish affect, availability, and representativeness by the question each shortcut answers.
 - Explain why vivid cases and coherent prototypes can hide denominators and base rates.
 - Redesign one risk judgment so that feeling, story, and statistical evidence remain visible but separate.
 
+## How heuristics work {#how-heuristics-work}
+
+You decide to look beyond the news reports. A consumer website lists 20 complaints about one model and 10 about another. Each complaint concerns a separate incident. You choose the model with fewer complaints.
+
+You have just used a **heuristic**, a simple rule that lets you make a judgment or a choice with limited information. If the two models sell in similar numbers and their owners are equally likely to report problems, the number of complaints can be a useful guide.
+
+Now you learn that the first model sold ten times as many units as the second. It drew twice as many complaints, yet its complaint rate per unit sold was only **one-fifth as high**. Would you still buy the second model?
+
+**Ecological rationality** means judging a rule by how well it fits the setting in which you use it. A simple rule can save time and even outperform a complex model that picks up chance patterns in the data (Gigerenzer & Gaissmaier, 2011).
+
+::: {.callout-note .research-lens icon=false collapse=true}
+## Research Lens: choosing heuristics that fit the task
+
+Which of two cities has more residents? If you recognize only one name, the **recognition heuristic** points to that city. It works well where larger cities are more likely to be familiar. A small town famous for a music festival could fool you (Goldstein & Gigerenzer, 2002).
+
+If you know both cities, **take-the-best** starts with the most reliable cue available. If the cities tie on that cue, move to the next. Stop as soon as a cue distinguishes them (Gigerenzer & Goldstein, 1996).
+
+With **elimination by aspects**, you select a feature, drop the options that lack it, and repeat with the remaining options (Tversky, 1972). A **fast-and-frugal tree** classifies a case through a sequence of yes-or-no questions. At each step an answer can settle the case and save you the cost of checking further (Martignon et al., 2008).
+:::
+
+[]{#attribute-substitution style="display: block; scroll-margin-top: 7rem;"}
+
+You knew you were counting complaints. Sometimes we use a cue without realizing which question it has answered.
+
+Imagine listening to a founder pitch a new venture. At the end of the presentation, you are asked to estimate the chances that the business will succeed. You have heard little about what customers are willing to pay or what it costs to serve them. You do know that the founder held your attention for half an hour.
+
+Without noticing the switch, you might let your answer to **“How impressive was the founder?”** stand in for an answer to **“How likely is the business to succeed?”** This is **attribute substitution** (Kahneman & Frederick, 2002).
+
+The founder's powers of persuasion could matter a great deal if the biggest challenge is winning the first few customers. If the venture hinges on solving a technical problem, the same polished pitch tells you much less. Four questions help you decide how much weight to give an impression.
+
+1. **Target.** What are you trying to predict? A first sale and a profitable business are different outcomes.
+2. **Cue.** What caught your attention? Was it the founder's delivery or evidence that customers had placed orders?
+3. **Ecological fit.** In similar ventures, how well has a compelling pitch predicted the outcome you care about?
+4. **Feedback.** Think back to the [hiring manager in Chapter 8](08-intuition-and-deliberation.qmd#when-intuition-deserves-trust). Did you follow the ventures you passed up as closely as the ones you backed?
+
+Return to the product failure. The incident comes readily to mind, makes you uneasy, and reminds you of other disasters. Each reaction offers a different shortcut to judging how likely another failure is.
 
 ## When recall substitutes for frequency: availability
 
 []{#fig-affect-availability}
 
-Start with the three reports in the opening. Close your news feed and try to remember a product that worked without incident yesterday. Which case came to mind more easily? To estimate a failure rate per use, you would need a count of distinct failures and a count of comparable uses over the same period. To judge whether that rate has risen, ask what changed in reporting. Did the manufacturer start asking every buyer to report problems that used to come to light only when someone requested a refund?
+Close your news feed and try to remember a product that worked without incident yesterday. Which came to mind more easily, the failure or an ordinary use?
 
-The availability heuristic occurs when people judge frequency, probability, or importance by how easily examples come to mind (Tversky & Kahneman, 1973). If examples are easy to recall or imagine, the event feels common or likely. If examples are hard to recall, the event feels rare or unlikely.
+When we judge how common, likely, or important something is by how easily we can recall or imagine examples, we use the **availability heuristic** (Tversky & Kahneman, 1973).
 
 []{#retrieval-and-nested-word-categories}
 
-Try a comparison that does not require knowing the size of an English dictionary. Are there more seven-letter words ending in *-ing*, or more seven-letter words with *n* as their sixth letter? The first category readily supplies examples such as *walking* and *running*. The second is harder to search. Yet every member of the first category is also a member of the second, so the second cannot be smaller. Ease of generating examples and the size of a set are different quantities. This version of the retrieval puzzle makes the logical check available even when the exact frequencies are unknown (Tversky & Kahneman, 1983).
+Which group of English words is larger?
 
-Recall is useful when experience samples the relevant setting reasonably well. Repeated late deliveries can inform a judgment about a supplier, but a recent dramatic failure may be easier to remember than years of ordinary performance. Vividness, recency, repetition, and media coverage can all change retrieval without changing the underlying event rate.
+- Seven-letter words ending in *-ing*
+- Seven-letter words with *n* as their sixth letter
 
-Lichtenstein and colleagues (1978) found that people’s estimates of causes of death were related to availability and media coverage. Dramatic causes were often overestimated, while less dramatic but more common causes were underestimated. Combs and Slovic (1979) similarly showed that newspaper coverage was related to distorted frequency judgments. Attention is limited (Kahneman, 1973). Which cases receive it can shape the examples available for later judgment.
+*Walking* and *running* spring to mind for the first group. Where would you start looking for words in the second? Try counting the letters in *walking*. The *n* comes sixth. The same holds for *running* and every other word in the first group. The second group has to be at least as large, even if you struggled to think of a single example (Tversky & Kahneman, 1983).
 
-Associative memory provides one connection between availability and affect. A current mood can make experiences with a similar emotional tone easier to recall; those memories can then reinforce the feeling used to judge the situation (Bower, 1981). [Chapter 13](13-priming-fluency-and-familiarity.qmd#mood-memory-and-judgment) develops this connection through the example of an argument with a spouse, alongside research on environmental and emotional cues to recall.
+If you receive every delivery from a supplier, the number of late deliveries you remember may give you a good sense of how often the supplier runs late. Now suppose you hear only about delays that shut down production. One recent shutdown could dominate your memory of years of deliveries.
 
-Recalling more examples of a trait would seem to strengthen the judgment. Yet the effort of retrieving them can supply a competing signal. Schwarz and colleagues (1991) asked participants to recall either six or twelve examples of assertive behavior. People who had to recall twelve examples often rated themselves as less assertive than those who recalled six, because retrieving twelve examples was difficult. The experience of difficulty became information. People did not simply count examples; they used ease of retrieval as a cue.
+Our attention is limited (Kahneman, 1973), and someone else often chooses which events we hear about. Lichtenstein and colleagues (1978) found that people tended to overestimate deaths from dramatic causes and underestimate deaths from more common, less dramatic causes. The errors were related to how easily examples came to mind and how much coverage the causes received. Combs and Slovic (1979) found a similar link between newspaper coverage and errors in estimated frequencies.
 
-A team responding to a recent crisis should therefore ask whether the event revealed a new failure mechanism, changed an estimated frequency, or merely became easier to recall. These possibilities call for different responses. A broader record of comparable opportunities can help the team learn from the event without organizing every future decision around it.
+Even your mood helps select the examples. When you feel upset, other upsetting experiences come to mind more easily. Those memories can deepen the feeling (Bower, 1981). [Chapter 13](13-priming-fluency-and-familiarity.qmd#mood-memory-and-judgment) follows this process through an argument with a spouse and examines how our surroundings and emotions cue recall.
+
+Suppose you recalled six occasions when you spoke up for yourself. Would you feel more assertive if you recalled six more? Schwarz and colleagues (1991) asked participants for either six or twelve examples of their own assertive behavior. Those asked for twelve often rated themselves *less* assertive. They had more examples to go on, but the effort it took to find the last few suggested that they rarely spoke up.
+
+To find out whether product failures have become more common, count the distinct failures and the comparable uses over the same period. Check how the reports reached you, too. Did the manufacturer start asking every buyer about problems that used to come to light only when someone requested a refund?
 
 ## When value substitutes for evidence: affect answers first
 
-Suppose you have now checked the reports and found that all three describe the same incident. You may still feel alarmed by the injury it caused. That reaction identifies a consequence worth preventing. Trouble arises if the strength of the feeling also supplies your estimate of how often the injury occurs.
+Knowing that the three reports describe a single incident may do little to ease your alarm at the injury it caused. That alarm tells you how much you want to prevent another injury. How much does it tell you about the chances of one?
 
-The affect heuristic occurs when people use feelings of goodness or badness as a guide to judgment. If something feels good, people tend to judge its benefits as high and its risks as low. If something feels bad, people tend to judge its risks as high and its benefits as low (Slovic et al., 2002).
+We use the **affect heuristic** when we let our feelings guide a judgment. We tend to see greater benefits and smaller risks in activities we like, and greater risks and smaller benefits in activities we dislike (Slovic et al., 2002).
 
-Researchers can investigate that substitution by changing information about benefits while measuring judgments about risk. Alhakami and Slovic (1994) found that perceived risks and perceived benefits of activities were often negatively related in people’s judgments, even though risks and benefits can both be high. Finucane and colleagues (2000) then manipulated information about technologies: presenting benefits more favorably could also lower judged risk, although the message had supplied no corresponding evidence about safety. The same feeling was answering two questions. [Chapter 6](06-valuation.qmd#emotion-tells-the-mind-what-matters) separates what an outcome means to us from how likely it is.
+An activity can be both highly beneficial and highly risky. Yet Alhakami and Slovic (1994) found that the greater the benefits people saw in an activity, the lower they often rated its risks. Could you change someone's mind about safety simply by describing the benefits?
 
-The same distinction matters when deciding what deserves protection. In @fig-affect-panda-sea-star, notice which species first draws your concern and what features prompt that response. This is a judgment about appeal; deciding how to allocate conservation funds requires evidence about what each intervention would accomplish.
+Finucane and colleagues (2000) gave people information about technologies. A favorable account of the benefits could lower judgments of risk even when it said nothing new about safety. As we saw in [Chapter 6](06-valuation.qmd#emotion-tells-the-mind-what-matters), how much an outcome matters to us and how likely it is are separate questions. Here one feeling seemed to answer both.
+
+Which species in @fig-affect-panda-sea-star draws your concern first? What caught your eye? Suppose you have to divide a conservation budget between the two.
 
 ![A giant panda cub and ochre sea stars invite a comparison of immediate emotional appeal.](../figures/affect-panda-sea-star.png){#fig-affect-panda-sea-star fig-alt="A fluffy giant panda cub rests its tilted head against a tree fork and hugs the branch. Beside it, purple and orange ochre sea stars with thick, textured arms cling to wet intertidal rocks among mussels and algae. Both scenes receive equal visual space; the illustration provides no evidence about their relative conservation value." width="88%"}
 
-For a hypothetical exercise, suppose independent evidence showed that protecting the less immediately appealing species would prevent more ecosystem damage per unit of spending. How would you revise an initial allocation? The question separates visual appeal from the evidence needed to pursue a specified conservation goal.
+Your goal is to prevent as much damage to the ecosystem as possible. Imagine that independent evidence shows that each dollar spent protecting the species you found less appealing would prevent more damage. How would you change your allocation?
 
-Where a feeling comes from also matters. Imagine looking at the bike company's share price and remembering the *other* stock you passed up. “I'd hate to miss out again” names a regret you can understand. How much does that memory tell you about the chance that this stock will rise? Even feelings that are equally unpleasant can prompt different judgments. Experiments have linked fear and anger to different perceptions of certainty, control, and risk (Lerner & Keltner, 2001; Lerner et al., 2015).
+Sometimes the feeling comes from a different decision altogether. Imagine looking at the bike company's share price and remembering the *other* stock you passed up. You know why you would hate to miss out again. What does that memory tell you about the chance that this stock will rise? Even two equally unpleasant feelings can lead to different judgments. Experiments have linked fear and anger to different perceptions of certainty, control, and risk (Lerner & Keltner, 2001; Lerner et al., 2015).
 
-Could even the weather at lunch change the decision? In Schwarz and Clore's (1983) telephone study, people called on rainy days gave lower ratings of their life satisfaction. Asking about the weather first reduced that difference. Extending this explanation to stock buying takes different evidence. Across 26 countries, Hirshleifer and Shumway (2003) found that morning sunshine in the city of the main stock exchange was associated with higher market returns that day. Goetzmann and Zhu (2005) examined six years of individual investors' trades in five U.S. cities. They found little difference between sunny and cloudy days in the tendency to buy or sell shares. The market index tells us how prices moved. Testing whether sunshine made someone more willing to buy would require evidence about how that person's feelings and choices changed.
+Could the weather at lunch affect your decision? In Schwarz and Clore's (1983) telephone study, people called on rainy days gave lower ratings of their life satisfaction. Asking about the weather first reduced that difference.
+
+Across 26 countries, Hirshleifer and Shumway (2003) found that morning sunshine in the city of the main stock exchange was associated with higher market returns that day. Did sunshine make individual investors more eager to buy? Goetzmann and Zhu (2005) examined six years of trades in five U.S. cities and found little difference between sunny and cloudy days in investors' tendency to buy or sell shares. To trace a purchase to a change in mood, we would need to know how the investor felt as well as what the investor did.
 
 ## When category fit substitutes for probability: representativeness {#when-category-fit-substitutes-for-probability-resemblance}
 
 []{#fig-prototype-probability}
 
-The failure can also resemble a familiar category, such as a systematic quality problem. A resemblance supplies a hypothesis. Estimating its probability requires the prevalence of that problem and how well the reported failure distinguishes it from alternatives. [Chapter 14](14-base-rates-and-bayesian-updating.qmd#worked-update-the-same-screen-in-two-applicant-pools) shows how to bring both sources of evidence into the denominator.
+Suppose the product failure reminds you of a quality problem that once affected an entire production line. How common are such problems? How often would the same failure occur for other reasons? [Chapter 14](14-base-rates-and-bayesian-updating.qmd#worked-update-the-same-screen-in-two-applicant-pools) shows how the answers work together to determine the probability that the problem affects the whole line.
 
-The **representativeness heuristic** judges a case by how closely it resembles a prototype or coherent story (Kahneman & Tversky, 1972; Tversky & Kahneman, 1974). A confident speaker looks like a leader. A quiet reader sounds like a librarian. A founder in a hoodie with an ambitious vision resembles a familiar story of technology success. Similarity can contain evidence, but probability also depends on how common the category is and how diagnostically the observed feature distinguishes it from alternatives.
+The question you can answer immediately is how closely the failure resembles one you have seen before. Judging a case by how closely it fits a familiar example or story is the **representativeness heuristic** (Kahneman & Tversky, 1972; Tversky & Kahneman, 1974). A confident speaker looks like a leader. A quiet reader sounds like a librarian. A founder in a hoodie with an ambitious vision fits a familiar story of success in technology.
 
-The Linda problem reveals the substitution. Participants read about a bright, outspoken person concerned with discrimination and social justice. Many judge “Linda is a bank teller and active in the feminist movement” more likely than “Linda is a bank teller” because the richer description fits better. Yet an event joined with an additional condition cannot be more probable than the event alone (Tversky & Kahneman, 1983). Narrative fit answered “Which description resembles Linda?” while the probability question requires recognizing that every feminist bank teller is also a bank teller.
+Consider Linda, a bright, outspoken person concerned with discrimination and social justice. Which statement is more likely?
 
-Hiring creates the same risk without a puzzle. A committee may treat confidence, polish, an elite degree, or conversational ease as signs of future performance because these features fit its image of talent. The right correction is not to ban resemblance; it is to specify the relevant reference class and test which observed features predict the defined job outcome.
+1. Linda is a bank teller.
+2. Linda is a bank teller and active in the feminist movement.
 
-Brief impressions can nevertheless predict how people respond to a prototype. Todorov et al. (2005) found that competence impressions formed from photographs of unfamiliar political candidates predicted election winners above chance.[^ch09-face-prediction] The hiring lesson is the same: a first impression can predict a chooser's reaction without measuring the job-relevant quality the chooser believes it sees.
+Many participants chose the second statement (Tversky & Kahneman, 1983). It gives Linda's concern for social justice a place in the story. But think about who counts toward each answer. Every bank teller active in the feminist movement already counts toward the first answer. Adding a condition can only leave the probability unchanged or reduce it.
 
-[Chapter 14](14-base-rates-and-bayesian-updating.qmd#worked-update-the-same-screen-in-two-applicant-pools) turns this hiring problem into a numerical comparison. At this stage, use three questions: **How common is the category? How diagnostic is the resemblance? What alternative category could produce the same features?** A good match to a story is not the same as a high conditional probability.
+A hiring committee may see confidence, polish, an elite degree, or conversational ease as signs of future performance. Each fits the committee's image of talent. Which of these features has actually predicted success among people doing comparable work?
+
+It matters which outcome we try to predict. Todorov et al. (2005) showed people photographs of unfamiliar political candidates. Their impressions of competence predicted election winners above chance.[^ch09-face-prediction] In much the same way, a polished interview might tell us a great deal about who will get the job and very little about who will do it well.
+
+[Chapter 14](14-base-rates-and-bayesian-updating.qmd#worked-update-the-same-screen-in-two-applicant-pools) puts numbers to two questions. How common are strong performers in this pool? How much more often do they show the feature you noticed than other applicants do?
 
 []{#dilution-effect}
 
-Suppose a candidate's work sample provides strong evidence of a skill the job requires. The committee then learns about the candidate's hobbies, commute, and preferred lunch. These details make the person easier to imagine, but unless they predict the defined job outcome, they should not weaken what the work sample established.
+What if the committee already has strong evidence of the candidate's skill from a work sample? Members now learn about the candidate's hobbies, commute, and preferred lunch. Would any of that make you less confident in the skill you saw?
 
-The **dilution effect** occurs when adding nondiagnostic information makes a judgment based on diagnostic evidence less extreme. Nisbett, Zukier, and Lemley (1981) found this pattern when participants received combinations of information that separate raters had judged diagnostic or nondiagnostic. A possible explanation is that ordinary details make the person resemble an average case, diluting a distinctive impression.
+Nisbett, Zukier, and Lemley (1981) combined facts that separate raters had judged useful for a prediction with others they had judged irrelevant. Adding the irrelevant facts made judgments less extreme. One possible explanation for this **dilution effect** is that the ordinary details made a distinctive person seem more like an average case.
 
-For the committee, the practical check is to ask what each fact contributes to the prediction. Keep useful context, but distinguish it from biographical color. More information improves a decision only when its relevance and weight survive scrutiny.
+Before revising the prediction, ask what you learned about the work. If the candidate's commute tells you nothing about the skill in question, the work sample deserves just as much weight as before.
 
 ## When correlated cues look like independent evidence
 
-Affect, availability, and representativeness often point in the same direction, which makes their conclusion feel multiply supported. A vivid case is easy to retrieve, emotionally charged, and representative of a familiar danger story. The three experiences can look like three pieces of evidence even when they come from one exposure.
+Think back to the product failure. You can picture it, you dread it, and you recognize the pattern. All three reasons for concern come from watching the same clip.
 
-Suppose the evening report adds that an investigation traced the failure to a part introduced last month. Three reports still describe a single incident. But now you have a reason to ask whether your product contains the new part and whether last year's record tells you much about this year's risk.
+Now suppose the evening report adds that investigators traced the failure to a part introduced last month. The count still stands at one incident. But you have a reason to check whether your product contains the new part and whether last year's safety record still applies.
 
-The same problem appears in hiring. One charismatic candidate reminds committee members of a successful former colleague. That remembered example becomes available; similarity activates a prototype; positive affect spills into forecasts of competence. The committee may say that “all the signals point the same way,” even though the signals are correlated outputs of one first impression.
+A hiring committee can face the same problem. A charismatic candidate reminds everyone of a successful former colleague. The colleague's achievements come readily to mind. The resemblance feels reassuring. When members compare their ratings, the candidate scores well on several dimensions. How many of those ratings can they trace back to that one resemblance?
 
-The corrective is an **independence audit**. List each reason for the judgment, then trace its source. Did two reasons arise from the same anecdote? Did the feeling arise because the case was vivid? Did the prototype come from a success story selected after the outcome? A separately collected work sample can add evidence that the first impression did not contain. A base rate supplies a broader comparison, while criterion-specific ratings help only if their underlying evidence is also examined. Rephrasing the same impression does not make it independent.
+Try an **independence audit**. Next to each high rating, write down the observation behind it. If three ratings lead back to the same anecdote, what new evidence could you get from a work sample? Compare your prediction with the success rate among similar hires.
 
-[Chapter 13](13-priming-fluency-and-familiarity.qmd#repetition-can-become-liking-and-truth) explains why repetition can nevertheless increase a claim's apparent credibility. The source trail tells us whether the added confidence has earned any new support.
+Even a verbatim repetition can change how credible a claim feels. [Chapter 13](13-priming-fluency-and-familiarity.qmd#repetition-can-become-liking-and-truth) explains why.
 
 ## Check the evidence behind an impression {#one-risk-three-shortcuts}
 
-Suppose a board must decide whether to suspend employee travel after a vivid aviation accident. Protecting employees is the objective, but a suspension must also be compared with the risks and costs of the available alternatives. Affect supplies dread and a protective impulse. Availability makes images of the accident easy to retrieve. Representativeness encourages the board to treat another flight as “the same kind of danger.” None of those responses is meaningless: the event may reveal a new hazard, and employee concern has value. But the target decision also requires exposure, a time window, relevant base rates, changes in the underlying process, and comparison with the risks created by alternative travel.
+After a widely reported aviation accident, a board must decide whether to suspend employee travel. Members can picture the accident, dread what might happen to their employees, and see the same danger in the next scheduled flight. Employees' concerns deserve a hearing. Would suspending flights actually make them safer?
 
-The board needs two kinds of evidence. A record of comparable flights helps it estimate the rate of accidents. An investigation of this incident could reveal a defect that earlier flights never encountered. If the second shows that conditions have changed, the board has a reason to reconsider which flights belong in the first.
+Suppose the alternative is a long drive. The board needs to compare the two journeys. Which flights belong in the comparison? If investigators trace the accident to a newly introduced part, years of earlier flights may tell the board little about the next one.
 
 []{#from-an-impression-to-a-distribution}
 
-Begin by preserving the impression, then identify the target question and the comparison it needs. “Ten failures” requires a denominator and time window; “one per million operations” requires checking whether those operations are comparable in exposure and severity. A reference class is a substantive choice about which cases belong together.
+Suppose the board hears of “ten failures.” Over what period and across how many flights? Even “one per million operations” leaves a question. Were those operations exposed to the same hazards, with equally severe consequences? Deciding which cases belong together means choosing a **reference class**.
 
-Use @tbl-10-1 to match the check to the shortcut, while keeping open whether a vivid case reveals something the broader record misses. One near miss cannot estimate an accident rate, but it can reveal a new failure pathway. Intuition can suggest a hypothesis. Evidence must then establish how much weight it deserves.
+Use @tbl-10-1 to decide what to check. A single near miss can reveal a new way for something to go wrong long before you have enough observations to estimate how often it happens.
 
 | Shortcut | When the cue helps or misleads | What to ask |
 | --- | --- | --- |
@@ -135,7 +186,7 @@ Compare the evidence with the earlier rate if you can. Give a revised probabilit
 
 ## Take it forward
 
-If the investigation identifies a newly introduced defect in the product you use, a temporary pause could be worthwhile even while its failure rate remains uncertain. Which fact in the third report could change your action?
+Imagine opening the third report again. A replay of the clip adds nothing to the count of failures. A finding that your model contains the newly introduced part could justify a temporary pause. What would you need to learn before using the product again?
 
 [^ch09-face-prediction]: The study measured election outcomes rather than governing competence. Candidate and photograph selection, exposure, stereotypes, and other correlated cues could contribute to the relationship (Todorov et al., 2005).
 
@@ -162,7 +213,19 @@ Finucane, M. L., Alhakami, A., Slovic, P., & Johnson, S. M. (2000). The affect h
 :::
 
 ::: {.reference}
+Gigerenzer, G., & Gaissmaier, W. (2011). Heuristic decision making. Annual Review of Psychology, 62, 451–482.
+:::
+
+::: {.reference}
+Gigerenzer, G., & Goldstein, D. G. (1996). Reasoning the fast and frugal way: Models of bounded rationality. Psychological Review, 103(4), 650–669.
+:::
+
+::: {.reference}
 Goetzmann, W. N., & Zhu, N. (2005). Rain or shine: Where is the weather effect? *European Financial Management, 11*(5), 559–578. https://doi.org/10.1111/j.1354-7798.2005.00298.x
+:::
+
+::: {.reference}
+Goldstein, D. G., & Gigerenzer, G. (2002). Models of ecological rationality: The recognition heuristic. Psychological Review, 109(1), 75–90.
 :::
 
 ::: {.reference}
@@ -171,6 +234,10 @@ Hirshleifer, D., & Shumway, T. (2003). Good day sunshine: Stock returns and the 
 
 ::: {.reference}
 Kahneman, D. (1973). Attention and effort. Prentice-Hall.
+:::
+
+::: {.reference}
+Kahneman, D., & Frederick, S. (2002). Representativeness revisited: Attribute substitution in intuitive judgment. In T. Gilovich, D. Griffin, & D. Kahneman (Eds.), Heuristics and biases: The psychology of intuitive judgment (pp. 49–81). Cambridge University Press.
 :::
 
 ::: {.reference}
@@ -187,6 +254,10 @@ Lerner, J. S., Li, Y., Valdesolo, P., & Kassam, K. S. (2015). Emotion and decisi
 
 ::: {.reference}
 Lichtenstein, S., Slovic, P., Fischhoff, B., Layman, M., & Combs, B. (1978). Judged frequency of lethal events. *Journal of Experimental Psychology: Human Learning and Memory, 4*(6), 551–578.
+:::
+
+::: {.reference}
+Martignon, L., Katsikopoulos, K. V., & Woike, J. K. (2008). Categorization with limited resources: A family of simple heuristics. Journal of Mathematical Psychology, 52(6), 352–361.
 :::
 
 ::: {.reference}
@@ -207,6 +278,10 @@ Slovic, P., Finucane, M. L., Peters, E., & MacGregor, D. G. (2002). The affect h
 
 ::: {.reference}
 Todorov, A., Mandisodza, A. N., Goren, A., & Hall, C. C. (2005). Inferences of competence from faces predict election outcomes. Science, 308(5728), 1623–1626.
+:::
+
+::: {.reference}
+Tversky, A. (1972). Elimination by aspects: A theory of choice. Psychological Review, 79(4), 281–299.
 :::
 
 ::: {.reference}

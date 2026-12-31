@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-2f0b64520798c070da39532f3aaa21d8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-ad44d8fde9b2e84d93b6910d70c73f5d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -331,8 +331,8 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/22-deciding-for-a-better-life.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Deciding for a Better Life</span></span></a>
+  <a href="../chapters/22-choice-and-well-being.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Choice and Well-Being</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -384,8 +384,8 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/28-social-influence.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Social Influence</span></span></a>
+  <a href="../chapters/28-compliance-authority-and-group-decisions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Compliance, Authority, and Group Decisions</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -431,8 +431,8 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/33-communication.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">33</span>&nbsp; <span class="chapter-title">Communication</span></span></a>
+  <a href="../chapters/33-communication-and-shared-meaning.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">33</span>&nbsp; <span class="chapter-title">Communication and Shared Meaning</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -653,15 +653,15 @@ window.Quarto = {
 </header>
 
 
-<p><em>Samples, Randomness, Regression, and Calibration</em></p>
+<p><em>When is a streak evidence of skill?</em></p>
 <div id="chapter-15-start" class="chapter-epigraph">
 <blockquote class="blockquote">
 <p>“I can live with doubt and uncertainty and not knowing.”</p>
 <p>— Richard P. Feynman, <a href="https://www.richardfeynman.com/about/quote.html"><em>The Pleasure of Finding Things Out</em></a>, BBC interview, 1981</p>
 </blockquote>
 </div>
-<p>A branch manager arrives after the worst quarter in the company’s history. Three months later, sales have recovered and headquarters praises the rescue. Perhaps the manager changed something that mattered. But a branch selected because it had an exceptionally bad quarter may also improve when temporary setbacks pass. How much of the recovery should count as evidence of good management?</p>
-<p>Headquarters needs to recognize effective management and decide which practices to repeat. Crediting the entire recovery to the rescue could spread a policy that contributed little; dismissing it as luck could discard a useful change. The same question appears in smaller decisions: whether two successful hires validate an interview method, whether a winning streak reveals skill, or whether a missed deadline was foreseeable. We need to learn what variation alone can produce before deciding what a striking result means.</p>
+<p>A new manager takes over a branch after the worst quarter in the company’s history. Three months later, sales have recovered. Headquarters praises the rescue. Should every branch adopt the manager’s methods?</p>
+<p>The manager may have made a change worth copying. But the branch caught the attention of headquarters precisely because sales had been exceptionally bad. What would you have expected next quarter if the old manager had stayed?</p>
 <div class="core-idea callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -672,7 +672,7 @@ window.Quarto = {
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>A striking result becomes useful evidence when we compare it with what the underlying process could produce by chance. Small samples and the selection of extreme cases can exaggerate apparent differences; repeated, recorded forecasts help us discover whether our confidence is deserved.</p>
+<p>A streak or a sudden recovery can reveal skill. To judge how much credit to give someone, ask what chance alone could produce and how the case came to your attention. Record what you expect next. Across many forecasts, you can learn how much to trust your confidence.</p>
 </div>
 </div>
 <section id="learning-goals" class="level2">
@@ -691,10 +691,9 @@ window.Quarto = {
 <li>H H H T T T</li>
 <li>H T H T H T</li>
 </ol>
-<p>Six heads in a row may look suspicious. So may perfect alternation. Each of these exact sequences has a probability of one in 64.</p>
-<p>Which sequence best resembles your idea of randomness? You can answer that question by looking at the pattern. To calculate a probability, first specify the event and count how many equally likely outcomes it contains.</p>
-<p>The distinction also explains why “three heads and three tails in any order” is more likely than “all heads or all tails.” The first category contains twenty exact sequences; the second contains two. Each exact outcome remains equally likely. Categories differ because they collect different numbers of outcomes.</p>
-<p>Randomness is clumpier than intuition expects. When many sequences, people, schools, funds, products, or locations are observed, some will display striking runs and clusters even when the underlying process is unchanged. A pattern invites explanation; a statistical model asks how surprising that pattern was given all the opportunities for one to appear.</p>
+<p>Six heads in a row may look suspicious. So may perfect alternation. Yet each exact sequence has a probability of one in 64.</p>
+<p>Now compare “three heads and three tails in any order” with “all heads or all tails.” You can arrange three heads and three tails in twenty ways. Only two sequences give you all heads or all tails. The first event is ten times as likely as the second. What changed was how many sequences you were willing to count.</p>
+<p>How many chances did you have to spot a striking pattern? Follow enough schools, funds, products, or branches over enough periods and you can expect some remarkable runs even when the underlying process stays the same.</p>
 <div id="math-coin-sequences">
 <div class="research-lens mathematical-analysis callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
@@ -720,8 +719,8 @@ window.Quarto = {
 </section>
 <section id="small-samples-swing-widely" class="level2">
 <h2 data-anchor-id="small-samples-swing-widely">Small samples swing widely</h2>
-<p>The expectation that a short sequence should look balanced extends to evidence about people and organizations. Tversky and Kahneman (1971) called this belief in the <strong>law of small numbers</strong>: expecting a small sample to resemble its population too closely. After three successful hires, an interview panel may feel it has found a reliable method. Yet three outcomes can change dramatically with the next appointment, especially if applicants and jobs vary. The question is how much confidence that sample can support.</p>
-<p>Small samples produce more extreme proportions because each observation carries more weight. When an outcome has a 50% chance on each independent trial, the <strong>standard error</strong>, a measure of typical sampling fluctuation, is about 15.8 percentage points with ten observations, compared with 5.0 points with one hundred. The population did not become steadier; the estimate did.</p>
+<p>A hiring panel tries a new interview method and makes three successful hires. One disappointing appointment would bring its success rate down from 100% to 75%. How much should three hires tell us, especially if applicants and jobs vary? We often expect even a small sample to resemble its population closely. Tversky and Kahneman (1971) called this a belief in the <strong>law of small numbers</strong>.</p>
+<p>Each observation carries more weight in a small sample. Suppose the chance of success is 50% on every independent trial. With ten trials, the <strong>standard error</strong>, a measure of how much the observed success rate typically varies across samples, is about 15.8 percentage points. With one hundred trials it falls to 5.0 points. We have a steadier estimate of the same chance of success.</p>
 <div id="math-sampling-uncertainty">
 <div class="research-lens mathematical-analysis callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
@@ -744,15 +743,15 @@ SE(\hat p)=\sqrt{\frac{p(1-p)}{n}}.
 </div>
 </div>
 </div>
-<p>Selection magnifies the problem. The branch reached headquarters’ agenda because its quarter was unusually bad, just as a fund enters a performance ranking because its returns were unusually good. In both cases, temporary variation has helped select the evidence we are about to explain.</p>
-<p>When decisions cannot wait or populations are inherently small, the available sample must still inform action. Report uncertainty and identify which conclusion depends on one or two observations. Where cases are sufficiently comparable, shrinkage methods pull unstable estimates toward the wider average rather than taking each small sample at face value; the branch’s next quarter shows why this adjustment can make sense.</p>
+<p>Now suppose you look only at the fund with the highest returns or the branch with the worst quarter. A temporary stroke of good or bad luck could be the very reason you picked that case.</p>
+<p>When you have to act on a small sample, show how uncertain the estimate is and which conclusions turn on one or two observations. If the cases are sufficiently comparable, <strong>shrinkage</strong> methods pull unstable estimates toward the wider average. To see why that can improve a forecast, consider the branch’s next quarter.</p>
 </section>
 <section id="regression-to-the-mean" class="level2">
 <h2 data-anchor-id="regression-to-the-mean">Regression to the mean</h2>
-<p>The branch improved after the manager arrived. To decide how much that timing tells us, we need to separate persistent performance from the temporary variation that helped make the earlier quarter exceptional. An unusually high result can reflect high persistent ability, favorable temporary circumstances, or both. When the next temporary influence is less extreme, performance tends to move toward average even if the underlying ability does not change.</p>
-<p>For illustration, suppose two measurements have a correlation of 0.40. A first result two standard deviations above average then predicts a second result only 0.8 standard deviations above average under a simple linear model. The person remains above average; the prediction is less extreme because the first observation was partly unreliable.</p>
-<p>The flight-instructor example illustrates the attribution trap. Praise follows unusually good performance and criticism follows unusually poor performance. The next attempt often looks worse after praise and better after criticism. An instructor may conclude that criticism improves performance and praise harms it, although part of both movements reflects regression (Kahneman &amp; Tversky, 1973).</p>
-<p>Regression does not show that an intervention had no effect. It shows why before–after change among units selected for extreme outcomes does not identify the effect by itself. Use comparison groups, repeated pre-periods, credible counterfactuals, and uncertainty intervals. A real treatment effect and regression can occur together.</p>
+<p>A branch can have weak sales because it has a persistent problem, suffered a temporary setback, or both. The persistent problem may still be there next quarter. The temporary setback has less reason to be just as severe again. Even with the same manager we would generally predict a less extreme result. This tendency is called <strong>regression to the mean</strong>.</p>
+<p>The same logic applies to an exceptional success. Suppose two measurements have a correlation of 0.40. Under a simple linear model, a first result two standard deviations above average predicts a second result 0.8 standard deviations above average. We still expect above-average performance, but some of the first result may have been good luck.</p>
+<p>Imagine a flight instructor who praises students after unusually good attempts and criticizes them after unusually poor ones. What happens next? Performance often gets worse after praise and better after criticism. The instructor could easily conclude that criticism works and praise backfires (Kahneman &amp; Tversky, 1973).</p>
+<p>Praise or criticism could have an effect <em>alongside</em> regression. To estimate it, we need to know how students with equally unusual performances would have done without that feedback. Likewise, a branch’s recovery alone tells us little about the contribution of the new manager.</p>
 <p>Start at +2 on the horizontal axis of <a href="#fig-regression-conditional-shrinkage" class="quarto-xref">Figure&nbsp;<span>15.1</span></a> and follow the guides to +0.8. Now mirror that comparison for the branch manager’s bad quarter. Start at −2. Where does the prediction line put the next quarter?</p>
 <div id="fig-regression-conditional-shrinkage" class="quarto-float quarto-figure quarto-figure-center" alt="A fixed-seed simulation of 50 standardized measurement pairs has a sample correlation near 0.40. The prediction line is flatter than the identity line. Guides at an initial value of plus two lead to a predicted value of plus 0.8. Individual points lie on both sides of the prediction line.">
 <figure class="quarto-float quarto-float-fig figure">
@@ -764,7 +763,7 @@ Figure&nbsp;15.1: Regression to the mean in a teaching simulation of 50 measurem
 </figcaption>
 </figure>
 </div>
-<p>With the same illustrative correlation of 0.40, a first quarter two standard deviations below average predicts a second quarter <strong>0.8 standard deviations below average</strong> without any managerial change. That is an expected recovery of 1.2 standard deviations. The scattered points show how much individual outcomes can differ from their predictions. To assess the rescue plan, compare the branch with similarly troubled branches, examine several earlier periods and identify which changes the manager actually introduced.</p>
+<p>With the same illustrative correlation of 0.40, the prediction is <strong>0.8 standard deviations below average</strong>. That is an expected recovery of 1.2 standard deviations without a change of manager. The scattered points show how far individual outcomes can land from the prediction. To assess the rescue plan, identify the changes the manager made, examine several earlier periods, and compare the branch with similarly troubled branches that continued as before. Report the uncertainty around the estimated difference.</p>
 <div id="math-regression-model">
 <div class="research-lens mathematical-analysis callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
@@ -796,10 +795,10 @@ Y=\theta+\varepsilon,
 </section>
 <section id="streaks-require-a-process-model" class="level2">
 <h2 data-anchor-id="streaks-require-a-process-model">Streaks require a process model</h2>
-<p>The branch’s initial result gave us some information about its next quarter. Does a run of five reds at roulette give us information about the next spin? Black may feel due. Under independent fair spins, it is not. The wheel has no memory. The <strong>gambler’s fallacy</strong> treats short-run balancing as a physical correction because the sequence is expected to look representative quickly (Clotfelter &amp; Cook, 1993).</p>
-<p>Clotfelter and Cook studied actual bets in Maryland’s daily numbers lottery. Money placed on a particular number fell sharply after that number was drawn, then gradually recovered over several months. Players behaved as if a recent winner had temporarily used up its chance, although successive draws were independent. The pattern is consistent with the gambler’s fallacy. The diagnostic distinction is between a process that resets, such as an independent draw, and one that changes after each outcome, such as drawing cards without replacement.</p>
-<p>The opposite intuition appears after success: a basketball player who has made several shots seems more likely to make the next. That <strong>hot-hand belief</strong> could misread random clustering, or it could reflect genuine state dependence through confidence, fatigue, strategy, defense, learning, or shot selection.</p>
-<p>Gilovich, Vallone, and Tversky (1985) famously argued that observers saw more hot-hand dependence than basketball data supported. Later work identified a finite-sample bias in common comparisons of success following success and showed that some earlier tests understated streakiness (Miller &amp; Sanjurjo, 2018). Resolving the question requires specifying and testing the process:</p>
+<p>The branch’s sales last quarter gave us some information about its next quarter. Does a run of five reds at roulette tell us anything about the next spin? Black may feel due. If the spins are independent, its chance is exactly what it was before the run. Expecting a correction to restore balance in the short run is the <strong>gambler’s fallacy</strong> (Clotfelter &amp; Cook, 1993).</p>
+<p>Clotfelter and Cook studied bets in Maryland’s daily numbers lottery. Money placed on a number fell sharply after that number won and gradually recovered over several months. Players behaved as if the number had used up its chance. Each draw was independent. Compare that with drawing cards without replacement, where each draw changes what remains in the deck.</p>
+<p>What about a basketball player who has made several shots in a row? Here we may expect success to continue. This <strong>hot-hand belief</strong> could reflect a chance cluster of hits. But confidence, fatigue, strategy, defense, learning, and shot selection can all change during a game.</p>
+<p>Gilovich, Vallone, and Tversky (1985) argued that observers saw more evidence of a hot hand than the basketball data supported. Miller and Sanjurjo (2018) later showed that a common way of comparing success rates after hits and misses could understate streakiness in finite samples. Four questions help evaluate a run.</p>
 <ol type="1">
 <li>What would independent outcomes produce?</li>
 <li>Was the streak pattern chosen before or after examining the data?</li>
@@ -809,16 +808,13 @@ Y=\theta+\varepsilon,
 </section>
 <section id="clusters-and-the-search-for-causes" class="level2">
 <h2 data-anchor-id="clusters-and-the-search-for-causes">Clusters and the search for causes</h2>
-<p>A cluster of failures deserves attention because it may reveal a preventable cause. Yet searching more units, periods, or subgroups gives chance more opportunities to produce an impressive cluster (Nickerson, 2002). The practical challenge is to investigate a possible hazard without treating the most striking pattern as its own explanation.</p>
-<p>A disease cluster may reveal a local exposure; a manufacturing cluster may reveal a faulty machine; a set of related forecast errors may reveal a missing variable. The test needs a denominator that includes the number of units, periods, outcomes, subgroups, and models searched. It also needs a mechanism or independent replication that was not selected by the same extreme pattern.</p>
-<p>A useful sequence is:</p>
-<p><strong>Describe → compare with chance → specify a mechanism → predict new observations → replicate.</strong></p>
-<p>Stopping after description rewards the most surprising pattern. Jumping directly to a favored mechanism invites confirmation. A new prediction forces the proposed cause to do work outside the data that suggested it.</p>
+<p>A cluster of illnesses may point to a local exposure. Several failures on the factory floor may lead you to a faulty machine. A series of forecast errors may reveal a variable you left out. But the more units, periods, outcomes, subgroups, and models you search, the more chances you give a striking cluster to turn up (Nickerson, 2002).</p>
+<p>Suppose the factory found the cluster after inspecting twenty machines over fifty weeks. That gave it a thousand machine-weeks in which something unusual might turn up. If the machine really is at fault, which products should fail next? Record the prediction and check a fresh run. The failures that suggested the explanation have already done one job.</p>
 </section>
 <section id="superstition" class="level2">
 <h2 data-anchor-id="superstition">Superstition and the illusion of control</h2>
-<p>A basketball player tosses chalk into the air before a game; a golfer wears red on Sunday. LeBron James’s chalk toss and Tiger Woods’s red shirt are familiar sporting rituals (NBA, 2009; PGA TOUR, 2024). In a humorous interview, Woods recalled winning in red, then unsuccessfully trying blue to challenge his mother’s belief that red was his “power color.” The sequence makes a memorable story, but different tournaments also bring different opponents, conditions, and performances.</p>
-<p><strong>Superstition</strong> attributes influence to an action or sign without adequate evidence of a causal connection. A ritual alone does not establish such a belief: an athlete might use a familiar routine to prepare or concentrate.</p>
+<p>LeBron James tosses chalk into the air before a game. Tiger Woods wears red on Sunday (NBA, 2009; PGA TOUR, 2024). In a humorous interview, Woods recalled winning in red, then unsuccessfully trying blue to challenge his mother’s belief that red was his “power color.” The shirt changed. So did the opponents, conditions, and performances from one tournament to the next.</p>
+<p>A <strong>superstition</strong> attributes influence to an action or sign without adequate evidence of a causal connection. Watching an athlete perform a ritual tells us little about what the athlete believes. A familiar routine might help the player concentrate.</p>
 <p><span id="personal-story-superstition"></span></p>
 <div class="personal-example callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -830,16 +826,16 @@ Y=\theta+\varepsilon,
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>When I was a child, I was told not to let someone else’s legs pass over my head: if that happened, I would never grow. The remedy was to jump ten times.</p>
+<p>When I was a child, I was told that if I let someone else’s legs pass over my head, I would never grow. The remedy was to jump ten times.</p>
 <p>Today, I no longer believe that warning. Yet when my daughter goes under my legs for fun or by accident, those childhood words return. I feel uneasy and am tempted to ask her to jump ten times. I can reject the rule intellectually while still feeling its pull.</p>
 </div>
 </div>
-<p>Laboratory studies have also examined how repeated actions can emerge without a causal connection to reward. Skinner’s (1948) pigeon experiment made the apparent connection between action and reward strikingly visible. Food arrived at regular intervals regardless of what the birds did. Six of eight developed recognizable repeated movements, including circling and head motions. Skinner proposed that movements accidentally followed by food had been reinforced, sustaining responses that did not produce the reward.</p>
+<p>Can a repeated action take hold when it has no effect on a reward? Skinner (1948) gave pigeons food at regular intervals regardless of what they did. Six of eight developed recognizable repeated movements, including circling and head motions. Skinner proposed that the arrival of food had reinforced whatever movements happened to precede it.</p>
 <p>Staddon and Simmelhag’s (1971) later work found activities organized around the timing of food delivery, challenging the simple account that arbitrary movements had been strengthened by coincidence. Further experiments pointed to species-typical feeding patterns and the arrangement of the feeding environment as influences on the repeated behavior (Timberlake &amp; Lucas, 1985).</p>
-<p>For a human causal claim, ask what the ritual is supposed to change. Helping a player settle into a practiced routine is a different claim from changing the odds through an unrelated gesture. Record failures as carefully as successes, compare occasions with and without the action, and consider what else differed. The same discipline applies to the branch manager: a practice that preceded recovery deserves investigation before it becomes a rule for every branch.</p>
+<p>What do we think the ritual changes? Helping a player concentrate and changing the odds through an unrelated gesture are different claims. Count losses as carefully as wins, compare occasions with and without the ritual, and ask what else differed. Before headquarters recommends a practice to every branch, it faces the same questions.</p>
 <p><span id="illusion-of-control"></span></p>
-<p>An <strong>illusion of control</strong> occurs when someone overestimates their causal influence over an outcome. The branch manager may control staffing and training but cannot thereby control every market shock. Naming the controllable action and comparing what would happen without it is more informative than asking whether the manager feels in charge.</p>
-<p>Langer’s (1975) classic studies helped establish the topic, but one familiar inference needs care: preferring a lottery ticket one selected does not show a belief that selecting it improved the odds. Preference, ownership, and anticipated regret can also matter. Across 17 experiments with 10,825 participants, Klusowski, Small, and Simmons (2021) found little support for the claim that choice itself creates inflated success expectations when options are functionally identical.</p>
+<p>The branch manager can change staffing and training. How much credit should she take if sales recover across the whole region? An <strong>illusion of control</strong> arises when we overestimate our influence over an outcome.</p>
+<p>Consider a lottery ticket you picked yourself, a familiar example from Langer’s (1975) studies. You might prefer to keep it because it feels like yours or because you would hate to see it win after you gave it away. Do you actually think it has better odds? Across 17 experiments with 10,825 participants, Klusowski, Small, and Simmons (2021) found little evidence that choosing among functionally identical options raised expectations of success.</p>
 </section>
 <section id="confidence-must-face-a-distribution" class="level2">
 <h2 data-anchor-id="confidence-must-face-a-distribution">Overconfidence: three different errors</h2>
@@ -884,10 +880,10 @@ Table&nbsp;15.1: Three forms of overconfidence
 </div>
 </figure>
 </div>
-<p>One missed interval is compatible with well-calibrated uncertainty. Consistently low coverage across many comparable judgments suggests the intervals are too narrow.</p>
-<p>The forms can move in opposite directions. In Moore and Healy’s experiments, difficult tasks could produce overestimation of one’s score alongside underplacement relative to others; easy tasks could reverse that combination. An error therefore needs a specified task, scale, comparison group, and repeated assessment.</p>
+<p>Even well-calibrated 90% intervals will miss about one result in ten over the long run. If they miss much more often across comparable judgments, they may be too narrow.</p>
+<p>The errors can even run in opposite directions. On difficult tasks, participants in Moore and Healy’s experiments could overestimate their scores while underestimating their rank. On easy tasks the combination could reverse. To judge a forecast, specify the task, scale, and comparison group and keep a record across attempts.</p>
 <p>Gathering more information does not necessarily close the gap between confidence and accuracy. Oskamp (1965) gave 32 judges, including eight clinical psychologists, one person’s case history in four stages. After each stage, they answered the same 25 multiple-choice questions about that person’s attitudes and behavior and rated their confidence. As the account grew from basic demographic facts into a detailed life history, average confidence rose significantly, from 33.2% to 52.8%. Accuracy changed from 26.0% to 27.8%, with no statistically significant improvement between the first and final stages.</p>
-<p><a href="#fig-confidence-accuracy" class="quarto-xref">Figure&nbsp;<span>15.2</span></a> separates the two trajectories: confidence rose at every stage, while accuracy fluctuated within a much narrower range.</p>
+<p>In <a href="#fig-confidence-accuracy" class="quarto-xref">Figure&nbsp;<span>15.2</span></a>, follow the gap between the lines as the judges learned more about this one person. Confidence rose at every stage while accuracy fluctuated within a narrow range.</p>
 <div id="fig-confidence-accuracy" class="phone-fit quarto-float quarto-figure quarto-figure-center" alt="Across four information stages, mean confidence is 33.2, 39.2, 46.0, and 52.8 percent; mean accuracy is 26.0, 23.0, 28.4, and 27.8 percent. Distinct lines and markers distinguish confidence from accuracy.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-confidence-accuracy-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -898,8 +894,31 @@ Figure&nbsp;15.2: As information accumulated, mean confidence rose without a cor
 </figcaption>
 </figure>
 </div>
-<p>This was a small historical study of one case, using questions with five possible answers. It shows why becoming more convinced that we understand a person is insufficient evidence that our judgments have improved.</p>
-<p>For the branch manager, the practical question is whether another detail changes a prediction in a way that later outcomes support. Record the prediction before those outcomes are known, then check accuracy alongside confidence. <a href="../chapters/42-deciding-with-data-and-ai.html#make-the-test-resemble-the-task">Chapter 42</a> applies a related safeguard to machine learning: keep an untouched test set to assess whether a developed model predicts new observations. The activity below begins such a record for your own judgments.</p>
+<p>Suppose a new detail about the branch makes you more confident in the manager. What prediction would you now change? Record it and check later whether your accuracy improved along with your confidence. <a href="../chapters/42-deciding-with-data-and-ai.html#make-the-test-resemble-the-task">Chapter 42</a> applies a similar check to machine learning by reserving an untouched set of observations to test predictions.</p>
+<p><span id="illusion-of-explanatory-depth"></span></p>
+<p>How well do you understand the zipper on a jacket? Give yourself a score out of ten. What does the slider do to bring the two rows of teeth together? Sketch its inside, trace the path of a tooth and rate your understanding again.</p>
+<p>Rozenblit and Keil (2002) asked people to rate how well they understood familiar devices. After trying to explain how the devices worked, participants typically lowered their ratings. The gap between the understanding we think we have and the detail we can actually supply is called the <strong>illusion of explanatory depth</strong>. You can use a zipper every morning without ever having to account for the shape of the slider.</p>
+<p><span id="ticket-transfer-test"></span></p>
+<p>Try a version of that test with <a href="../chapters/02-structuring-a-decision.html#sunk-costs-and-escalation-of-commitment">sunk costs</a>. Rate how well you could explain the idea to a friend.</p>
+<p>You paid 300 kroner for a concert ticket. Tonight, going to the concert is worth 150 kroner more to you than spending the evening at home. The ticket office offers no refunds. <strong>Would you go if you couldn’t sell or give away the ticket? What if a friend offered you 200 kroner for it?</strong> Write the reason for each answer before reading on.</p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>What changes when your friend calls?
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>In the first case, going gives you 150 kroner of additional value. In the second, you could stay home and collect 200 kroner. Going would cost you the chance to make that sale. Selling leaves you 50 kroner better off than attending.</p>
+<p>The 300 kroner you paid is a sunk cost in both cases. Your friend’s call changed the <strong>opportunity cost</strong> of going. Rate your understanding again. Could you explain why “ignore what you paid” is good advice in both cases even though the decision changes?</p>
+</div>
+</div>
+</div>
+<p>A single explanation can expose a gap in what you know. To check whether you routinely give yourself too little room for error, you need a series of judgments.</p>
 <div id="overprecision-interval-check" class="activity callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -910,28 +929,28 @@ Figure&nbsp;15.2: As information accumulated, mean confidence rose without a cor
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Before checking results, choose ten comparable quantities whose answers can later be verified, such as completion times for routine tasks. For each, record a central estimate and a <strong>90% subjective prediction interval</strong>: a lower and upper bound that you believe together leave a 10% chance outside. A well-calibrated set should contain the answers about 90% of the time across many comparable forecasts, not exactly nine times in every batch of ten.</p>
-<p>Afterward, examine both coverage and width. Repeatedly missing many intervals suggests overprecision; making every interval enormous avoids misses but supplies little useful information. Revise the forecasting process, then assess it on new cases. Ten cases start a learning record.</p>
+<p>Choose ten comparable quantities you can verify later, such as completion times for routine tasks. For each, record a central estimate and a <strong>90% subjective prediction interval</strong>. Set the lower and upper bounds so that you believe there is a 10% chance the outcome will fall outside them. Aim for 90% coverage over many forecasts. In any one batch of ten the number of hits will vary.</p>
+<p>Check how many intervals contained the answer and how wide they were. Repeated misses suggest overprecision. Enormous intervals can catch every result while telling you little. Revise your method and try it on new cases.</p>
 </div>
 </div>
-<p>The familiar Dunning–Kruger pattern raises a further measurement question: what explains the relationship between performance and errors in self-assessment? Kruger and Dunning (1999) reported larger self-assessment errors among lower performers in several tasks and proposed that some skills needed for good performance also help people recognize good performance. Measurement error, regression to the mean, scale boundaries, task difficulty, and general self-enhancement can produce part of the pattern; later work suggests that any distinctive metacognitive component may be smaller and more task-specific than the popular slogan implies (Gignac &amp; Zajenkowski, 2020). Measure performance and confidence separately. Do not diagnose a person’s metacognition from one rank comparison.</p>
+<p>Why might the people who perform least well also make the largest errors in judging their performance? Kruger and Dunning (1999) reported this <strong>Dunning–Kruger pattern</strong> in several tasks. They proposed that some of the skills needed to perform well also help us recognize good performance.</p>
+<p>Recall what happens when we select people for an unusually low score. Regression to the mean, measurement error, scale boundaries, task difficulty, and a general tendency to rate ourselves favorably can all account for part of the pattern. Any additional difficulty recognizing one’s own mistakes may be smaller and more specific to the task than the popular account suggests (Gignac &amp; Zajenkowski, 2020). Measure performance and confidence separately before drawing conclusions about someone’s ability to judge their own work.</p>
 <p><span id="planning-fallacy-and-outside-view"></span></p>
-<p>When will your thesis be finished? Buehler, Griffin, and Ross (1994) asked students working on an honors thesis for their best estimate, an optimistic estimate, and a pessimistic one. Among the 33 who finished during follow-up, the best estimate averaged <strong>33.9 days</strong>; completion took <strong>55.5 days</strong>. Even their pessimistic estimate averaged only 48.6 days. Four further students had not finished by the end of follow-up and were excluded from those completion-time averages. The gap therefore survives a comparison that leaves out the longest unfinished projects.</p>
-<p>The <strong>planning fallacy</strong> is this tendency to underestimate how long a task will take. A plausible story of the remaining steps can crowd out experience of earlier delays (Buehler et al., 1994; Kahneman &amp; Tversky, 1979). Underestimating the time needed can express overestimation of what one can accomplish; an unduly narrow completion window also expresses overprecision. It is an application of the errors in <a href="#tbl-confidence-calibration" class="quarto-xref">Table&nbsp;<span>15.1</span></a>, rather than a fourth form of overconfidence.</p>
-<p>The <strong>outside view</strong> starts with the completion-time distribution of comparable projects, then adjusts for differences with predictive evidence (Kahneman &amp; Lovallo, 1993; Lovallo &amp; Kahneman, 2003). The inside view still matters: a project’s steps reveal dependencies and possible delays. Comparing the two prevents a coherent plan from erasing what happened to other coherent plans.</p>
-<p>For the branch manager, the same distinction applies to the rescue plan. A compelling account of why it should work is an inside view. Results from other branches facing comparable conditions provide an outside view. Their disagreement is a reason to examine the assumptions, rather than average the two claims mechanically.</p>
+<p>When will you finish your thesis? Buehler, Griffin, and Ross (1994) asked students working on an honors thesis for their best estimate, an optimistic estimate, and a pessimistic one. Among the 33 who finished during follow-up, the best estimate averaged <strong>33.9 days</strong>. Completion took <strong>55.5 days</strong> on average. Even the pessimistic estimate averaged only 48.6 days. Those averages leave out four more students who had yet to finish when follow-up ended.</p>
+<p>The <strong>planning fallacy</strong> is the tendency to underestimate how long a task will take. A plausible account of the remaining steps can crowd out memories of earlier delays (Buehler et al., 1994; Kahneman &amp; Tversky, 1979). Two errors from <a href="#tbl-confidence-calibration" class="quarto-xref">Table&nbsp;<span>15.1</span></a> can enter the same plan. You may overestimate how much you can accomplish and give yourself too narrow a window for finishing.</p>
+<p>The <strong>inside view</strong> helps you identify the steps, dependencies, and possible delays in your own project. For the <strong>outside view</strong>, look at how long comparable projects actually took. Adjust that distribution for differences you have reason to believe predict completion time (Kahneman &amp; Lovallo, 1993; Lovallo &amp; Kahneman, 2003).</p>
+<p>Headquarters has the manager’s account of how the rescue plan works. How well have branches facing similar problems done? If their record conflicts with the manager’s forecast, look for the assumption that drives the difference before combining the estimates.</p>
 <p><span id="fig-monty-hall-protocol"></span> <span id="research-lens-information-protocols-change-probability-puzzles"></span></p>
 <p>To choose comparable branches, ask which others would have come to headquarters’ attention under the same rule. As in <a href="../chapters/14-base-rates-and-bayesian-updating.html#monty-hall-and-the-hosts-rule">the two host procedures in Chapter 14</a>, selection changes what an observation tells us.</p>
 </section>
 <section id="calibration-makes-confidence-answerable" class="level2">
 <h2 data-anchor-id="calibration-makes-confidence-answerable">Calibration makes confidence answerable</h2>
-<p>A correct prediction can look like evidence of skill, but even a poor forecaster will sometimes be right. To decide whose probabilities deserve weight, we need a record of how stated confidence compares with outcomes across forecasts.</p>
-<p>A forecaster is <strong>calibrated</strong> when events assigned 70 percent occur about 70 percent of the time, events assigned 20 percent occur about 20 percent of the time, and so forth. Calibration is a property of repeated forecasts, not one dramatic success.</p>
-<p>Accuracy also requires <strong>resolution</strong> or discrimination. A forecaster who assigns 50 percent to everything may be calibrated in a balanced environment but contributes little separation. Useful forecasts move away from the base rate when evidence warrants it and remain calibrated across those movements.</p>
-<p>The <strong>Brier score</strong> measures the squared gap between a forecast probability and what happened, coding occurrence as one and nonoccurrence as zero. A lower score is better: a 70% forecast scores 0.09 if the event occurs and 0.49 if it does not. Average the scores across forecasts to evaluate the record rather than its most memorable success (Brier, 1950; Murphy, 1973).</p>
+<p>Suppose a manager gives a branch a 70 percent chance of recovery. The branch recovers. Would you trust the manager’s next forecast? First look at the whole record. If about 70 percent of the branches given a 70 percent chance recovered, about 20 percent of those given a 20 percent chance recovered, and so on, the forecasts are <strong>calibrated</strong>.</p>
+<p>Now imagine that half the branches recovered. A manager who gave every branch a 50 percent chance would be perfectly calibrated. Which branches should headquarters watch most closely? That forecast offers no help. <strong>Resolution</strong> measures how well forecasts separate cases with different outcome rates.</p>
+<p>To evaluate the record, code a recovery as one and a failure to recover as zero. The <strong>Brier score</strong> squares the gap between the probability and the outcome. A 70% forecast scores 0.09 if the branch recovers and 0.49 if it does not. Average the scores across forecasts. Lower is better (Brier, 1950; Murphy, 1973).</p>
 <div id="math-brier-score">
 <div class="research-lens mathematical-analysis callout callout-style-default callout-note no-icon callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -940,7 +959,7 @@ Figure&nbsp;15.2: As information accumulated, mean confidence rose without a cor
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>For a binary event with forecast <span class="math inline">\(p\)</span> and outcome <span class="math inline">\(o\in\{0,1\}\)</span>, the Brier score is</p>
 <p><span class="math display">\[
@@ -953,7 +972,8 @@ BS=(p-o)^2.
 </div>
 <p>Suppose two forecasters assessed the same 200 events. One hundred happened. Forecaster B gave every event a 50% chance. Forecaster A gave 100 events a 20% chance and the other 100 an 80% chance. Twenty events in the first group happened and 80 in the second.</p>
 <p><strong>Which forecaster would you consult next time?</strong> Both were calibrated on this record. Only A distinguished the events that happened more often from those that happened less often. B’s squared error was 0.25 every time. For A, the probability was 0.2 away from the outcome in 160 cases and 0.8 away in the remaining 40. Averaging 160 scores of 0.04 and 40 scores of 0.64 gives <strong>0.16</strong>. A’s greater resolution helped even though both forecasters got the overall frequency right.</p>
-<p>In a geopolitical forecasting tournament, time spent deliberating and frequency of updating were among the predictors of accuracy (Mellers et al., 2015). How might you put <strong>probabilistic forecasting</strong> to work? Drawing on this chapter and the last, I suggest defining the event precisely, starting with reference classes, breaking the problem into parts, updating in small steps as evidence warrants, seeking contrary evidence, combining independent views, and getting feedback. Even the first numerical forecast can uncover a disagreement. Two colleagues may both say “likely” while one means 55 percent and the other 90 percent.</p>
+<p>Two colleagues can agree that an event is “likely” while one means 55 percent and the other 90 percent. Putting numbers on the forecasts gives them a disagreement to investigate. In a geopolitical forecasting tournament, time spent deliberating and frequency of updating were among the predictors of accuracy (Mellers et al., 2015).</p>
+<p>To practice <strong>probabilistic forecasting</strong>, define the event precisely, look for comparable cases, and break the problem into parts. Seek contrary evidence and combine independent judgments. Update in small steps as the evidence warrants and check how you did.</p>
 <div id="tbl-probability-forecast-ledger" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-probability-forecast-ledger-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1007,7 +1027,7 @@ Table&nbsp;15.2: A minimal forecast ledger
 </div>
 <p>The dated entries in <a href="#tbl-probability-forecast-ledger" class="quarto-xref">Table&nbsp;<span>15.2</span></a> matter because memory rounds forecasts toward outcomes. “We knew it might fail” can describe almost any vague prior statement. Calculate the Brier score twice. Suppose first that the supplier passes by the deadline with a signed report, then that it fails.</p>
 <div class="callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1016,20 +1036,20 @@ Table&nbsp;15.2: A minimal forecast ledger
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div id="callout-9" class="callout-9-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>A pass scores (1 − 0.65)² = <strong>0.1225</strong>. A failure scores (0 − 0.65)² = <strong>0.4225</strong>. A failure costs more here because the forecast favored a pass.</p>
 </div>
 </div>
 </div>
-<p>The same discipline is needed when artificial intelligence supplies the forecast. <a href="../chapters/42-deciding-with-data-and-ai.html#test-the-whole-decision">Chapter 42</a> carries calibration and sampling into the evaluation of machine predictions: reserve observations that were not used to fit or tune the model, make the test resemble its intended use, and examine whether its probabilities support better actions. This is how the book’s treatment of uncertainty helps distinguish a promising demonstration from evidence that a decision process has improved.</p>
+<p>When artificial intelligence supplies the forecast, we still need to see how it performs on new cases. <a href="../chapters/42-deciding-with-data-and-ai.html#test-the-whole-decision">Chapter 42</a> examines how to reserve observations that played no part in fitting or tuning the model, test it under the conditions in which people will use it, and find out whether its probabilities help them act.</p>
 <section id="from-a-project-story-to-a-forecast-system" class="level3">
 <h3 data-anchor-id="from-a-project-story-to-a-forecast-system">Combine causal forecasts with the outside view</h3>
-<p>Breaking a project into possible failure routes should make its forecast more informative. But combining those routes carelessly can undo the benefit if they share causes or trigger one another.</p>
-<p>A project team assigns 15 percent to supplier delay, 10 percent to regulatory delay, and 20 percent to software delay. The probability of <strong>at least one of these delays</strong> must lie between 20 percent and 45 percent: it cannot be smaller than the largest component, and adding the components would count any overlapping delays more than once. Under an illustrative independence assumption, the chance of at least one delay would be 38.8 percent. But a supplier delay might cause a software delay, so independence needs evidence. An event tree with conditional probabilities can make those dependencies explicit; the <a href="../chapters/14-base-rates-and-bayesian-updating.html#chapter-14-start">probability rules in Chapter 14</a> provide the first consistency check.</p>
+<p>A project team estimates a 15 percent chance of supplier delay, 10 percent of regulatory delay, and 20 percent of software delay. What is the chance of <strong>at least one of these delays</strong>?</p>
+<p>It must be at least 20 percent because software alone accounts for that much. It could reach 45 percent if the delays never overlap. If the three events are independent, the probability is 38.8 percent. But a late supplier could hold up the software team. An event tree can show how the chance of a software delay changes in that case. The <a href="../chapters/14-base-rates-and-bayesian-updating.html#chapter-14-start">probability rules in Chapter 14</a> help you check the calculation.</p>
 <div id="math-combined-delays">
 <div class="research-lens mathematical-analysis callout callout-style-default callout-note no-icon callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1038,9 +1058,9 @@ Table&nbsp;15.2: A minimal forecast ledger
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-9" class="callout-9-contents callout-collapse collapse">
+<div id="callout-10" class="callout-10-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Under independence, multiply the probabilities that each delay does <em>not</em> occur, then subtract that joint no-delay probability from one:</p>
+<p>Under independence, multiply the probabilities of avoiding each delay. Subtract the result from one to get the probability of at least one delay.</p>
 <p><span class="math display">\[
 1-(1-0.15)(1-0.10)(1-0.20)=0.388.
 \]</span></p>
@@ -1048,8 +1068,8 @@ Table&nbsp;15.2: A minimal forecast ledger
 </div>
 </div>
 </div>
-<p>Missing the <strong>final deadline</strong> is a separate event. Schedule slack may absorb a component delay, while an omitted failure route may jeopardize completion. Define that final event and model how each route affects it before comparing the forecast with the deadline-miss rate for similar projects. If the estimates differ sharply, investigate the reference class, schedule assumptions, dependencies, and missing routes. The outside view cannot correct the inside view until both refer to the same outcome.</p>
-<p>Record one forecast for the final date and separate forecasts for leading mechanisms. Update when relevant evidence arrives, including an unexpected development; record why the new information changes the forecast. After resolution, score the forecasts and examine whether errors came from the base rate, dependence assumptions, missing pathways, or unjustified confidence. Each project adds observations to the calibration ledger.</p>
+<p>Would any of these estimates tell us the chance of missing the <strong>final deadline</strong>? Extra time in the schedule might absorb a delay. A problem the team overlooked might force a late finish. Estimate how each delay affects the final date before comparing your forecast with the rate at which similar projects missed their deadlines. If the estimates differ sharply, check the comparison group, the schedule, the dependencies, and the causes you might have missed.</p>
+<p>Record a forecast for the final date and separate forecasts for the main causes of delay. When an estimate changes, record why. Once the project ends, score each prediction. Did you misjudge the frequency of a delay, overlook a cause, or assume two delays could occur independently when they shared a supplier?</p>
 <p><span id="ch15-research-findings"></span></p>
 </section>
 </section>
@@ -1057,13 +1077,20 @@ Table&nbsp;15.2: A minimal forecast ledger
 <h2 data-anchor-id="practice-lab">Practice Lab</h2>
 <details class="exercise-disclosure"><summary>Open exercise</summary>
 <div>
-<p>Choose one event that will resolve within four weeks. Produce a complete forecast ledger: an unambiguous event and resolution source, a numerical probability, two reference classes, an inside-view mechanism, one argument against, and a dated update trigger. For a quantity such as cost or completion time, add the 10th, 50th, and 90th percentiles and explain every adjustment away from the outside-view distribution. When the date arrives, enter the outcome and score without revising the original entry. Keep the ledger and identify which assumptions the outcome gives you reason to reconsider. One result may reveal a missing pathway, but calibration and systematic overconfidence require a longer record.</p>
+<p>Choose an event that will resolve within four weeks. Start a forecast ledger.</p>
+<ul>
+<li>Define the event, how you will verify it, and the probability you assign to it.</li>
+<li>Identify two reference classes. Explain how you think the event could come about and give one argument against your forecast.</li>
+<li>Record what would prompt an update and date the entry.</li>
+<li>For a quantity such as cost or completion time, add the 10th, 50th, and 90th percentiles. Explain each adjustment to the distribution from comparable projects.</li>
+</ul>
+<p>When the date arrives, enter the outcome and score. Keep the original entry intact. One result may reveal a possibility you overlooked. Keep adding forecasts to find out whether your confidence is well calibrated.</p>
 </div>
 </details>
 </section>
 <section id="take-it-forward" class="level2">
 <h2 data-anchor-id="take-it-forward">Take it forward</h2>
-<p>The next time a spectacular success or failure reaches the meeting agenda, ask what led that case to be selected and what a comparable case would be expected to do next. Then write down the prediction before the next quarter arrives. That simple record gives the organization a chance to learn something more durable than a story about its latest result.</p>
+<p>Before headquarters rolls out the rescue plan, ask what would bring another branch to its attention under the same rule. What would you expect that branch to do next quarter if it kept its current manager? Write down the prediction while the answer is still in doubt.</p>
 </section>
 <section id="practice-c15" class="level2">
 <h2 data-anchor-id="practice-c15">Chapter practice</h2>
@@ -1219,6 +1246,9 @@ Table&nbsp;15.2: A minimal forecast ledger
 </div>
 <div class="reference">
 <p>PGA TOUR. (2024, April 30). <em>Tiger Woods appears on “The Tonight Show Starring Jimmy Fallon” to discuss Sun Day Red and more</em>. https://www.pgatour.com/article/news/latest/2024/04/30/tiger-woods-goes-on-the-tonight-show-jimmy-fallon-sun-day-red</p>
+</div>
+<div class="reference">
+<p>Rozenblit, L., &amp; Keil, F. (2002). The misunderstood limits of folk science: An illusion of explanatory depth. <em>Cognitive Science, 26</em>(5), 521–562. https://doi.org/10.1207/s15516709cog2605_1</p>
 </div>
 <div class="reference">
 <p>Skinner, B. F. (1948). “Superstition” in the pigeon. <em>Journal of Experimental Psychology, 38</em>(2), 168–172. https://doi.org/10.1037/h0055873</p>

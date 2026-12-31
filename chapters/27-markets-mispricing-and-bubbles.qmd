@@ -5,7 +5,7 @@ aliases:
 
 # Markets, Mispricing, and Bubbles {#prices-as-social-signals}
 
-*Prices as Social Signals*
+*Prices as social signals*
 
 ::: {#chapter-27-start .chapter-epigraph}
 > “We simply attempt to be fearful when others are greedy and to be greedy only when others are fearful.”
@@ -13,18 +13,18 @@ aliases:
 > — Warren Buffett, [1986 letter to Berkshire Hathaway shareholders](https://www.berkshirehathaway.com/letters/1986.html), 27 February 1987
 :::
 
-[]{#opening-puzzle-earnings-beat-expectations}A listed company reports earnings above the analyst consensus before the market opens. Should you buy immediately, wait, or do nothing?
+[]{#opening-puzzle-earnings-beat-expectations}Before the market opens, a listed company reports earnings above what analysts expected. You read the announcement and decide the shares are worth buying at yesterday's closing price.
 
-The announcement sounds encouraging, but suppose you can place an order only five minutes after reading it. By then the price may already reflect the news. Buying makes sense only if that available price still leaves an attractive return for the risk and costs; recognizing a successful company is not enough.
+It takes five minutes to place an order. By then the first price you can get is 8% above yesterday's close.
 
-Suppose the first price you can get is already 8% above yesterday’s close. The earnings announcement has stayed the same. What would you need to know about that new price before buying? Keep your answer in mind as we follow two occasions when news reached a market.
+You were right about the good news. Would you still buy, wait for more information, or put your money elsewhere?
 
 []{#fig-finance-euro-efficiency}
 
 ::: {.callout-note .core-idea icon=false}
 ## Core Idea
 
-Prices often incorporate news before an investor can trade on it. That makes obvious opportunities difficult to capture, but does not establish that every price is correct. To understand when errors survive, connect the evidence on price adjustment to investors' beliefs, the risks of correcting mispricing, and the feedback through which prices themselves influence demand.
+A price can absorb good news before you have time to trade. Does that make it the right price? A rising price can attract new buyers, and traders who think the price has climbed too far may find it costly to bet against it.
 :::
 
 ## Learning goals
@@ -35,61 +35,59 @@ Prices often incorporate news before an investor can trade on it. That makes obv
 - Explain negative and positive market feedback; compare historical bubbles and experiments on experience, liquidity, expectations, and trading rules without treating their evidence as interchangeable.
 - Write an investment memo naming both the evidence that would justify the price and the evidence that would change your decision.
 
-Start with a price change around a dated announcement. Then ask which benchmark would justify calling the resulting price a mispricing. A third question follows when a price can influence later demand. Which evidence would distinguish feedback from new information about value?
-
 ## Prices often move before you can trade {#why-study-behavior-in-financial-markets}
 
 []{#fast-price-discovery-is-possible}
 
-What happens to prices when news arrives? A useful example has an identifiable surprise, a reliable release time, and prices observed closely enough to show the response. Compare the scheduled release and the accident below. The [note on news arriving in stages](#an-unfolding-shock-september-11) follows a case in which a second event changed what the first meant.
+In those five minutes, what did other investors learn? Compare a scheduled announcement with an accident. In both cases we know when the news broke and can follow prices as investors reacted. The [note on news arriving in stages](#an-unfolding-shock-september-11) examines what happens when a second event changes the meaning of the first.
 
 ### A scheduled announcement: unchanged policy can be surprising {#a-scheduled-announcement-unchanged-policy-can-be-surprising}
 
 At 14:00 US Eastern time on September 18, 2013, the Federal Reserve announced that it would continue buying $40 billion of mortgage-backed securities and $45 billion of longer-term Treasury securities each month. Markets had expected a reduction. Maintaining the $85 billion total therefore changed expectations even though the policy itself was unchanged ([Federal Open Market Committee, 2013](https://www.federalreserve.gov/newsevents/pressreleases/monetary20130918a.htm)).
 
-In @fig-finance-fed-announcement, the Standard & Poor’s 500 stock index (S&P 500) moves sharply at the announcement. For a trader, the relevant price is the one available after learning the news. An order submitted after reading and interpreting the announcement cannot capture that initial jump.
+Find the announcement time in @fig-finance-fed-announcement. Watch how sharply the Standard & Poor's 500 stock index (S&P 500) moves. At what price could you have traded once you had read the announcement?
 
 ![S&P 500 around the Federal Reserve announcement on September 18, 2013. The horizontal spacing follows the published minute-by-minute chart and is uneven. Use the markers for the open, 14:00 Eastern time and the close. Distances between them cannot be used to measure elapsed time. McKinsey Global Institute (2013, Exhibit 12, p. 25) credits Bloomberg and the Wall Street Journal.](../figures/finance-fed-announcement-reading.svg){#fig-finance-fed-announcement fig-alt="The S&P 500 opens at 1,705.48, fluctuates before the 14:00 ET announcement, rises sharply around the announcement and closes at 1,725.52. The horizontal scale is uneven." width=100%}
 
-This is the first lesson of the earnings puzzle: a favorable outcome matters through its unexpected component. Excellent earnings can disappoint a market that expected even more; unchanged policy can surprise a market that expected a change. The chart illustrates a rapid response to a particular announcement, not a complete test of whether all relevant information was incorporated correctly.
+The Fed did exactly what it had been doing. Investors had expected a change, so keeping policy in place came as a surprise. The reverse can happen with earnings. An excellent quarter can disappoint investors who expected even more.
 
 ### Challenger: prices can combine dispersed clues
 
-The space shuttle *Challenger* exploded at 11:39 a.m. on January 28, 1986; a Dow Jones newswire report followed at 11:47. All four major publicly traded contractors initially lost value. In @fig-finance-challenger, however, Morton Thiokol separates from the others. Measured from the previous day’s close, its stock fell 11.86%, compared with declines of roughly 2–3% for Lockheed, Martin Marietta, and Rockwell. Months later, the presidential commission identified failure of the booster O-ring seals supplied by Thiokol (Maloney & Mulherin, 2003).
+The space shuttle *Challenger* exploded at 11:39 a.m. on January 28, 1986. A Dow Jones newswire report followed at 11:47. All four major publicly traded contractors initially lost value. In @fig-finance-challenger, watch what happens to Morton Thiokol. Measured from the previous day's close, its stock fell 11.86%, compared with declines of roughly 2–3% for Lockheed, Martin Marietta, and Rockwell. Months later, the presidential commission identified failure of the booster O-ring seals supplied by Thiokol (Maloney & Mulherin, 2003).
 
 ![Intraday prices of the four principal shuttle contractors after the Challenger explosion, expressed as percentage changes from their opening prices. The dashed line marks the 11:39 explosion. Morton Thiokol experiences the largest sustained decline. Heavy selling caused an order imbalance, halting NYSE trading in Thiokol from 11:52 a.m. to 12:44 p.m. and creating the gap in observations.[^ch27-thiokol-halt] Source: Maloney and Mulherin (2003).](../figures/finance-challenger-redraw.svg){#fig-finance-challenger fig-alt="Published intraday points for four shuttle contractors, shown as percentage changes from their opening prices. Morton Thiokol falls to about minus 12 percent by the close and has a gap in observations around noon. Lockheed, Martin Marietta, and Rockwell recover part of their initial declines and end about 1 to 5 percent below their opening prices." width=100% .wide-illustration}
 
-Maloney and Mulherin found no single public report or clear insider-trading explanation that accounted for the market's early discrimination. Their interpretation is that trading combined dispersed information and inference. This is evidence of successful price discovery in one episode, not evidence that the market already possessed the commission's complete engineering explanation.
+How did investors single out Thiokol so early? Maloney and Mulherin found no single public report or clear evidence of insider trading that explained the difference. They suggested that trading brought together clues and inferences scattered among many people. Investors could agree on which company stood to lose most long before anyone had the commission's engineering explanation.
 
-These cases make rapid information incorporation a serious benchmark. Financial markets have high stakes, professional participants, and rewards for identifying opportunities. They also raise the question that motivates behavioral finance: if competition is so powerful, why do some return patterns and apparent pricing errors survive?
+The reward for acting on a valuable clue before other investors do can be considerable. How much room does that competition leave for a price to be wrong?
 
 ### What market efficiency claims {#what-market-efficiency-doesand-does-notclaim}
 
 []{#the-20-note-and-three-meanings-of-efficiency}
 
-In a familiar joke, a financial economist passes a €20 note on the pavement because someone would already have taken genuine money. Its useful intuition is competition for an obvious reward. Its mistake is treating the absence of opportunities as a premise that needs no observation. Search takes time and resources; a reward can remain precisely because it has not yet been noticed or is costly to collect.
+In a familiar joke, a financial economist walks past a €20 note on the pavement. If it were genuine, someone would already have picked it up. But someone has to be first. How much effort would you put into looking for money on the pavement?
 
-The **efficient market hypothesis** concerns the incorporation of a specified information set into prices, conditional on a model of expected returns (Fama, 1970, 1991):
+The **efficient market hypothesis** asks how fully prices reflect a particular set of information, given a model of expected returns (Fama, 1970, 1991). The three forms differ in how much information prices are assumed to reflect.
 
-- **Weak form:** the information set includes historical prices and returns.
-- **Semi-strong form:** it includes publicly available information.
-- **Strong form:** it includes all information, even private information—a much stronger benchmark.
+- The **weak form** covers historical prices and returns.
+- The **semi-strong form** covers all publicly available information.
+- The **strong form** extends even to private information.
 
-Three claims are easily confused:
+When someone calls a market efficient, listen for which of three claims they are making.
 
 1. **Information is incorporated quickly.** Price responds to a specified signal.
 2. **No free lunch.** A public rule does not reliably earn abnormal return after appropriate risk and realistic costs.
 3. **The price is right.** Market price equals a well-defined fundamental value.
 
-The first two do not automatically establish the third. A price can be difficult to beat and still differ from a defensible estimate of fundamental value. Conversely, an apparent pricing error may offer no low-risk, implementable profit. Prices are also forecasts made under uncertainty: an outcome that later surprises investors does not by itself show that the earlier price was unreasonable.
+Suppose you believe a share is overpriced and expect the gap to close eventually. How long could you afford to bet against it? You could find the market very hard to beat even if your valuation proved sound. And if the company later disappoints investors, you still need to ask whether they had reason to expect trouble when they bought.
 
-Grossman and Stiglitz (1980) explain why perfect information incorporation is problematic when information is costly. If prices revealed all such information perfectly, nobody would pay to collect it; if nobody collected it, prices could not reveal it. Informed trading must be rewarded sufficiently to sustain information acquisition. The €20 analogy now returns as an equilibrium question: who searches, what does searching cost, and what rewards make the effort worthwhile?
+Grossman and Stiglitz (1980) pointed to a puzzle. If the price already told you everything you could learn from costly research, why pay for the research? If nobody paid for it, how would the information reach the price? The rewards to informed trading have to cover enough of the cost to keep people looking.
 
-Behavioral finance studies how beliefs, attention, preferences, and constraints affect investors and prices (Barberis & Thaler, 2003). A biased investor does not imply a biased market, because other traders may offset the error. A market explanation therefore needs both a source of demand that moves prices and a reason competition does not eliminate its effect.
+**Behavioral finance** studies how beliefs, attention, preferences, and constraints affect investors and prices (Barberis & Thaler, 2003). One investor's error can be another's opportunity. To explain a persistent pricing error, we need to know who is buying or selling enough to move the price and what keeps other traders from reversing the move.
 
 ## What would count as mispricing? {#historical-return-patterns-complicate-the-picture}
 
-Rapid adjustment around some events can coexist with slower adjustment elsewhere. An **event study** compares returns around an identifiable event with returns predicted by a stated benchmark, then combines the differences across time or securities (MacKinlay, 1997). These differences are called abnormal returns; their cumulative sum shows whether the response is concentrated near the event or continues afterward.
+The Fed announcement moved prices within minutes. Does the adjustment always end that quickly? An **event study** compares the return around an event with the return a benchmark predicts (MacKinlay, 1997). The difference is the **abnormal return**. Add up these differences over time to see whether they accumulate on the day of the news or continue to grow afterward.
 
 ### Earnings surprises can be followed by drift
 
@@ -99,7 +97,7 @@ Rendleman, Jones, and Latané (1982) grouped companies by standardized unexpecte
 
 The groups continue separating after the release. The authors estimated that roughly half of the adjustment to unexpected earnings in their 1970s sample occurred during the following 90 days.
 
-This **post-earnings-announcement drift** challenges immediate and complete adjustment under the study's benchmark. Limited attention, conservative updating, or gradual diffusion could contribute. Those explanations must still compete with risk, measurement, and implementation accounts. Knowing the historical average path is different from identifying, in real time, the firms and execution prices needed to earn it.
+This **post-earnings-announcement drift** challenges the idea of immediate, complete adjustment under the study's benchmark. Perhaps investors were slow to notice the news, revise their forecasts, or pass on what they learned. Before concluding that a trader could have earned the difference, ask how the study measured risk, when a trader could have identified each firm, and what it would have cost to trade at the available price.
 
 []{#size-value-momentum-and-reversal-ask-different-questions}
 
@@ -110,9 +108,9 @@ Other comparisons sort stocks by company size, valuation, or previous returns. *
 
 **Dividend yield** divides dividends per share by price. A high yield can reflect generous distributions or a depressed price because investors expect a dividend cut. Sorting jointly by size and valuation asks whether, for example, small value stocks behave differently from small growth stocks.
 
-A low price-to-earnings ratio is not proof of a bargain, and a successful growth company is not automatically a superior investment. Its success may already be expensive to buy. Comparing IBM and Standard Oil of New Jersey illustrates this distinction: stronger operating growth and greater price appreciation did not translate into the higher total shareholder return once dividends and purchase valuations were considered (Siegel, 2014).
+A low price relative to earnings may signal a bargain or trouble ahead. A company with excellent prospects may already be expensive to buy. Consider IBM and Standard Oil of New Jersey. Once Siegel (2014) took dividends and purchase valuations into account, the company with stronger operating growth and greater price appreciation delivered the lower total shareholder return.
 
-The evidence extends beyond individual examples. Fama and French (1998) found that high book-to-market value portfolios outperformed low book-to-market growth portfolios in 12 of 13 major markets during 1975–1995; the difference for their global portfolios averaged 7.68 percentage points annually. The result is historical and benchmark-dependent. It does not imply that value wins in every country, subperiod, or future market.
+Fama and French (1998) compared high book-to-market value portfolios with low book-to-market growth portfolios. Value outperformed growth in 12 of 13 major markets during 1975–1995. For their global portfolios, the difference averaged 7.68 percentage points a year. How much of that historical gap would you expect to survive a change of market, period, or benchmark?
 
 Compare the first two rows of @tbl-finance-anomalies. Recent winners can keep winning for months even if extreme prior losers outperform prior winners over several years. State the horizon and the proposed explanation before looking at the price path.
 
@@ -130,9 +128,9 @@ Could anyone have traded on the information at the quoted prices? Frequent tradi
 
 ### Every efficiency test is a joint test
 
-The historical patterns raise a problem: to label a return abnormal, we must first say what return was expected. Suppose a portfolio earns an average of 12% a year. A risk benchmark that predicts 8% leaves four percentage points unexplained; one that predicts 12% leaves none. The observed return is the same, but the judgment about performance depends on whether the benchmark appropriately captures the portfolio's risk.
+Suppose a portfolio earns 12% a year on average. If you expected 8% given its risk, you have four percentage points to explain. If you expected 12%, you have none. How do you decide what return to expect?
 
-The **capital asset pricing model** (CAPM) relates an asset’s expected excess return to its exposure to the market’s excess return. Its **beta** measures that exposure; an estimated **alpha** is the average return left unexplained by the fitted benchmark. Multifactor models allow several systematic exposures. An alpha can change when the benchmark changes, so it is not a model-free measure of skill. A more elaborate model is not automatically a better explanation either: its factors and tests need an economic justification (Sharpe, 1964; Fama & French, 1993).
+The **capital asset pricing model** (CAPM) relates an asset's expected excess return to its exposure to the market's excess return. **Beta** measures that exposure. **Alpha** estimates the average return the fitted model leaves unexplained. A multifactor model allows for several systematic exposures and can give you a different alpha for the same portfolio. To interpret that alpha as evidence of skill, you need an economic reason for choosing the factors and a credible test of the model (Sharpe, 1964; Fama & French, 1993).
 
 Fama (1991) emphasizes the **joint-hypothesis problem**: a test evaluates market efficiency together with an asset-pricing model. A rejection may reflect inefficient prices or an inadequate expected-return model. Unrealistic execution, omitted costs, or selection of the sample and statistic can further undermine an apparent trading opportunity.
 
@@ -143,12 +141,14 @@ The [guide to auditing an event study](#advanced-research-track-auditing-an-even
 ::: {.callout-caution .evidence-and-boundary-conditions icon=false}
 ## Evidence Boundary: evaluating return anomalies
 
-A documented return pattern challenges a specified benchmark; it does not say whether the source is behavioral error, omitted risk, friction, model misspecification, or data mining. Finance offers thousands of securities, variables, transformations, and subperiods, so out-of-sample, after-cost, and post-publication evidence matters (Harvey et al., 2016). McLean and Pontiff (2016) examined 97 published return predictors. Returns were 26% lower outside the original samples and 58% lower after publication, relative to the original in-sample returns. Their comparison separates evidence of discovery bias from the additional decline associated with publication-informed trading. A good company, a low price, and a high future return remain three different judgments.
+With thousands of securities, variables, transformations, and time periods to choose from, researchers have many chances to find a pattern (Harvey et al., 2016). How well does it hold up on fresh data, after trading costs, and once other investors know about it?
+
+McLean and Pontiff (2016) examined 97 published return predictors. Compared with returns in the original samples, returns were 26% lower outside those samples and 58% lower after publication. The first drop helps gauge how much the search for predictors inflated the original results. The further decline is consistent with investors trading on the published findings.
 
 
 :::
 
-A favorable full-sample average can also contain prolonged intervals of disappointing performance. A changing premium could reflect competition, changing risks, valuations, or the chosen sample. It cannot be attributed to arbitrage merely because the advantage became smaller. Once a rule is widely known, however, the original trading conditions cannot simply be assumed to persist.
+Even a favorable long-run average can hide years of disappointing returns. Before attributing a shrinking advantage to competition, check whether risk, valuations, or the choice of sample changed too.
 
 []{#equity-premium-puzzle}
 
@@ -159,12 +159,14 @@ Stocks can reasonably offer a higher expected return than safe short-term debt b
 
 Benartzi and Thaler (1995) proposed **myopic loss aversion** as one explanation. Investors may hold assets for decades but assess gains and losses annually. Frequent evaluation exposes them to more separate losses, so loss-averse investors demand greater compensation for holding equities. Their simulation could reproduce a substantial premium using this combination of preferences and evaluation frequency. The [return-display experiment in Chapter 19](19-mental-accounting.qmd#bracket-one-decision-or-a-portfolio) tests a related behavioral implication: changing the horizon displayed can change portfolio choices.
 
-The mechanism competes with accounts of the underlying risk. Barro (2006), for example, modeled rare economic disasters calibrated from international historical contractions. A stock-market loss occurring when income and consumption also collapse can be particularly costly. A quiet historical sample may underrepresent that exposure. Neither an attractive historical average nor a behavioral explanation establishes that an investor can safely ignore liquidity needs, dependence among risks, or the possibility of a severe loss. The puzzle asks which model accounts for the premium; the personal decision asks which risks this investor can bear.
+What if the largest losses come just when investors can least afford them? Barro (2006) modeled rare economic disasters using historical contractions across countries. A fall in share prices is especially costly when income and consumption also collapse. A quiet stretch of market history can hide that risk. Explaining the premium is one task. Deciding how much risk you can bear when you might need cash and face several losses at once is another.
 ::::::::
 
 ### Limits to arbitrage: the costs and risks of correcting mispricing {#limits-to-arbitrage-seeing-an-error-is-not-enough}
 
-Recognizing an apparent error does not ensure that a trader can correct it. A strict arbitrage locks in a gain without a possible loss under the stated assumptions. For example, if one dollar buys €0.6455 and each euro buys ¥159.34, the indirect route yields about ¥102.85 per dollar. A direct rate of ¥100 would permit a currency round trip with a gain if all quoted trades could be executed simultaneously without fees or borrowing costs. In practice, bid–ask spreads, execution, and financing determine whether such a gap is usable. Many trades described as arbitrage instead bet on two prices eventually moving into a more defensible relation. That correction can take time and expose the trader to losses. Shleifer and Vishny (1997) show why informed traders may be unable or unwilling to make it happen:
+Suppose one dollar buys €0.6455 and each euro buys ¥159.34. Going through euros gives you about ¥102.85 per dollar. If the direct exchange rate is ¥100 per dollar, you can turn those yen back into more dollars than you started with. Provided you can execute all the trades simultaneously without fees or borrowing costs, you have locked in a gain with no possibility of loss. That is **arbitrage** in the strict sense.
+
+In practice, the spread between buying and selling prices, execution, and financing can absorb the gain. Many trades called arbitrage depend on two prices eventually moving closer to the relationship a trader expects. Shleifer and Vishny (1997) explain why a trader might hesitate to make that bet.
 
 - **Fundamental risk:** the asset's underlying value can worsen before convergence.
 - **Noise-trader risk:** mispricing can become larger before it becomes smaller.
@@ -173,24 +175,26 @@ Recognizing an apparent error does not ensure that a trader can correct it. A st
 - **Model risk:** the apparent mispricing may be the analyst's error.
 - **Transaction and funding costs:** spreads, market impact, leverage, and margin calls can dominate.
 
-Professional incentives can shorten the horizon precisely when a long-horizon correction is expected. An arbitrageur can be right eventually and insolvent first. Behavioral market outcomes therefore require both a source of biased demand and a reason better-informed capital does not fully offset it.
+Imagine having to explain another month of losses to clients who can take their money elsewhere. Even if the prices ultimately converge, you may run out of funds first.
 
 
 []{#the-palm3com-case-visible-inconsistency-costly-correction}
 
 On March 2, 2000, 3Com sold about 5% of its Palm subsidiary and announced an intention—subject to conditions—to distribute the remaining Palm shares to 3Com shareholders at roughly 1.5 Palm shares per 3Com share. Ignoring timing, taxes, and frictions, a 3Com share should therefore reflect the value of roughly 1.5 Palm shares plus its claim on 3Com’s other businesses.
 
-After Palm's first trading day, observed prices implied that the residual 3Com businesses were worth about negative $22 billion in Lamont and Thaler's (2003) calculation. Simple addition makes that hard to defend. Yet Palm shares were scarce to borrow, shorting was costly and risky, and the distribution was delayed and conditional. The case is unusually strong evidence of relative-value mispricing—and equally strong evidence that a visible inconsistency need not create a riskless free lunch.
+At the end of Palm's first trading day, the implied value of the Palm stake exceeded 3Com's entire market value by about $22 billion. That left a negative value for all of 3Com's other businesses (Lamont & Thaler, 2003). How could a trader profit from that gap? Selling Palm short required borrowing shares that were scarce and expensive. Meanwhile, the distribution was delayed and still conditional. The gap was easy to spot and risky to trade.
 
 The **CUBA fund** example connects these constraints back to news. After the December 2014 announcement of steps toward US–Cuba normalization, the Herzfeld Caribbean Basin Fund’s share price rose much more than the value of its portfolio. It did not own Cuban securities. Thaler (2016) uses the widening premium to illustrate demand apparently responding to a salient name and story. A closed-end fund’s shares trade separately from its portfolio, so net asset value is a useful comparison, but holders cannot generally redeem each share immediately for that value. The episode shows why rapid reaction and accurate valuation are separate questions.
 
 ### What gives an asset fundamental value?
 
-The Palm–3Com comparison uses two related claims to expose a price inconsistency. A broader bubble claim needs a benchmark for the asset itself. What benefits does ownership provide, and what are they worth today?
+In the Palm–3Com case, two related claims let us check one price against another. What if we have only the company in the opening announcement? To judge the price now on your screen, ask what ownership will pay you and what those payments are worth today.
 
-An **asset** is a resource or claim expected to provide economic benefits. A share of stock represents fractional ownership of a company; a bond promises payments to a lender, subject to default risk and its contractual terms. These are the equity and debt forms of financial capital. Banks channel deposits and other funding into loans, investment banks help firms issue and underwrite securities, arranging their sale and sometimes bearing the risk of unsold issues, and mutual funds and pension funds pool investments. These institutions matter for bubbles because they influence who can buy, how purchases are financed, and where losses go.
+An **asset** is a resource or claim expected to provide economic benefits. Buy a share and you own a fraction of a company. Buy a bond and the borrower promises you payments under the terms of the contract, subject to the risk of default. These are two forms of financial capital, equity and debt.
 
-For a shareholder, profits can support dividends or share repurchases, or remain in the firm to finance investment, acquisitions, and debt repayment. Retained earnings create value when their use improves future benefits to shareholders sufficiently to justify the resources committed. Accounting earnings are therefore informative about value, but they are not identical to cash immediately available to an investor. Buying back shares is a distribution to selling shareholders, not the creation of additional operating profit.
+Who supplies the money? Banks turn deposits and other funding into loans. Investment banks help firms issue and sell securities, sometimes taking on the risk of unsold issues. Mutual funds and pension funds pool investments. When a boom ends, these arrangements help determine who bears the losses.
+
+A company can pay dividends, buy back shares, or keep earnings to finance investments, acquisitions, and debt repayment. Keeping the money creates value when the future benefits to shareholders justify the cost. A buyback distributes money to selling shareholders without increasing operating profit. To value the shares, we need to trace how today's earnings translate into payments to investors.
 
 []{#bike-share-price}
 
@@ -200,9 +204,9 @@ Now take the investor’s seat again. Suppose your estimate of future earnings g
 
 Fundamental value depends on uncertain cash flows, their timing, and their risk. A simplified discounted-cash-flow model adds the present value of the expected payments and the expected sale price at the end of the chosen horizon.
 
-The adjustment must reflect both timing and risk. Discounting risky expected cash flows at a risk-free rate without a risk adjustment can misstate value; it overstates value when the claim requires a positive risk premium. The assumed terminal price also needs a valuation argument; extrapolating recent price gains simply moves the disputed belief to the end of the calculation. Before calling a price irrational, state the growth, margin, risk-adjustment, discount-rate, and terminal assumptions that would make it reasonable.
+If the claim requires a positive risk premium, discounting the expected payments at the safe rate overstates their value. The final sale price needs an explanation, too. Projecting recent price gains into the future simply postpones the question of what the asset is worth. What assumptions about growth, margins, risk, discount rates, and the final price would justify today's price?
 
-A constant-growth example makes the sensitivity concrete. In a hypothetical model where dividends grow indefinitely, a next-period dividend of €2, a required return of 8%, and growth of 3% imply a value of €40. Raising assumed growth to 4% increases it to €50. The arithmetic is exact within the model; the difficult work is defending the assumptions, especially growth continuing indefinitely. A low safe interest rate may support higher valuations, but risky equity generally requires a risk premium as well.
+Suppose the next dividend is €2, investors require an 8% return, and dividends grow by 3% a year forever. The model gives a value of €40. Raise the growth rate to 4% and the value becomes €50. A single percentage point of growth is worth €10 here because we assumed it would last forever. How would you defend that assumption? A lower safe interest rate can also lift valuations, although investors generally require an additional premium for holding risky shares.
 
 :::: {#math-asset-valuation}
 ::: {.callout-note .research-lens .mathematical-analysis icon=false collapse=true}
@@ -228,33 +232,33 @@ The examples give $2/(0.08-0.03)=40$ and $2/(0.08-0.04)=50$.
 
 The **price-to-earnings ratio**, or P/E, divides the share price by earnings per share. It summarizes how much investors pay for one year's reported or forecast earnings. It is not generally the number of years needed to recover the purchase price: that interpretation would require constant earnings paid out entirely, with discounting and risk ignored. A high P/E can reflect expected growth, low required returns, temporarily depressed earnings, or overoptimism. When earnings are negative or close to zero, the ratio becomes especially difficult to interpret.
 
-Long historical price-and-earnings charts motivate the question of whether valuations have become detached from plausible future payouts. Shiller's (1981) excess-volatility analysis compared observed price variation with a benchmark based on discounted subsequent dividends. Its interpretation depends on the assumptions about expected returns and the dividend process. The **cyclically adjusted P/E ratio**, or CAPE, divides real prices by average real earnings over the preceding ten years to reduce sensitivity to a single year's earnings. Historical valuation peaks, including 1901, 1929, 1966, and 2000, are useful comparisons, not a calendar for the next crash (Shiller, 2000, 2013).
+How far can prices move before the expected payouts become hard to defend? Shiller's (1981) excess-volatility analysis compared observed price variation with a benchmark based on discounted subsequent dividends. Its interpretation depends on the assumptions about expected returns and the dividend process. The **cyclically adjusted P/E ratio**, or CAPE, divides real prices by average real earnings over the preceding ten years to reduce sensitivity to a single year's earnings. Compare today’s valuation with the peaks in 1901, 1929, 1966, and 2000 (Shiller, 2000, 2013). How much could that comparison tell you about the date of the next reversal?
 
 ## How feedback can sustain a price bubble {#a-bubble-is-a-reinforcing-process-hypothesis}
 
-A **price boom** is an observed increase. A **bubble** is a sustained price deviation above a defensible fundamental-value benchmark. Identifying the latter requires more than showing that prices rose dramatically and later fell. Expectations about profits, discount rates, and risk may have changed, and our valuation model may be wrong. Behavioral accounts add a mechanism explaining how demand can reinforce the deviation.
+When a price climbs, we can observe the **boom**. Calling it a **bubble** makes a stronger claim. The price has stayed above a defensible estimate of fundamental value. Even a dramatic reversal leaves open whether profits, discount rates, or risk changed in the meantime, or whether our model was wrong. How could buyers themselves sustain a gap?
 
-In a competitive bread market, higher prices discourage purchases and encourage supply. With unchanged preferences and costs, a price above the market-clearing level leaves unsold goods, prompting sellers to cut prices; a price below it creates shortages and upward pressure. This **negative feedback** counteracts the initial disturbance.
+Start with bread. Higher prices discourage purchases and encourage supply. If preferences and costs stay fixed, a price above the market-clearing level leaves unsold loaves, prompting sellers to cut prices. A price below that level creates shortages and upward pressure. This **negative feedback** counteracts the original change.
 
-An asset also offers a possible resale gain. A house-price rise can therefore increase demand if buyers expect further appreciation. At any given current price, higher expected resale proceeds make buying more attractive: the **demand curve shifts outward**, without requiring an upward-sloping demand curve.
+Now consider a house. If a price rise leads buyers to expect still higher prices when they sell, they may want to buy more at any given price today. The **demand curve shifts outward**. It can still slope downward.
 
-Whether prices stabilize depends on which response dominates. Weak extrapolation can leave corrective forces intact; sufficiently strong extrapolation can amplify the shock. This **positive feedback** can reinforce falling prices too. “Positive” means reinforcing, and “negative” means counteracting—not desirable and undesirable ([CORE Econ, n.d.](https://books.core-econ.org/the-economy/macroeconomics/08-financial-environmental-crises-05-model-house-price-bubble.html)).[^ch27-core-price-dynamics]
+When buyers put enough weight on recent gains in forecasting the next one, demand can amplify the original rise. This **positive feedback** can also accelerate a decline. The signs describe whether a response reinforces or counteracts a change. Weak extrapolation can leave the market's stabilizing forces in charge ([CORE Econ, n.d.](https://books.core-econ.org/the-economy/macroeconomics/08-financial-environmental-crises-05-model-house-price-bubble.html)).[^ch27-core-price-dynamics]
 
-A hypothetical example separates the two effects. Suppose an asset is expected to pay €2 over the next year and then sell for €40. Buying at €40 gives an expected total return of 5%. If the purchase price rises to €50 while those expectations stay fixed, the expected payoff is still €42: the buyer now anticipates an €8 loss. But if they revise the expected resale price to €55, they anticipate €57 back, a €7 gain or 14% before costs. The new optimism comes from the resale forecast; the payment remains €2.
+Suppose you expect an asset to pay €2 next year and then sell for €40. If you buy at €40, your expected return is 5%. At €50, the same €42 payoff means an €8 loss. What would bring you back as a buyer at €50? If the price rise persuaded you to expect €55 on resale, you would now expect €57 back, a €7 gain or 14% before costs. The payment stayed at €2. Your forecast of what the next buyer will pay changed the decision.
 
 A genuine innovation can raise expected profits and share prices. A **bubble diagnosis** becomes more plausible if the price rise itself leads buyers to expect further gains and their purchases temporarily fulfill that forecast (Shiller, 2000; Greenwood & Shleifer, 2014). In @fig-asset-bubble-feedback, which link would break if buyers took the increase as a reason to expect prices to fall?
 
 ![One way a boom could reinforce itself.](../figures/asset-bubble-feedback-reading.svg){#fig-asset-bubble-feedback fig-alt="A price rise raises expected resale gains. These expectations attract additional buying, which can drive prices higher again." .phone-fit .reading-chart}
 
-A rising price alone cannot tell us whether buyers reasoned this way. Credit can amplify buying, though the loop can operate without borrowing. Additional supply and short selling can restrain the rise. Skeptical traders may have to wait for other traders to act, and their own funding or risk limits may bind before prices correct.
+Credit can amplify the feedback, though buyers can bid prices up with their own money. New supply and short selling can restrain the rise. What would make a trader who doubts the price willing to keep buying?
 
 ### How resale expectations can sustain a boom and crash {#strategic-resale-and-synchronization-risk}
 
-A buyer can believe that a price exceeds their own estimate of fundamental value and still purchase because they expect to resell to someone else at a higher price. The payoff then depends not only on cash flows but on beliefs about later buyers' beliefs and on exiting before the correction. This is the recursive prediction problem in [Chapter 23’s beauty contest](23-strategic-interdependence.qmd#two-beauty-contests), now with a financial consequence: accurately forecasting the next buyer can reward a trade the buyer would reject on cash-flow value alone.
+You might even buy at a price you consider too high. Suppose you expect someone else to pay more tomorrow. Now your profit depends on anticipating that buyer's beliefs and selling before the correction. This is the problem in [Chapter 23’s beauty contest](23-strategic-interdependence.qmd#two-beauty-contests), with money at stake.
 
-This is often called the **greater fool theory**. The label is provocative, but the mechanism is precise: an anticipated resale price makes buying attractive even when the expected payouts from holding the asset do not. Disagreement and constraints on short selling can give this resale option value (Scheinkman & Xiong, 2003). When expectations reverse, many holders may want to exit together. Buyers need not disappear at every conceivable price; the danger is that sufficient buyers are unavailable near the prices sellers expected, so even a modest sale can require a large price concession.
+The **greater fool theory** describes buying for a resale gain when the expected payouts from holding the asset would fall short of the return you require. Disagreement and constraints on short selling can give the option to resell real value (Scheinkman & Xiong, 2003). But what happens when many holders decide to sell at once? There may still be buyers, yet so few near the price sellers expected that even a modest sale requires a deep discount.
 
-Skeptical traders face the mirror problem. Even when many privately judge the price fragile, each may be uncertain about when the others will act. Selling or shorting too early can be costly, and funding or career pressure can force an informed trader out before convergence. Abreu and Brunnermeier (2003) formalize how this **synchronization risk** can delay correction. Shared doubt is not the same as coordinated correction.
+Skeptics face a timing problem of their own. Each may suspect the price is fragile without knowing when others will act. Selling or shorting too early can cost a trader money, funding, or a job. Abreu and Brunnermeier (2003) show how this **synchronization risk** can delay a correction even when doubts are widespread.
 
 []{#how-a-boom-can-become-a-bubble-and-a-crash}
 
@@ -273,7 +277,7 @@ The January 2021 rise in GameStop attracted attention partly because buying coul
 
 The staff of the US Securities and Exchange Commission (2021, pp. 25–28) found intervals in which identified short sellers’ purchases coincided with sharp price increases. Those purchases represented a small fraction of overall buying, and prices remained high after their direct effects would have waned. The report attributed the sustained rise to broader positive sentiment while acknowledging that trading records could not determine buyers’ underlying motives.
 
-The case separates a plausible feedback story from evidence about its contribution. To assess it, ask which participants were buying, what constraints changed, and whether the timing and volume support the proposed mechanism. A price chart or a memorable label such as “short squeeze” cannot answer all three.
+To find out how much a “short squeeze” contributed, you need to know who bought, when, how much, and under what pressure. The chart alone leaves all four questions open.
 
 []{#historical-bubbles-recurring-feedback-different-institutions}
 
@@ -307,15 +311,15 @@ The familiar version depicts an entire nation gambling away its wealth. Goldgar'
 
 The South Sea Company combined a role in managing British government debt with expectations of overseas trade. Its privileges included participation in the trade in enslaved Africans. The scheme's appeal cannot be understood simply as investment in a productive business: debt conversion, political support, and expectations about future share demand also mattered. In 1720 its share price rose dramatically before collapsing (Kindleberger & Aliber, 2011; Odlyzko, 2020).
 
-Isaac Newton's investment history makes the timing problem vivid. An experienced investor, he sold South Sea holdings during the rise and made a substantial profit, then bought back at much higher prices and suffered large losses. Odlyzko's (2020) reconstruction supports that sequence but also shows why a single exact loss figure is misleading: losses relative to initial wealth differ from losses relative to the wealth Newton could have retained after his early gains. The often-repeated £20,000 is an estimate, and he did not end bankrupt.
+Isaac Newton, an experienced investor, sold South Sea holdings at a substantial profit during the rise. He later bought back at much higher prices and suffered large losses. How much did he lose? The answer depends on whether you compare his final wealth with his initial wealth or with what he could have kept after selling the first time. Odlyzko's (2020) reconstruction treats the often-repeated £20,000 as an estimate. Newton did not end bankrupt.
 
-A successful exit can still leave an investor vulnerable to regret: watching the price continue to rise can turn a realized gain into a perceived missed opportunity.
+Imagine watching the price keep rising after you sold. How long would your profit still feel like a success before it started to look like a missed opportunity?
 
 []{#the-mississippi-scheme-speculation-linked-to-money-creation}
 
 In France, John Law's system combined a trading company associated with Mississippi development, conversion of public debt into equity, and a bank issuing paper money. The arrangement promised a radical improvement in state finance. As share prices rose, supporting them became entangled with creating additional money. Velde (2003) argues that Law supported equity at an excessively high level, producing uncontrolled money creation; the system unraveled in 1720.
 
-The comparison with South Sea matters because similar price trajectories can arise through different institutions. In the French case, demand for shares, the financing of the state, and confidence in money were directly connected. Explaining the crash therefore requires understanding those obligations as well as investor enthusiasm.
+Both South Sea and Law's scheme ended in a collapse in 1720. In France, keeping share prices up was tied directly to creating money. To understand why a fall in the shares threatened confidence in money itself, we have to follow the obligations linking the company, the bank, and the state.
 
 ### Modern booms and crashes: innovation, credit, and fragile expectations {#the-1920s-and-later-credit-booms}
 
@@ -329,7 +333,7 @@ From the January 3, 1995 close of 743.58 to the March 10, 2000 peak close of 5,0
 
 Ofek and Richardson (2003) report that their equal-weighted internet index gained more than 1,000% from early 1998 through February 2000, then lost those gains by the end of 2000. Their evidence connects optimistic beliefs and short-sale restrictions to high prices, and the release of previously restricted shares to subsequent declines. The success of the internet as a technology did not guarantee that buyers would earn satisfactory returns at the prices they paid.
 
-Beliefs about value and beliefs about the next price also diverged. Shiller (2013) reports that in spring 2000 only about 33% of institutional respondents and 28% of individual respondents in the Yale surveys regarded the market as not overvalued, although most expected it to rise over the following year. The responses show how widespread valuation doubts can coexist with expectations of further gains. Resale expectations and uncertainty about timing can sustain participation even when confidence in fundamental value is weak.
+Even at the time, investors distinguished what they thought shares were worth from what they expected someone else to pay. In spring 2000, only about 33% of institutional respondents and 28% of individual respondents in the Yale surveys regarded the market as fairly valued or undervalued. Yet most expected it to rise over the following year (Shiller, 2013). A buyer who doubted the valuation still had to decide when to get out.
 
 []{#housing-when-a-correction-reaches-balance-sheets}
 
@@ -346,19 +350,21 @@ On October 19, 1987, the Dow Jones Industrial Average fell 22.6% in one day. Pro
 
 ## Can prices rise too far when the dividends are known? {#one-laboratory-market-a-known-risk-neutral-benchmark-can-still-be-exceeded}
 
-Field data rarely reveal fundamental value with certainty. Laboratory markets can define the dividend distribution, asset life, information, cash, short-selling rules, and trading institution. In the classic Smith, Suchanek, and Williams design, a finite-lived asset paid a dividend after each period. With no final redemption and negligible discounting over the short experimental session, the **risk-neutral expected-dividend benchmark** is the expected dividend per period multiplied by the number of periods remaining. Prices in many baseline markets nevertheless rose above the benchmark and later fell (Smith et al., 1988; Porter & Smith, 2003).
+With an internet firm or a house, people can disagree about future payouts for years. In the laboratory, researchers can tell everyone exactly how dividends will be drawn and when the asset will expire. They can also set the amount of cash, the information available, and the rules for trading and short selling. Would traders still pay more than the expected dividends left to collect?
 
 ### A finite-lived asset and a declining benchmark {#a-finite-lived-asset-and-a-declining-benchmark}
 
-In a common baseline parameterization, the asset lasts 15 periods and each period's dividend is equally likely to be 0, 8, 28, or 60 cents. Averaging the four equally likely dividends gives 24 cents per period. Immediately before trading in the first period, 15 dividends remain, so the risk-neutral benchmark is 360 cents. It falls by 24 cents after each dividend opportunity, reaches 24 cents before the final dividend, and is zero after the asset expires. For comparison, an asset that pays 12 or 20 cents with equal probability has an expected dividend of 16 cents and an initial 15-period benchmark of $2.40.
+In a common version of the market designed by Smith, Suchanek, and Williams, the asset lasts 15 periods. Each period's dividend is equally likely to be 0, 8, 28, or 60 cents. On average, that gives 24 cents per period. The asset pays nothing at expiration, and discounting over the short experiment is negligible.
+
+To find the **risk-neutral expected-dividend benchmark**, multiply 24 cents by the number of dividends still to come. Before trading begins, 15 remain, worth 360 cents in expectation. After each dividend opportunity, the benchmark falls by 24 cents. It reaches 24 cents before the final draw and zero afterward. Change the possible payments to 12 or 20 cents with equal probability and the expected dividend is 16 cents, giving an initial 15-period benchmark of $2.40.
 
 Participants begin with cash and shares. In a **double auction**, buyers can submit bids and sellers can submit asks while observing other offers. Under the classroom implementation used here, an incoming order that crosses the best standing offer executes at that standing offer's price. A trader can buy to collect remaining dividends or to sell again during the experiment. A resale changes who receives those dividends; it does not add dividends to the asset.
 
-Prices in many inexperienced markets begin below the expected-dividend benchmark, rise above it, and fall late in the session. Initial underpricing could reflect risk aversion or uncertainty about the task and other traders. Later overpricing cannot be explained merely by learning that the asset has a larger expected dividend: the distribution is already given.
+In many markets with inexperienced traders, prices start below the benchmark, climb above it, and fall late in the session (Smith et al., 1988; Porter & Smith, 2003). Risk aversion or uncertainty about the task and the other traders could help explain the early discount. What could explain the later premium? Everyone already knows the dividend distribution.
 
-Bubble-like paths are not confined to groups of a dozen participants. Williams (2008) reports large computerized classroom markets, including one with 304 traders that exhibited a substantial boom and crash. Adding traders therefore does not automatically create independent judgments or eliminate feedback.
+It even happened in a classroom market with 304 traders (Williams, 2008). A large crowd can still respond to the same price changes.
 
-The finite-lived asset gives the reader a price and an observable benchmark to compare. The following extensions show which changes to valuation, liquidity and trading rules alter that comparison.
+What if the benchmark stayed fixed while people traded?
 
 []{#flat-fundamentals-the-bubble-is-not-just-a-falling-value-task}
 
@@ -399,11 +405,11 @@ Bostian and Holt (2009) describe this design and report prices rising above the 
 :::::::: {.callout-note .research-lens icon=false collapse="true"}
 ## What trading rules change in experiments
 
-Repeated experience often reduces bubbles in the same environment (Dufwenberg et al., 2005). That finding is more specific than saying that markets inevitably learn. Hussam et al. (2008) rekindled bubbles among experienced traders after changing liquidity and dividend uncertainty. Deck et al. (2014) introduced overlapping generations: new participants arrived with cash and older participants exited with cash, producing recurring price rises and falls within a single asset's life. What the market has learned can change when its participants, resources, or rules change.
+Give the same traders another chance in the same market and bubbles often shrink (Dufwenberg et al., 2005). Which part of that experience carries over? Hussam et al. (2008) changed liquidity and dividend uncertainty and saw bubbles return among experienced traders. Deck et al. (2014) let new traders arrive with cash while older traders left with cash. Prices rose and fell repeatedly over the life of a single asset.
 
 The **cash-to-fundamental-value ratio** compares cash available in a market with the aggregate benchmark value of its outstanding shares. More cash can allow optimistic traders to express greater demand without any increase in expected payouts. There is no universal ratio above which a bubble must occur. Prices depend on how participants use their purchasing power and on the institution through which bids become transactions.
 
-The interventions in @tbl-bubble-experimental-conditions change different parts of the market: available cash, borrowing, payout timing, or short selling.
+In @tbl-bubble-experimental-conditions, compare what happens when researchers change cash, borrowing, payout timing, and short selling. Look especially at the case in which traders cannot resell.
 
 | Condition studied | Main result in the cited setting | What the result can establish |
 | --- | --- | --- |
@@ -415,7 +421,7 @@ The interventions in @tbl-bubble-experimental-conditions change different parts 
 | Another useful trading activity available | Much of the excess asset trading diminished when participants had another market activity (Lei et al., 2001). | The opportunity cost of attention and the laboratory's implicit invitation to trade affect behavior. |
 : Experimental conditions that alter price formation. Results are conditional on the respective designs, not universal prescriptions. {#tbl-bubble-experimental-conditions}
 
-The no-resale result is particularly demanding for a pure greater-fool explanation. If traders cannot profit by passing the asset on, some other source of demand must account for the deviation. Confusion, valuation errors, preferences, and features of the trading task remain candidates. Tucker and Xu (2024) reproduced bubbles in a related no-speculation design but highlighted consequences of the restrictions themselves, including asymmetric endowments and changing cash-to-asset ratios and scarcity as trading proceeds.
+If you cannot resell an asset, why pay more than the expected dividends? A hoped-for resale gain drops out of the explanation. Confusion, valuation errors, preferences, and the rules themselves remain possible causes. Tucker and Xu (2024) reproduced bubbles in a related design that restricted speculation. They pointed out that the restrictions also left traders with unequal endowments and changed scarcity and cash-to-asset ratios as trading proceeded.
 ::::::::
 
 ### Expectations and the strategies behind the price path
@@ -458,7 +464,7 @@ Nadler et al. (2018) tested a different question by experimentally administering
 ::: {.callout-note .research-lens icon=false}
 ## Research Lens: what laboratory markets can transport
 
-These experiments establish that known dividend distributions, an announced horizon, larger groups, or prior experience do not invariably prevent mispricing. They also let researchers test how liquidity, financing, information, and trading rules alter the outcome. Transporting the findings requires comparing those conditions with the field market of interest.[^ch27-laboratory-markets] A historical price chart establishes a trajectory; a controlled treatment comparison can establish the effect of a particular intervention.
+Traders sometimes paid more than the benchmark even with a known dividend distribution, a fixed horizon, a large group, or prior experience. By changing the rules, experimenters could test what liquidity, financing, or information contributed. Which of those conditions match the market you want to understand?[^ch27-laboratory-markets]
 :::
 ::::::::
 
@@ -466,7 +472,7 @@ Knowing the remaining dividends gave the experimenters a way to see when prices 
 
 ## Evaluating competing explanations for a boom {#a-two-direction-bubble-dashboard}
 
-The two explanations can coexist. An innovation might increase expected profits while its early price gains attract new buyers. Use both evidence columns in @tbl-bubble-dashboard to record what makes the price look fragile, what could justify it, and which observation would change your assessment. A probability can help when the event and horizon are well defined.
+Return to the 8% rise after the earnings announcement. The company may be more profitable than investors thought. The rise may also have drawn buyers who expect to resell at a gain. Both can happen at once. Use the two evidence columns in @tbl-bubble-dashboard to record what could justify the price, what makes it look fragile, and which observation would change your assessment.
 
 | Domain | Evidence that raises concern | Evidence that lowers concern |
 | --- | --- | --- |
@@ -476,14 +482,14 @@ The two explanations can coexist. An innovation might increase expected profits 
 | Arbitrage constraints | Shorting is costly; skeptical capital is horizon-constrained | Close substitutes and durable corrective capital exist |
 : A two-direction bubble diagnostic {#tbl-bubble-dashboard}
 
-Write both the fundamental story that would justify the price and the feedback story that would make it fragile. For each, name a discriminating observation. Even a high bubble probability does not reveal timing. Robust responses—limiting leverage and position size, stress-testing funding, preserving liquidity, and precommitting review conditions—may dominate a confident directional bet.
+Suppose the balance of evidence favors a bubble. When will the price fall? Even a strong case for overvaluation may leave you with little idea of the timing. Consider whether to limit borrowing and the size of the position, test whether your funding would survive a fall, preserve cash, and decide in advance when to review the investment.
 
 ::: {.callout-caution .evidence-and-boundary-conditions icon=false}
 ### Bubble, crash, and systemic crisis are different claims
 
 A crash can occur without a prior bubble when fundamentals or discount rates change sharply. A price correction becomes a **systemic crisis** only when leverage, maturity mismatch, balance-sheet exposure, networks, or confidence propagate losses widely enough to impair financial intermediation or real economic activity (Brunnermeier & Oehmke, 2013).
 
-Policy should therefore target the mechanism rather than the label: disclosure targets information problems; underwriting standards, capital buffers, and leverage limits target fragility and loss propagation; consumer protection targets burden and informed choice. Each intervention carries false-positive costs from constraining a sustainable market and false-negative costs from leaving a dangerous mechanism unaddressed. Ask who receives the upside, who can exit, who carries the downside, and whether losses are absorbable or propagated through obligations to others.
+Who receives the gains, who can exit, and who passes losses on to others? If people lack information, disclosure can help. Underwriting standards, capital buffers, and leverage limits can reduce the spread of losses. Consumer protection can help people understand their choices and the burdens they take on. For each measure, weigh the cost of constraining a sustainable market against the cost of leaving a dangerous arrangement in place.
 :::
 
 ## Investing when neither prices nor forecasts are infallible
@@ -492,15 +498,15 @@ Return to the earnings announcement. A vivid company story can attract [attentio
 
 After buying, the problem changes. You may search for reasons to defend the position, treat its purchase price as the point to recover, or evaluate every fluctuation in isolation. The chapters on [defended beliefs](10-confirmation-bias-and-motivated-reasoning.qmd#chapter-10-start), [mental accounts](19-mental-accounting.qmd#chapter-20-start), and [reference points](17-prospect-theory.qmd#chapter-17-start) explain these possibilities. In a market, their consequences also depend on other traders, the size of the position, and the cost of changing it.
 
-Barber and Odean (2000) examined the stock holdings and trades of 66,465 households at a large discount broker. From February 1991 through January 1997, the most active fifth earned an annualized net return of 11.4%, compared with 18.5% for the least active fifth. Frequent decisions gave these investors more chances to incur costs without enough additional performance to compensate. Overconfidence is one explanation for the willingness to keep trading; the records themselves establish the performance pattern, not each investor's motive.
+How much can trading itself cost? Barber and Odean (2000) examined the holdings and trades of 66,465 households at a large discount broker. From February 1991 through January 1997, the most active fifth earned an annualized net return of 11.4%, compared with 18.5% for the least active fifth. The most active households paid more in trading costs than they gained in additional performance. Overconfidence could help explain the willingness to trade so often, although the records leave individual motives open.
 
 **Technical analysis** uses past prices and trading volume to identify patterns; **fundamental analysis** evaluates the cash flows, risks, and valuation assumptions behind a security. Both can be disciplined or impressionistic. Simulated price charts can also display persuasive-looking trends without predictive content. A moving-average strategy may avoid some large declines yet lose through repeated switches in a trendless market. Compare a prespecified rule with a feasible holding strategy, using the same dates, risk exposures, and costs; a smoother return distribution alone does not establish superior performance (Malkiel, 2015).
 
-A broad, low-cost index fund provides a useful comparison for an active strategy because it reduces the need to identify tomorrow’s winners. Sharpe’s (1991) arithmetic clarifies the cost hurdle: collectively, active investors hold the portion of the market not held passively. Before costs, their dollar-weighted average return must match that market; higher aggregate costs then lower their average net return. The comparison concerns aggregate returns after costs.
+A broad, low-cost index fund gives you a useful comparison. Consider Sharpe's (1991) arithmetic. Once passive investors hold their share of the market, active investors collectively own the rest. Before costs, the average dollar invested actively must earn the market return. If active investors spend more to trade and manage their holdings, their dollar-weighted average net return falls below the market return.
 
 []{#skewed-stock-returns}
 
-The distribution of winners adds another difficulty. Bessembinder (2018) studied US stocks recorded since 1926 and found that most individual stocks' lifetime buy-and-hold returns fell below the return on one-month Treasury bills. Yet the stock market as a whole created substantial wealth: the best-performing 4% of listed companies accounted for its net dollar wealth creation above that benchmark. Large gains from a small minority offset disappointing results elsewhere. A concentrated portfolio can therefore miss precisely the uncommon winners that make the market's aggregate record attractive. Diversification spreads exposure to losses and increases the chance of participating in those gains; it does not reveal the winners in advance or remove market-wide risk.
+What might you miss if you pick just a few stocks? Bessembinder (2018) studied U.S. stocks recorded since 1926. Most individual stocks earned less over their lifetimes than one-month Treasury bills on a buy-and-hold basis. Yet the stock market as a whole created substantial wealth. The best-performing 4% of listed companies accounted for all its net dollar wealth creation above that benchmark. Diversification spreads exposure to losses and improves the chance of holding some of those rare winners. Market-wide risk remains.
 
 Repeated exposure also changes how returns accumulate. A positive arithmetic average does not ensure a favorable outcome when the entire portfolio is repeatedly exposed to large losses.
 
@@ -510,11 +516,10 @@ Repeated exposure also changes how returns accumulate. A positive arithmetic ave
 
 A long horizon gives returns time to compound; it does not make losses impossible or a poor valuation harmless. Compare total returns, including reinvested dividends, over the same dates, and distinguish nominal from inflation-adjusted outcomes. Evidence that stocks outperformed bonds over many historical long horizons remains evidence about those samples, not a guarantee for every future investor (Siegel, 2014).
 
-Preserve the pre-purchase record to apply the [process–outcome distinction](01-understanding-decision-making.qmd#outcome-is-not-process). A later gain should test the recorded thesis rather than erase weaknesses in the reasoning that produced it.
 
 []{#a-falsifiable-investment-memo}
 
-An investment story can adapt easily to the next price move. A rise appears to vindicate it, while a fall becomes an opportunity to buy more. Then no outcome teaches the investor when the reasoning has failed. Write a one-page memo on the bike company or another investment before you know what the price does next. You may decide to wait.
+If a rise would prove you right and a fall would be a reason to buy more, how would you ever discover a mistake? Before the next price move, write a one-page memo on the bike company or another investment. You may decide to wait. Keep the original so you can [judge the decision separately from the result](01-understanding-decision-making.qmd#outcome-is-not-process).
 
 1. **Decision and alternatives.** Would you buy at the available price, put the money elsewhere, or keep it available? If you wait, what might you learn, what could waiting cost, and when will you reconsider?
 2. **Thesis.** State the causal claim in one sentence.
@@ -527,7 +532,7 @@ An investment story can adapt easily to the next price move. A rise appears to v
 9. **Position and exit rules.** How much, if anything, would you commit? Set a review date and conditions for buying, reducing, adding, or selling.
 10. **Evaluation.** Separate frequent risk monitoring from the horizon on which performance will be judged.
 
-Then red-team the memo. Look for an unfalsifiable escape (“the market will recognize it eventually”), a sunk argument (“we have already lost too much to sell”), a missing denominator, a selected backtest, or a position too large for the uncertainty.
+Read the memo as a skeptic. Could “the market will recognize it eventually” survive any result? Is “we have already lost too much to sell” doing the work of a forecast? Look for a missing denominator, a backtest chosen for its results, or a position too large for the uncertainty.
 
 ## Practice Lab
 
@@ -545,15 +550,15 @@ Five payments have passed. In the baseline example, the ten remaining payments h
 
 **News-timing comparison.** Compare the [scheduled Federal Reserve announcement](#a-scheduled-announcement-unchanged-policy-can-be-surprising) with the [optional note on the September 11 attacks](#an-unfolding-shock-september-11). Identify when new information arrived, how its meaning changed, and when a reader could have acted. Explain what each chart reveals about price adjustment and why reading a headline does not give access to the price that preceded it.
 
-**Event-study audit.** Choose a published event study discussed in this chapter or a course-provided case containing the event time, benchmark, reported abnormal return, uncertainty, and potential confounds. Produce a one-page audit that records: first public time, expected-return model, estimation and event windows, main estimate with uncertainty, overlapping news, tradable timing, and costs. End with two sentences: the strongest warranted conclusion and one stronger claim the evidence does not support.
+**Event-study audit.** Choose a published event study from this chapter or a course case that reports the event time, benchmark, abnormal return, uncertainty, and potential confounds. On one page, record the first public release time, expected-return model, estimation and event windows, main estimate with uncertainty, overlapping news, timing of feasible trades, and costs. Write one sentence stating the strongest conclusion the evidence supports and another identifying a claim that goes too far.
 
-**Advanced extension:** reproduce the estimate only when the dataset, data definitions, and analysis code or a specified software template are provided. Compare your result with the published estimate and document every discrepancy before interpreting it.
+**Advanced extension.** If the dataset, data definitions, and analysis code or a specified software template are available, reproduce the estimate. Compare your result with the published estimate and document every discrepancy before interpreting it.
 
 ## Take it forward
 
-The earnings announcement now poses a sharper question: what would have to be missing from the current price for buying at your available execution price to make sense? If the evidence does not answer it, a favorable headline alone cannot complete the argument. Keep the original record; later returns can then test a prediction instead of supplying a convenient explanation.
+The first price you could get was 8% above yesterday's close. What would the company have to achieve from here to make buying worthwhile after risk and costs? Write down your answer before you see tomorrow's price.
 
-Prices can coordinate dispersed action without a single commander. Organizations also coordinate through leaders, roles, meetings, and assigned responsibilities. [Social Influence](28-social-influence.qmd#authority-groupthink-and-shared-responsibility) asks when these concentrated social signals improve coordination and when they suppress evidence, dissent, ownership, or action.
+Investors take cues from one another through prices. In a meeting we also take cues from the first speaker, the person in charge, and the silence around the table. [Compliance, Authority, and Group Decisions](28-compliance-authority-and-group-decisions.qmd#authority-groupthink-and-shared-responsibility) asks when these signals help people coordinate and when they keep someone from speaking up or acting.
 
 ## Optional research notes
 
@@ -572,13 +577,13 @@ The first plane struck the North Tower at 08:46 US Eastern time. In @fig-finance
 
 ![S&P 500 futures on September 11, 2001. The path is an approximate trace of Siegel (2008, Figure 13-1). The markers indicate the times of the impacts reported by the 9/11 Commission (2004). When individual traders first learned the news is unknown.](../figures/finance-september11-futures.svg){#fig-finance-september11-futures fig-alt="S&P 500 futures from 08:43 to 09:15 on September 11, 2001. After the first impact at 08:46, prices fall and largely recover. Around the second impact at 09:03, prices fall steeply from roughly 1,095 to below 1,070, fluctuate sharply, and partly recover toward 1,080. The curve is traced approximately from the source figure." width=100%}
 
-The first reports left uncertainty about the cause and scale of the event; the second impact changed its meaning. Potential consequences now extended well beyond a single accident. This helps explain why the two impacts were followed by different price responses. Prices can incorporate new information while its full economic consequences remain unknown. A trader who encounters a later account of the attacks faces the price then available, after other traders have already been updating their expectations.
+The first reports left the cause and scale of the event uncertain. The second impact changed what the first one meant. Investors were already revising their expectations while the full economic consequences remained unknown. By the time a trader read a fuller account, the price available to that trader had changed again.
 :::::
 
 ::: {.callout-note .research-lens icon=false collapse=true #advanced-research-track-auditing-an-event-study}
 ## Advanced research track: auditing an event study {#advanced-research-track-auditing-an-event-study-title}
 
-An **event study** estimates security returns around a defined event (MacKinlay, 1997). Audit its inferential chain in this order:
+An **event study** estimates security returns around a defined event (MacKinlay, 1997). Follow the study from the first public report to the estimate of how prices responded.
 
 1. Define the event and its first public time.
 2. Specify an estimation window for the expected-return model.
@@ -587,7 +592,7 @@ An **event study** estimates security returns around a defined event (MacKinlay,
 5. Aggregate across securities or time into average abnormal returns or cumulative abnormal returns.
 6. Test uncertainty and inspect confounding events.
 
-For an audit, record the published answer to each step and mark missing information rather than inventing a price, return, or model. A full reproduction additionally requires the original sample-construction rules, data vintage, corporate-action handling, code, and trading assumptions.
+Record the published answer at each step and flag any missing information. To reproduce the results, you will also need the original sample rules, the version of the data used, the handling of corporate actions, the code, and the trading assumptions.
 
 If prices incorporate a clean public surprise rapidly, abnormal returns should cluster near the release. Inspect the pre-announcement and later paths of @fig-finance-earnings-evidence separately. To interpret subsequent separation, check the benchmark, overlapping news, trading frictions and which information the investor could have used in real time.
 

@@ -241,12 +241,12 @@ Managers are deciding whether low safety reporting calls for recognition trainin
 - Staff miss the same hazards across written descriptions and photographs. | Consistent detection failures favor recognition training over a privacy intervention.
 
 ## C29.01 | group-and-individual | easy | understand | 29
-A study finds an average difference in attention between two cultural samples. What is needed to assess a particular person's attentional pattern?
-+ Evidence about that person in the relevant setting | Group averages do not uniquely determine individual behavior.
-- Only the label of the person's cultural group | A group label cannot diagnose every member.
-- The assumption that within-group variation is zero | The average difference does not establish homogeneity.
-- The larger of the two sample means | That value does not identify the individual's pattern.
-- A ranking of which culture is objectively better | The empirical comparison does not supply such a ranking.
+A new engineer rarely speaks during meetings chaired by the director. Which observation most directly helps distinguish a generally quiet manner from a response to this setting?
++ How often she speaks in similar meetings led by peers. | Observing the same person in another setting helps separate a recurring tendency from a response to hierarchy.
+- How often she speaks in the next ten meetings led by the director. | Repeating the observation establishes consistency within one setting.
+- How often other engineers speak when the director chairs a meeting. | This gives a comparison with colleagues but leaves her behavior in other settings unknown.
+- How people from her home region typically respond to senior colleagues. | The group average does not identify this person's behavior across situations.
+- How the director rates her willingness to contribute during these meetings. | This adds an interpretation of her behavior in the same setting.
 
 ## C29.02 | identity-and-meaning | easy | apply | 29
 During feedback, an employee hears a technical correction as a judgment that she does not belong in the profession. Which concept best explains this interpretation?

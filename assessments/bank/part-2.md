@@ -8,13 +8,13 @@ What does the System 1–System 2 distinction describe in this book?
 - Unlearned reflexes versus everything acquired through practice | Skilled automatic responses can be learned.
 - Conscious preferences versus unconscious preferences only | The distinction concerns processing, not just preference awareness.
 
-## C08.02 | heuristic-substitution | easy | apply | 8
-Asked whether a candidate can manage complex projects, an interviewer answers by judging how confidently the candidate speaks. What substitution has occurred?
-+ Speaking confidence is used as a cue for managerial competence. | An easier impression stands in for the target judgment.
-- Project complexity is used as a cue for speaking confidence. | This reverses the target and the cue.
-- A base rate is updated using independently verified work records. | Neither base rates nor verified records appear in the stem.
-- A remembered outcome replaces a recorded prior forecast. | This would concern hindsight, not the stated substitution.
-- A salary figure anchors an estimate of project costs. | No numerical anchor is supplied.
+## C08.02 | testing-a-first-impression | easy | apply | 8
+An interviewer predicts that candidates who speak confidently will be better at spotting errors in client requests. Which comparison would best test this prediction across the finalists?
++ Compare confidence ratings with errors detected in the same sample request. | This compares the interview cue with performance on the task the interviewer wants to predict.
+- Compare confidence ratings from two interviewers who scored each candidate separately. | Agreement tells us whether interviewers see confidence similarly.
+- Compare confidence ratings from the first and last interview questions. | This tests whether confidence is consistent across questions.
+- Compare errors detected in two sample requests of similar difficulty. | This tests consistency across tasks without relating performance to interview confidence.
+- Compare confidence ratings with each candidate's years of client experience. | Experience tells us how long someone has worked with clients. The prediction concerns detecting errors.
 
 ## C08.03 | skilled-intuition | medium | apply | 8
 Which setting offers the strongest basis for trusting practiced intuition?
