@@ -202,13 +202,13 @@ Payment needs the same precision. **Incentive compatibility** is a property of a
 
 ### 6. Random sampling and random assignment solve different problems
 
-The clinic wants to know both whether the reminder works and whose attendance it could improve. These questions concern different forms of validity. **Internal validity** asks whether the study supports its causal conclusion for the comparison it makes. **External validity** asks how far the finding applies to other people, settings, treatments, or times. We therefore need to distinguish how patients enter the study from how they receive a reminder (Shadish et al., 2002; Stuart et al., 2011).
+The clinic wants to know both whether the reminder works and whose attendance it could improve. **Internal validity** asks whether the study supports its causal conclusion for the comparison it makes. **External validity** asks how far the finding applies to other people, settings, treatments, or times. We therefore need to distinguish how patients enter the study from how they receive a reminder (Shadish et al., 2002; Stuart et al., 2011).
 
 []{#sampling-and-external-validity}
 
 **Random sampling** selects units from a defined population using known, nonzero selection probabilities. It supports inference from the sample to that population, one aspect of external validity. A random sample from the clinic's patient list can therefore support a population estimate more directly than recruiting only patients who respond to an advertisement. The analysis still needs to respect the sampling design, including unequal selection probabilities, and account for incomplete coverage or selective nonresponse.
 
-That support has a boundary. A patient list excludes people who never reached the clinic, and a sample from this clinic does not automatically represent another health system or a later period. Generalizing a treatment effect also requires a credible causal estimate in the first place and attention to factors that could change the effect across populations and settings.
+A patient list excludes people who never reached the clinic, and a sample from this clinic does not automatically represent another health system or a later period. Generalizing a treatment effect also requires a credible causal estimate in the first place and attention to factors that could change the effect across populations and settings.
 
 []{#assignment-and-internal-validity}
 
@@ -230,7 +230,7 @@ Consider two patients in A who both get the standard reminder. One volunteered a
 
 #### Balance groups at the right level {#unit-of-randomization}
 
-Whose name goes into the draw? The **unit of randomization** might be a patient, a household, or a whole clinic. Assigning households together can limit spillovers if family members share messages. If the clinic is replacing its entire reminder system, assigning patients individually may be impractical.
+The **unit of randomization** might be a patient, a household, or a whole clinic. Assigning households together can limit spillovers if family members share messages. If the clinic is replacing its entire reminder system, assigning patients individually may be impractical.
 
 Suppose two clinics enroll a thousand patients and you randomly assign one clinic to each reminder. How many units did you randomize? Just two. You measured a thousand outcomes, but patients at the same clinic share an assignment and may share other influences. Plan the analysis around that dependence and the number of independently randomized clusters.
 
@@ -240,7 +240,7 @@ Choose the level that supports credible delivery and the intended effect, then p
 
 After the draw, one group may have more patients with a history of missed appointments. Chance imbalances occur even in a well-run lottery. With a common assignment probability, randomization makes assignment independent of potential outcomes and baseline covariates. Under a balanced design, baseline differences average to zero over repeated draws. In a stratified design, independence holds within strata. Unequal assignment probabilities call for appropriate weighting or adjustment (Imbens & Rubin, 2015).
 
-What should you do when you see an imbalance?
+If you find an imbalance, check the design and report what you see.
 
 1. Verify the assignment code, unit, probabilities, strata, clusters, and allocation concealment.
 2. Report important baseline covariates by group and inspect standardized differences or design-relevant summaries.

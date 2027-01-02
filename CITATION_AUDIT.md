@@ -2,9 +2,9 @@
 
 Canonical chapters: **42**
 
-Unique references in the master union: **1344**
+Unique references in the master union: **1351**
 
-Chapter reference blocks: **1358**
+Chapter reference blocks: **1366**
 
 Unresolved author–year citations: **0**
 
@@ -40,7 +40,7 @@ Unresolved author–year citations: **0**
 | Social Norms and Conformity | 34 | 0 |
 | Markets, Mispricing, and Bubbles {#prices-as-social-signals} | 73 | 0 |
 | Compliance, Authority, and Group Decisions {#social-influence} | 26 | 0 |
-| Culture, Personality, and Identity | 64 | 0 |
+| Culture, Personality, and Identity | 72 | 0 |
 | Persuasion | 30 | 0 |
 | Storytelling | 11 | 0 |
 | Message Design | 16 | 0 |

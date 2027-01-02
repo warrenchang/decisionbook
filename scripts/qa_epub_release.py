@@ -115,7 +115,8 @@ REQUIRED_CONTENT = [
     "Two meanings of prediction",
     "Suppose an AI system predicts hospital readmission accurately",
     "Responsibility includes deciding who may authorize or reverse that action, hear an appeal and review its consequences",
-    "Recover from a lapse without self-blame",
+    "Self-compassion after a lapse",
+    "Application: make difficult task identity-safe",
     "modeled times to reach that criterion had a median of 66 days and ranged from 18 to 254 days among cases with good model fit",
     "Index of Concepts",
 ]

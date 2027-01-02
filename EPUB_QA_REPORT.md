@@ -115,7 +115,8 @@ Artifact: `docs/Decision-in-the-Making.epub`
 | Required content: Two meanings of prediction | **PASS** |
 | Required content: Suppose an AI system predicts hospital readmission accurately | **PASS** |
 | Required content: Responsibility includes deciding who may authorize or reverse that action, hear an appeal and review its consequences | **PASS** |
-| Required content: Recover from a lapse without self-blame | **PASS** |
+| Required content: Self-compassion after a lapse | **PASS** |
+| Required content: Application: make difficult task identity-safe | **PASS** |
 | Required content: modeled times to reach that criterion had a median of 66 days and ranged from 18 to 254 days among cases with good model fit | **PASS** |
 | Required content: Index of Concepts | **PASS** |
 | Rendered EPUB contains no duplicated Figure Figure cross-reference labels | **PASS** |

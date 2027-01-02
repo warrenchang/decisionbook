@@ -138,7 +138,7 @@ An organizer might also reserve a tent, wait for a later forecast, accept some e
 
 []{#ai-target-variable-problem}
 
-Who needs extra medical care? A widely used health care management algorithm used spending as a proxy for need. Obermeyer and colleagues found that Black patients were sicker than White patients with the same risk score (Obermeyer et al., 2019). Unequal spending patterns meant that even a highly accurate forecast of cost could steer help away from patients who needed it. The first decision to revisit was what the model should predict.
+A widely used health care management algorithm relied on spending to identify patients who needed extra care. Obermeyer and colleagues found that Black patients were sicker than White patients with the same risk score (Obermeyer et al., 2019). Unequal spending patterns meant that even a highly accurate forecast of cost could steer help away from patients who needed it. The first decision to revisit was what the model should predict.
 
 Even a useful proxy can lose its value when a system is rewarded for maximizing it. Gao, Schulman, and Hilton (2023) used one reward model as a reference and trained a second to approximate it. They then optimized language-model outputs for the second score. Past a point, that score could keep rising while the reference score fell. The experiment measured divergence between two models. To find out whether people were worse off, we would have to measure their experience.
 
@@ -217,7 +217,7 @@ These capabilities extend beyond numerical forecasts. **Generative AI** produces
 
 Image classification shows how much a defined task can improve. In the ImageNet competition, the best classification error fell from **28.2 percent in 2010** to **3.57 percent in 2015**, when an ensemble of residual neural networks won. These are **top-five error rates**: an image counts as an error when its correct category is absent from the system's five proposed labels (Russakovsky et al., 2015; He et al., 2016). The widely reproduced human reference of about 5 percent came from a particular trained annotator, not a universal limit on human vision.[^ch42-imagenet-comparison]
 
-Advances in training data, algorithms, and computing made tasks such as sorting images or flagging cases for inspection worth testing. For a new use, how well does the system recognize images from this setting? How costly are its errors? The competition measured performance. The price of obtaining that performance is a separate question.
+Advances in training data, algorithms, and computing made tasks such as sorting images or flagging cases for inspection worth testing. For each new use, test how well the system recognizes images from that setting and how costly its errors are. The cost of achieving that performance matters too.
 ::::::::
 
 ## Choose tools by the work they must do {#ai-workbench}
@@ -246,7 +246,7 @@ A bargaining record can contain more than the final agreement. The sequence of o
 
 Camerer (2019) describes experiments in which two people negotiated by moving cursors along a number line. One knew the amount available; the other did not. Features of the cursor movements predicted disagreement about as well as the amount being divided. Combining the process records with that amount improved prediction on held-out data. How bargaining unfolded therefore contained information beyond what was at stake.
 
-Why would a pause predict disagreement? A negotiator could be calculating, feeling uncertain, or trying to make the other person concede. Each explanation suggests predictions to test by changing the information or the rules in a new experiment. Camerer proposes using machine learning to discover regularities that give theory something specific to explain.
+A negotiator who pauses could be calculating, feeling uncertain, or trying to make the other person concede. Each explanation suggests predictions to test by changing the information or the rules in a new experiment. Camerer proposes using machine learning to discover regularities that give theory something specific to explain.
 
 Athey (2019) describes how researchers can turn text and images into variables for analysis. Suppose a model classifies a negotiation message as hostile. First check whether the label captures hostility. Then find out whether the classification improves prediction in new negotiations. Only then ask which account of bargaining could explain the pattern.
 :::
@@ -271,7 +271,7 @@ The assistant could put relevant guidance in front of a worker while the custome
 
 []{#ai-masai-screening}
 
-Could radiologists spend less time reading mammograms while still finding cancers? In the Swedish MASAI trial, AI scores helped route examinations to one or two radiologists and supported detection. In the 2023 interim analysis of about 80,000 women, screen-reading workload fell by 44.3 percent relative to standard double reading (Lång et al., 2023).
+In the Swedish MASAI breast screening trial, AI scores helped determine whether one or two radiologists would read each mammogram. The system also helped radiologists detect cancers. In the 2023 interim analysis of about 80,000 women, screen-reading workload fell by 44.3 percent relative to standard double reading (Lång et al., 2023).
 
 One way to check what screening might miss is to follow **interval cancers**, those diagnosed between scheduled screening rounds. The later randomized analysis found **1.55 per 1,000 women with AI-supported screening versus 1.76 with standard double reading**. The rate ratio was 0.88, with a 95 percent confidence interval of 0.65–1.18. This met the trial's **non-inferiority** criterion, ruling out worsening beyond a prespecified margin.
 
@@ -279,7 +279,7 @@ The AI-supported workflow detected 80.5 percent of cancers, compared with 73.8 p
 
 []{#ai-physician-vignettes}
 
-Would giving physicians access to a model that reasons well about clinical cases improve their own reasoning? Goh et al. (2024) randomly assigned 50 physicians to solve clinical vignettes with conventional resources, half with additional access to an LLM. Median diagnostic-reasoning scores per case were **76 percent with LLM access and 74 percent without it**. The adjusted difference was 2 percentage points, with a 95 percent confidence interval from −4 to 8. The study found no statistically significant improvement.
+When physicians have access to a model, they still have to decide when to consult it and what to do with its advice. Goh et al. (2024) randomly assigned 50 physicians to solve clinical vignettes with conventional resources, half with additional access to an LLM. Median diagnostic-reasoning scores per case were **76 percent with LLM access and 74 percent without it**. The adjusted difference was 2 percentage points, with a 95 percent confidence interval from −4 to 8. The study found no statistically significant improvement.
 
 In a separate assessment using a standardized prompt, the LLM alone achieved a median score of **92 percent** on the same rubric. For that capability to help a physician, the physician has to know when to consult the tool, recognize a useful answer, and act on it.
 
@@ -298,7 +298,7 @@ Now take the [student’s seat in Chapter 39](39-behavior-design.qmd#comparing-t
 ::: {.callout-note icon=false collapse="true"}
 ## Compare the studies
 
-Which math students? Compared with whom? Here is one way to make the comparison.
+The proposed sentence treats the two math tutors as one. A more precise comparison names the alternative in each study.
 
 > The physics tutor improved immediate test scores relative to an active classroom lesson, while in math only the standard chat group scored significantly below students who practiced as usual.
 
